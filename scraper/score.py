@@ -119,7 +119,7 @@ def score_job(job, profile):
             key: None if salary.get(key) is None else round(salary[key] * rate * factor)
             for key in ("min", "max")
         }
-        if salary_php["max"] is not None and salary_php["max"] < profile["min_monthly_php"]:
+        if role_type != "gov" and salary_php["max"] is not None and salary_php["max"] < profile["min_monthly_php"]:
             return None
 
     if role_type == "gov":

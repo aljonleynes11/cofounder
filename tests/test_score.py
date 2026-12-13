@@ -209,12 +209,22 @@ def test_gov_est_hours_still_good():
     assert r["hours_fit"] == "good"
 
 
+def test_gov_below_salary_floor_kept():
+    r = score_job(gov_job("Information Systems Analyst II", salary=sal(30000, 30000)), PROFILE)
+    assert r is not None
+    assert r["role_type"] == "gov"
+    r = score_job(gov_job("Computer Programmer I", salary=sal(31705, 31705)), PROFILE)
+    assert r is not None
+    assert r["role_type"] == "gov"
+    assert score_job(job("Flutter Developer", "", "Philippines",
+                         timezones=[8], salary=sal(30000, 40000)), PROFILE) is None
+
+
 def test_gov_non_tech_titles_dropped():
     for title, salary in [("NURSE I", sal(42178, 42178)),
                           ("Administrative Officer II", None),
                           ("Information Officer III", sal(53818, 53818)),
-                          ("Data Entry Machine Operator II", None),
-                          ("Computer Programmer I", sal(31705, 31705))]:
+                          ("Data Entry Machine Operator II", None)]:
         assert score_job(gov_job(title, salary=salary), PROFILE) is None, title
 
 
