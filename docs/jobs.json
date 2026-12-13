@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:38:55Z",
+ "generated_at": "2026-12-13T04:45:18Z",
  "sources": [
   {
    "name": "himalayas",
@@ -70,7 +70,7 @@
    "homepage": "https://govjobs.ph",
    "ok": true,
    "fetched": 28,
-   "kept": 0,
+   "kept": 3,
    "error": null
   },
   {
@@ -79,7 +79,7 @@
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
    "fetched": 105,
-   "kept": 0,
+   "kept": 2,
    "error": null
   }
  ],
@@ -2711,6 +2711,78 @@
    ]
   },
   {
+   "id": "b33f014c6a84c6f6",
+   "source": "govasti",
+   "title": "Junior AI Engineer (Project Technical Specialist I)",
+   "company": "DOST-ASTI",
+   "url": "https://asti.dost.gov.ph/wp-content/uploads/Job-Posting-PTS-I-PROPEL.pdf",
+   "posted_at": "2026-12-13T04:45:18Z",
+   "expires_at": "2026-12-15T15:59:59Z",
+   "location": "Quezon City",
+   "tags": [],
+   "salary": {
+    "min": 45694,
+    "max": 45694,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Research and Development Division. Apply by 15 December 2026. Salary Grade 16. Full posting is a PDF.",
+   "score": 45,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 45694,
+    "max": 45694
+   },
+   "reasons": [
+    "Government job",
+    "Contract",
+    "Philippine office hours",
+    "About PHP 45,694 a month"
+   ]
+  },
+  {
+   "id": "e2a0a69cb4168280",
+   "source": "govasti",
+   "title": "Mobile Developer (Project Technical Specialist I)",
+   "company": "DOST-ASTI",
+   "url": "https://asti.dost.gov.ph/wp-content/uploads/sERVis-STEER_PTS-I-Mobile-Developer-V2.pdf",
+   "posted_at": "2026-12-13T04:45:18Z",
+   "expires_at": "2026-12-31T15:59:59Z",
+   "location": "Quezon City",
+   "tags": [],
+   "salary": {
+    "min": 45694,
+    "max": 45694,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Research and Development Division. Apply by December 2026. Salary Grade 16. Full posting is a PDF.",
+   "score": 45,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 45694,
+    "max": 45694
+   },
+   "reasons": [
+    "Government job",
+    "Contract",
+    "Philippine office hours",
+    "About PHP 45,694 a month"
+   ]
+  },
+  {
    "id": "bbc13f6dfe5d21e1",
    "source": "hackernews",
    "title": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
@@ -4126,6 +4198,105 @@
     "Matches your stack: claude, mysql",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "a8dc4a1404f0d87e",
+   "source": "govjobs",
+   "title": "Information Systems Analyst I",
+   "company": "WEST VISAYAS STATE UNIVERSITY",
+   "url": "https://govjobs.ph/job-opening/information-systems-analyst-i-2/",
+   "posted_at": "2026-11-20T10:52:46Z",
+   "expires_at": null,
+   "location": "Management Information Systems Office",
+   "tags": [],
+   "salary": {
+    "min": 33947,
+    "max": 33947,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Salary/Job/Pay Grade: 12. Education: Bachelor’s degree relevant to the job. Training: None Required. Work Experience: None Required. Eligibility: Career Service (Professional)/ Second Level Eligibility",
+   "score": 35,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 33947,
+    "max": 33947
+   },
+   "reasons": [
+    "Government job",
+    "Philippine office hours",
+    "About PHP 33,947 a month"
+   ]
+  },
+  {
+   "id": "f4c38484f8d58d65",
+   "source": "govjobs",
+   "title": "Information Systems Analyst II",
+   "company": "WEST VISAYAS STATE UNIVERSITY",
+   "url": "https://govjobs.ph/job-opening/information-systems-analyst-ii-3/",
+   "posted_at": "2026-11-11T10:50:31Z",
+   "expires_at": null,
+   "location": "Integrated Management Information System Section",
+   "tags": [],
+   "salary": {
+    "min": 45694,
+    "max": 45694,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Salary/Job/Pay Grade: 16. Education: Bachelor’s Degree relevant to the job. Training: 4 hours of relevant training. Work Experience: 1 year of relevant experience. Eligibility: Career Service (Professional/Second Level Eligibility)",
+   "score": 35,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 45694,
+    "max": 45694
+   },
+   "reasons": [
+    "Government job",
+    "Philippine office hours",
+    "About PHP 45,694 a month"
+   ]
+  },
+  {
+   "id": "331ee5e51c770cbd",
+   "source": "govjobs",
+   "title": "Information Systems Analyst I",
+   "company": "PHILIPPINE STATISTICS AUTHORITY",
+   "url": "https://govjobs.ph/job-opening/information-systems-analyst-i-8/",
+   "posted_at": "2026-10-26T12:44:50Z",
+   "expires_at": null,
+   "location": "RSSO NCR-NCR I",
+   "tags": [],
+   "salary": {
+    "min": 33947,
+    "max": 33947,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Salary/Job/Pay Grade: 12. Education: Bachelor’s degree relevant to the job. Training: None required. Work Experience: None required. Eligibility: Preferably Career Service Professional/ Second Level Eligibility",
+   "score": 35,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 33947,
+    "max": 33947
+   },
+   "reasons": [
+    "Government job",
+    "Philippine office hours",
+    "About PHP 33,947 a month"
    ]
   },
   {
