@@ -13,6 +13,11 @@
     {"type": "trading", "points": 20, "title_patterns": ["\\btrader\\b", "\\btrading\\b", "\\bquant\\b", "\\bquantitative\\b", "\\bmt[45]\\b", "pine ?script", "expert advisor", "\\bforex\\b", "prop firm"]},
     {"type": "tech", "points": 15, "title_patterns": ["(?<!business )\\bdeveloper", "software (engineer|architect)", "full.?stack", "front.?end", "back.?end", "\\b(mobile|android|ios|web|product|ai|ml|llm|automation|platform|applications?|agent|forward deployed)\\b.{0,20}\\bengineer", "engineer.{0,30}\\b(ai|mobile|web|software)\\b", "machine learning", "\\b(flutter|laravel|php|vue|n8n)\\b", "(tech|technical|engineering) lead", "\\bprogrammer", "\\b(ai|n8n|workflow|make\\.com)\\b.{0,30}\\b(automations?|integrations?)\\b", "\\bautomations?\\b.{0,20}\\b(ai|n8n)\\b", "head of (engineering|ai)\\b"]}
   ],
+  "gov": {
+    "sources": ["govjobs", "govasti"],
+    "points": 20,
+    "title_patterns": ["\\bprogrammer\\b", "(?<!business )\\bdeveloper\\b", "\\bsoftware\\b", "information systems?\\b", "information technology", "communications? technology", "\\bict\\b", "\\bit (officer|specialist|analyst|manager|head)\\b", "\\bdata (engineer|analyst|scientist|platform)", "\\bdatabase\\b", "\\b(ai|ml|machine learning)\\b.{0,25}\\bengineer", "systems? (administrator|analyst)", "\\bcyber ?security\\b"]
+  },
   "stack": {
     "flutter": 12, "dart": 8, "laravel": 12, "php": 8, "vue": 8, "livewire": 8,
     "stripe": 5, "supabase": 6, "firebase": 6, "google maps": 3,

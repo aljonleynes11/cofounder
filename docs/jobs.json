@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:13:27Z",
+ "generated_at": "2026-12-13T04:23:10Z",
  "sources": [
   {
    "name": "himalayas",
@@ -62,6 +62,24 @@
    "ok": true,
    "fetched": 21,
    "kept": 3,
+   "error": null
+  },
+  {
+   "name": "govjobs",
+   "label": "GovJobs.ph (CSC postings)",
+   "homepage": "https://govjobs.ph",
+   "ok": true,
+   "fetched": 28,
+   "kept": 0,
+   "error": null
+  },
+  {
+   "name": "govasti",
+   "label": "DOST-ASTI careers",
+   "homepage": "https://asti.dost.gov.ph/transparency/careers/",
+   "ok": true,
+   "fetched": 105,
+   "kept": 0,
    "error": null
   }
  ],

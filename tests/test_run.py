@@ -147,3 +147,17 @@ def test_main_all_failed_exits_1_and_keeps_file(tmp_path, monkeypatch):
         run.main()
     assert exc.value.code == 1
     assert out.read_text(encoding="utf-8") == original
+
+
+def test_undated_source_keeps_first_seen_date():
+    prev = [run._record(job("https://a.example/g", source="govasti", posted=ago(5)), fake_score(job("x")))]
+    new = [job("https://a.example/g", source="govasti", posted=ago(0))]
+    out = run.build(new, prev, NOW, fake_score)
+    assert out[0]["posted_at"] == ago(5)
+
+
+def test_dated_source_takes_refetched_date():
+    prev = [run._record(job("https://a.example/a", source="aaa", posted=ago(5)), fake_score(job("x")))]
+    new = [job("https://a.example/a", source="aaa", posted=ago(0))]
+    out = run.build(new, prev, NOW, fake_score)
+    assert out[0]["posted_at"] == ago(0)

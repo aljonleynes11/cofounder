@@ -177,3 +177,48 @@ def test_floor_default_is_zero(monkeypatch):
     assert load_profile()["min_monthly_php"] == 0
     monkeypatch.setenv("MIN_MONTHLY_PHP", "")
     assert load_profile()["min_monthly_php"] == 0
+
+
+def gov_job(title, source="govjobs", salary=None, employment="", description=""):
+    j = job(title, description, employment=employment, salary=salary)
+    j["source"] = source
+    return j
+
+
+def test_gov_information_systems_analyst():
+    r = score_job(gov_job("Information Systems Analyst II", salary=sal(45694, 45694)), PROFILE)
+    assert r["score"] == 35
+    assert r["tier"] == 2
+    assert r["role_type"] == "gov"
+    assert r["hours_fit"] == "good"
+    assert r["reasons"] == ["Government job", "Philippine office hours", "About PHP 45,694 a month"]
+
+
+def test_gov_asti_contract():
+    r = score_job(gov_job("Mobile Developer (Project Technical Specialist I)", source="govasti",
+                          salary=sal(45694, 45694), employment="Contract (project-based)"), PROFILE)
+    assert r["score"] == 45
+    assert r["tier"] == 2
+    assert r["role_type"] == "gov"
+    assert r["employment"] == ["contract"]
+
+
+def test_gov_est_hours_still_good():
+    r = score_job(gov_job("Information Technology Officer I", description="Must work EST hours"), PROFILE)
+    assert r["score"] == 35
+    assert r["hours_fit"] == "good"
+
+
+def test_gov_non_tech_titles_dropped():
+    for title, salary in [("NURSE I", sal(42178, 42178)),
+                          ("Administrative Officer II", None),
+                          ("Information Officer III", sal(53818, 53818)),
+                          ("Data Entry Machine Operator II", None),
+                          ("Computer Programmer I", sal(31705, 31705))]:
+        assert score_job(gov_job(title, salary=salary), PROFILE) is None, title
+
+
+def test_non_gov_source_keeps_normal_roles():
+    j = job("Flutter Developer")
+    j["source"] = "remoteok"
+    assert score_job(j, PROFILE)["role_type"] == "tech"

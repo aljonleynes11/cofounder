@@ -9,6 +9,7 @@ ROLE_LABELS = {
     "annotation": "Data annotation or AI training",
     "playtest": "Play testing or game QA",
     "trading": "Trading work",
+    "gov": "Government job",
 }
 
 FACTORS = {"yearly": 1 / 12, "monthly": 1, "hourly": 160}
@@ -78,10 +79,16 @@ def score_job(job, profile):
         return None
 
     role_type, points = "other", 0
-    for role in profile["roles"]:
-        if any(re.search(p, title, re.I) for p in role["title_patterns"]):
-            role_type, points = role["type"], role["points"]
-            break
+    gov = profile["gov"]
+    if job.get("source") in gov["sources"]:
+        if not any(re.search(p, title, re.I) for p in gov["title_patterns"]):
+            return None
+        role_type, points = "gov", gov["points"]
+    else:
+        for role in profile["roles"]:
+            if any(re.search(p, title, re.I) for p in role["title_patterns"]):
+                role_type, points = role["type"], role["points"]
+                break
 
     all_text = " ".join([title, description, " ".join(tags)])
     stack = []
@@ -115,12 +122,15 @@ def score_job(job, profile):
         if salary_php["max"] is not None and salary_php["max"] < profile["min_monthly_php"]:
             return None
 
-    hours_fit, hours_reason = _hours(job, profile)
+    if role_type == "gov":
+        hours_fit, hours_reason = "good", "Philippine office hours"
+    else:
+        hours_fit, hours_reason = _hours(job, profile)
     score = fit + profile["hours_points"][hours_fit]
 
     if role_type == "founding":
         tier = 1
-    elif role_type == "lead" or (role_type == "tech" and stack):
+    elif role_type in ("lead", "gov") or (role_type == "tech" and stack):
         tier = 2
     else:
         tier = 3

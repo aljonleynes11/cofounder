@@ -26,8 +26,8 @@ PERIODS = {'annual': 'yearly', 'yearly': 'yearly', 'year': 'yearly',
            'hourly': 'hourly', 'hour': 'hourly'}
 
 
-def fetch_text(url: str) -> str:
-    r = requests.get(url, headers={"User-Agent": "job-feed/1.0"}, timeout=60)
+def fetch_text(url: str, verify=True) -> str:
+    r = requests.get(url, headers={"User-Agent": "job-feed/1.0"}, timeout=60, verify=verify)
     r.raise_for_status()
     return r.content.decode("utf-8", "replace")
 

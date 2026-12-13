@@ -25,7 +25,7 @@
   };
   var ROLE_LABELS = {
     founding: "Founding", lead: "Client leads", tech: "Tech", annotation: "Annotation",
-    playtest: "Play testing", trading: "Trading", other: "Other"
+    playtest: "Play testing", trading: "Trading", gov: "Gov jobs", other: "Other"
   };
   var EMP_LABELS = { "part-time": "Part-time", "contract": "Contract", "freelance": "Freelance" };
 
@@ -204,7 +204,10 @@
     li.appendChild(head);
 
     var meta = el("p", "meta");
-    [job.company, job.location, ageText(job.posted_at)].forEach(function (t) {
+    var age = ageText(job.posted_at);
+    if (job.source === "govasti" && age) age = "first seen " + age;
+    var closes = job.role_type === "gov" && job.expires_at ? "Closes " + new Date(job.expires_at).toLocaleDateString() : "";
+    [job.company, job.location, age, closes].forEach(function (t) {
       if (!t) return;
       if (meta.childNodes.length) meta.appendChild(document.createTextNode(" · "));
       meta.appendChild(el("span", "", t));

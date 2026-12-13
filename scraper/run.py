@@ -16,7 +16,10 @@ SOURCES = [  # (module name, label, homepage)
     ("remoteok", "Remote OK", "https://remoteok.com"),
     ("remotive", "Remotive", "https://remotive.com"),
     ("arbeitnow", "Arbeitnow", "https://www.arbeitnow.com"),
+    ("govjobs", "GovJobs.ph (CSC postings)", "https://govjobs.ph"),
+    ("govasti", "DOST-ASTI careers", "https://asti.dost.gov.ph/transparency/careers/"),
 ]
+UNDATED = {"govasti"}  # no posting date on the page: posted_at is when we first saw the job
 MAX_AGE_DAYS = 60
 OUT_PATH = Path(__file__).resolve().parent.parent / "docs" / "jobs.json"
 TIME_FMT = "%Y-%m-%dT%H:%M:%SZ"
@@ -84,7 +87,10 @@ def build(new_jobs, previous, now, score):
 
     records = []
     fresh_ids = {job["id"] for job in new_jobs}
+    first_seen = {rec["id"]: rec["posted_at"] for rec in previous}
     for job in new_jobs:
+        if job["source"] in UNDATED and job["id"] in first_seen:
+            job = dict(job, posted_at=first_seen[job["id"]])
         result = score(job)
         if result is not None:
             records.append(_record(job, result))

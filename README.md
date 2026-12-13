@@ -38,5 +38,7 @@ Add a module in `scraper/sources/` with `fetch()` and `parse(text)`, a fixture, 
 - [Remote OK](https://remoteok.com)
 - [Remotive](https://remotive.com)
 - [Arbeitnow](https://www.arbeitnow.com)
+- [GovJobs.ph](https://govjobs.ph)
+- [DOST-ASTI careers](https://asti.dost.gov.ph/transparency/careers/)
 
 Remote OK, Remotive and Jobicy require a link back and their name on each listing: do not remove the "via" link from the cards.
