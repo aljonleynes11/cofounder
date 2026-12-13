@@ -1,0 +1,159 @@
+{
+ "comments": "Search results come 20 to a page. Pass ?page=2, ?page=3 and so on for more; there is no cursor on search. Cursor pagination (nextCursor) is only on /jobs/api, the browse feed. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1797007637,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 23,
+ "jobs": [
+  {
+   "title": "Flutter Developer",
+   "excerpt": "We are looking for a talented and experienced Flutter Developer to join our innovative team and contribute to the development and enhancement of our cutting-edge healthcare messaging app.",
+   "companyName": "Hivex",
+   "companySlug": "hivex",
+   "companyLogo": "https://cdn-images.himalayas.app/tscbts3inxevaxnd6lj8tvl4xm7v",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [],
+   "timezoneRestrictions": [
+    -11,
+    -10,
+    -9.5,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3.5,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    5.75,
+    6,
+    6.5,
+    7,
+    8,
+    8.75,
+    9,
+    9.5,
+    10,
+    10.5,
+    11,
+    12,
+    12.75,
+    13,
+    14
+   ],
+   "categories": [
+    "Flutter-Developer",
+    "Mobile-Application-Developer",
+    "Android-Developer",
+    "iOS-Developer",
+    "Cross-Platform-Developer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<p>We are looking for a talented and experienced <strong>Flutter Developer</strong> to join our innovative team and contribute to the development and enhancement of our cutting-edge healthcare messaging app.</p><h3>Requirements:</h3><ul>\n<li>3+ years of experience with Flutter.</li>\n<li>Proficiency in BLoC.</li>\n<li>Experience with SQLite.</li>\n<li>Familiarity with Kotlin and/or Swift is an advantage.</li>\n<li>Experience developing applications for multiple platforms: iOS, Android, Windows, and MacOS.</li>\n<li>Strong understanding of mobile application architecture and design.</li>\n<li>Ability to write clean, maintainable, and efficient code.</li>\n<li>Excellent problem-solving skills and attention to detail.</li>\n<li>Strong communication skills and the ability to work collaboratively in a team environment.</li>\n<li>English proficiency at a B2 level or higher.</li>\n</ul><h3>What We Offer:</h3><ul>\n<li>Remote job with the freedom to work from anywhere in the world.</li>\n<li>Flexible work schedule tailored to your life and work needs.</li>\n<li>Competitive and timely salary.</li>\n<li>Opportunities for professional growth and development.</li>\n<li>The chance to gain experience in various fields and participate in exciting projects.</li>\n<li>Your ideas and initiatives are always welcome and valued.</li>\n</ul><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1797007637,
+   "expiryDate": 1802191637,
+   "applicationLink": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849?utm_source=api",
+   "guid": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849"
+  },
+  {
+   "title": "Automations and AI Integration Expert (Permanent AU Dayshift, Remote/WFH - Phili",
+   "excerpt": "Category: Legal Location: Job Description: Automations and AI Integration Expert PERMANENT AU DAYSHIFT Remote/WFH - Philippines Reporting to Principal / Managing Lawyer / Operations Lead, as directed Core standard Accurate, confidential, practical and outcome-focused work VA Rate : $15AUD per hour (Negotiable) Role purpose: Build, integrate and maintain practical automation and AI systems that reduce manual work, improve accuracy, protect confidentiality and support better operational decision-making across the firm.",
+   "companyName": "Scale-X Solutions",
+   "companySlug": "scale-x-solutions",
+   "companyLogo": "",
+   "employmentType": "Full Time",
+   "minSalary": 15,
+   "maxSalary": 15,
+   "salaryPeriod": "hourly",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "AUD",
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "timezoneRestrictions": [
+    8
+   ],
+   "categories": [
+    "Automation-Engineering",
+    "AI-Integration",
+    "Systems-Integrations",
+    "Workflow-Automation",
+    "Software-Development",
+    "AI-Automations-Engineer",
+    "AI-Automation-Engineer",
+    "AI-Automation-Developer",
+    "AI-Workflow-Automation-Engineer",
+    "AI-Automation-Specialist",
+    "AI-And-Automation-Specialist",
+    "Developer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "Category: Legal <br><br>Location: <br><br><br><div><b>Job Description: Automations and AI Integration Expert<br><br>PERMANENT AU DAYSHIFT</b></div><div>Remote/WFH - Philippines<br>\n</div><div>\n<div><i>Reporting to Principal / Managing Lawyer / Operations Lead, as directed</i></div>\n<div>\n<i>Core standard Accurate, confidential, practical and outcome-focused wo</i>rk<br>VA Rate : $15AUD per hour (Negotiable)<br><br>\n</div>\n<div>\n<b>Role purpose:</b><br>\n</div>\n<div>Build, integrate and maintain practical automation and AI systems that reduce manual work, improve accuracy, protect confidentiality and support better operational decision-making across the firm.<br>\n</div>\n<h3><b>About the role</b></h3>\n<div><b>We are seeking a highly capable Automations and AI Integration Expert to design, build and deploy scalable automation systems for a professional services environment. This is a hands-on builder role, not a passive support role. The successful candidate will identify inefficiencies, convert them into practical automation opportunities, and deliver reliable tools that improve speed, consistency and accountability.<br><br></b></div>\n<div><b>The role will work closely with leadership and team members across operations, client service, finance, marketing and document workflows. The objective is to implement secure, well-documented automation and AI-enabled systems that reduce repetitive manual work while preserving professional judgment, confidentiality and quality<br></b></div>",
+   "pubDate": 1795826177,
+   "expiryDate": 1800295465,
+   "applicationLink": "https://himalayas.app/companies/scale-x-solutions/jobs/automations-and-ai-integration-expert-permanent-au-dayshift-remote-wfh-phili?utm_source=api",
+   "guid": "https://himalayas.app/companies/scale-x-solutions/jobs/automations-and-ai-integration-expert-permanent-au-dayshift-remote-wfh-phili"
+  },
+  {
+   "title": "Mobile App Developer (WFH, Project-Based)",
+   "excerpt": "We are seeking a Mobile App Developer for a one-time, project-based engagement focused on the enhancement, optimization, and improvement of an existing mobile application.",
+   "companyName": "Kwanii",
+   "companySlug": "kwanii",
+   "companyLogo": "https://cdn-images.himalayas.app/iazbjmdu9rptelllujr9pz99uzih",
+   "employmentType": "Contractor",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Philippines"
+   ],
+   "timezoneRestrictions": [
+    8
+   ],
+   "categories": [
+    "Mobile-Application-Developer",
+    "iOS-Developer",
+    "Android-Developer",
+    "Flutter-Developer",
+    "React-Native-Developer",
+    "Mobile-Application-Engineer"
+   ],
+   "parentCategories": [
+    "Developer"
+   ],
+   "description": "<p>We are seeking a <strong> Mobile App Developer</strong> for a <strong>one-time, project-based engagement</strong> focused on the enhancement, optimization, and improvement of an existing mobile application.</p><p>The developer will be responsible for assessing the current application and its codebase, identifying performance issues and areas for improvement, implementing approved enhancements, and ensuring that existing functionalities remain stable and reliable. The role will involve debugging, code optimization, API integration, performance testing, and resolution of identified technical issues.<br><br><strong>Responsibilities</strong></p><ul>\n<li>Review and assess the existing mobile application's source code, architecture, functionality, and overall performance.</li>\n<li>Identify technical issues, performance bottlenecks, bugs, and areas requiring improvement.</li>\n<li>Enhance and optimize existing mobile application features based on the approved project requirements.</li>\n<li>Improve application speed, responsiveness, stability, and overall user experience.</li>\n<li>Refactor and optimize existing code to improve maintainability, efficiency, and performance.</li>\n<li>Troubleshoot and resolve existing application bugs, crashes, errors, and technical issues.</li>\n<li>Review and improve existing API integrations, database interactions, and backend connectivity, where applicable.</li>\n<li>Implement approved enhancements and modifications without compromising existing appl",
+   "pubDate": 1796230321,
+   "expiryDate": 1797379200,
+   "applicationLink": "https://himalayas.app/companies/kwanii/jobs/mobile-app-developer-wfh-project-based?utm_source=api",
+   "guid": "https://himalayas.app/companies/kwanii/jobs/mobile-app-developer-wfh-project-based"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+name: Scrape jobs
+
+on:
+  schedule:
+    - cron: "0 22 * * *"  # 6AM in the Philippines
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests
+        run: python -m pytest tests -q
+
+      - name: Scrape jobs
+        run: python -m scraper.run
+        env:
+          MIN_MONTHLY_PHP: ${{ secrets.MIN_MONTHLY_PHP }}
+
+      - name: Commit and push jobs.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/jobs.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update jobs"
+            git push
+          fi
+
+      # Commits pushed with GITHUB_TOKEN do not trigger a Pages build, so this job deploys Pages itself.
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+
+      - uses: actions/deploy-pages@v5
+        id: deploy

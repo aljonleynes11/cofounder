@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-13T06:00:00Z",
+  "sources": [
+    {"name": "himalayas", "label": "Himalayas", "homepage": "https://himalayas.app", "ok": true, "fetched": 40, "kept": 2, "error": null},
+    {"name": "hackernews", "label": "Hacker News: Who is hiring", "homepage": "https://news.ycombinator.com", "ok": true, "fetched": 25, "kept": 1, "error": null},
+    {"name": "jobicy", "label": "Jobicy", "homepage": "https://jobicy.com", "ok": true, "fetched": 20, "kept": 1, "error": null},
+    {"name": "wwr", "label": "We Work Remotely", "homepage": "https://weworkremotely.com", "ok": false, "fetched": 0, "kept": 0, "error": "HTTPError: 503 Server Error"},
+    {"name": "remoteok", "label": "Remote OK", "homepage": "https://remoteok.com", "ok": true, "fetched": 100, "kept": 2, "error": null},
+    {"name": "remotive", "label": "Remotive", "homepage": "https://remotive.com", "ok": true, "fetched": 30, "kept": 1, "error": null},
+    {"name": "arbeitnow", "label": "Arbeitnow", "homepage": "https://www.arbeitnow.com", "ok": true, "fetched": 50, "kept": 1, "error": null}
+  ],
+  "jobs": [
+    {
+      "id": "a1b2c3d4e5f60001", "source": "himalayas",
+      "title": "Founding Engineer (Flutter)", "company": "Example Labs", "url": "https://example.com/jobs/1",
+      "posted_at": "2026-12-13T06:00:00Z", "expires_at": null,
+      "excerpt": "Early-stage team building a mobile app for small clinics. We need someone to own the Flutter client and shape the product with the founders.",
+      "location": "Worldwide", "tags": ["Flutter", "Dart", "Founding"],
+      "salary": {"min": 6000, "max": 9000, "currency": "USD", "period": "monthly"},
+      "score": 92, "tier": 1, "role_type": "founding", "employment": ["part-time"], "stack": ["flutter"],
+      "hours_fit": "good", "salary_php": {"min": 336000, "max": 504000},
+      "reasons": ["Founding role", "Matches your stack: flutter", "Part-time", "Open to UTC+8", "About PHP 336,000 to 504,000 a month"]
+    },
+    {
+      "id": "a1b2c3d4e5f60002", "source": "remoteok",
+      "title": "Client Leads Partner", "company": "Example Studio", "url": "https://example.com/jobs/2",
+      "posted_at": "2026-12-12T09:30:00Z", "expires_at": "2027-01-31T00:00:00Z",
+      "excerpt": "A small app studio needs a partner to bring in agency clients. Commission on every signed project, paid monthly.",
+      "location": "Remote", "tags": ["Sales", "Clients"],
+      "salary": null,
+      "score": 75, "tier": 2, "role_type": "lead", "employment": ["freelance"], "stack": [],
+      "hours_fit": "unknown", "salary_php": null,
+      "reasons": ["Client-lead role", "Freelance"]
+    },
+    {
+      "id": "a1b2c3d4e5f60003", "source": "jobicy",
+      "title": "Laravel Developer <img src=x onerror=alert(1)>", "company": "Sample Tech", "url": "https://example.com/jobs/3",
+      "posted_at": "2026-12-11T14:00:00Z", "expires_at": null,
+      "excerpt": "Maintain a Laravel 11 billing app with a small team. Contract work, mostly backend and queues.",
+      "location": "Worldwide", "tags": ["Laravel", "PHP"],
+      "salary": {"min": 4000, "max": null, "currency": "USD", "period": "monthly"},
+      "score": 68, "tier": 2, "role_type": "tech", "employment": ["contract"], "stack": ["laravel"],
+      "hours_fit": "good", "salary_php": {"min": 224000, "max": null},
+      "reasons": ["Tech role", "Matches your stack: laravel", "Contract", "From about PHP 224,000 a month"]
+    },
+    {
+      "id": "a1b2c3d4e5f60004", "source": "arbeitnow",
+      "title": "AI Data Annotator (flexible hours)", "company": "Example Data", "url": "https://example.com/jobs/4",
+      "posted_at": "2026-12-10T10:00:00Z", "expires_at": null,
+      "excerpt": "Label text and image data for an AI team. Work from home, pick your own shifts, paid per task.",
+      "location": "Remote", "tags": ["Annotation", "AI"],
+      "salary": {"min": null, "max": 15, "currency": "USD", "period": "hourly"},
+      "score": 40, "tier": 3, "role_type": "annotation", "employment": ["part-time"], "stack": [],
+      "hours_fit": "good", "salary_php": {"min": null, "max": 60000},
+      "reasons": ["Annotation work", "Part-time"]
+    },
+    {
+      "id": "a1b2c3d4e5f60005", "source": "remotive",
+      "title": "Game Playtester (PC)", "company": "Example Games", "url": "https://example.com/jobs/5",
+      "posted_at": "2026-12-09T12:00:00Z", "expires_at": null,
+      "excerpt": "Play pre-release builds and file clear bug reports. Paid per session.",
+      "location": "Remote", "tags": ["QA", "Games"],
+      "salary": null,
+      "score": 35, "tier": 3, "role_type": "playtest", "employment": ["freelance"], "stack": [],
+      "hours_fit": "unknown", "salary_php": null,
+      "reasons": ["Play testing", "Freelance"]
+    },
+    {
+      "id": "a1b2c3d4e5f60006", "source": "remoteok",
+      "title": "MQL5 Expert Advisor Developer", "company": "Example FX", "url": "https://example.com/jobs/6",
+      "posted_at": "2026-12-08T16:00:00Z", "expires_at": null,
+      "excerpt": "Build and test an expert advisor for MetaTrader 5. Fixed-price milestones, US market hours.",
+      "location": "Remote", "tags": ["MQL5", "Trading"],
+      "salary": {"min": 500, "max": 800, "currency": "USD", "period": "monthly"},
+      "score": 33, "tier": 3, "role_type": "trading", "employment": ["contract"], "stack": [],
+      "hours_fit": "bad", "salary_php": {"min": 28000, "max": 44800},
+      "reasons": ["Trading role", "Contract", "Hours fall outside your window"]
+    },
+    {
+      "id": "a1b2c3d4e5f60007", "source": "himalayas",
+      "title": "Technical Writer (API docs)", "company": "Example Docs", "url": "https://example.com/jobs/7",
+      "posted_at": "2026-12-05T08:00:00Z", "expires_at": null,
+      "excerpt": "Write and maintain developer docs for a payments API. Part-time, mostly async.",
+      "location": "Worldwide", "tags": ["Writing", "Docs"],
+      "salary": {"min": 2000, "max": 2000, "currency": "USD", "period": "monthly"},
+      "score": 30, "tier": 3, "role_type": "other", "employment": ["part-time"], "stack": [],
+      "hours_fit": "good", "salary_php": {"min": 112000, "max": 112000},
+      "reasons": ["Other role", "Part-time"]
+    },
+    {
+      "id": "a1b2c3d4e5f60008", "source": "hackernews",
+      "title": "Senior Backend Engineer (on-site)", "company": "Example Corp", "url": "https://example.com/jobs/8",
+      "posted_at": "2026-11-28T09:00:00Z", "expires_at": null,
+      "excerpt": "Scale our Go services on Kubernetes. Office based in New York, no remote option.",
+      "location": "New York, US", "tags": ["Go", "Kubernetes"],
+      "salary": {"min": 90000, "max": 130000, "currency": "USD", "period": "yearly"},
+      "score": 20, "tier": 3, "role_type": "tech", "employment": [], "stack": [],
+      "hours_fit": "bad", "salary_php": {"min": 420000, "max": 606667},
+      "reasons": ["Tech role", "On-site only"]
+    }
+  ]
+}

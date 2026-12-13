@@ -1,0 +1,44 @@
+{
+ "hits": [
+  {
+   "objectID": "50730705",
+   "parent_id": 50716606,
+   "story_id": 50716606,
+   "story_title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-02T15:50:14Z",
+   "comment_text": "Proofline | Founding Staff &#x2F; Principal Engineer | REMOTE worldwide | Full-time | €150K-€200K + Equity<p>I’m Mohsen, the founder of Proofline. We build a production agent that reviews pull requests against the infrastructure they’ll deploy into. A review might trace a Terraform change through the IAM permissions a service actually runs with, then show the engineer which evidence supports the finding.<p>The whole stack is Rust, however you don&#x27;t need to be an expert in Rust. We are extremely AI native and expect you to be able to scale your work with AI to equivalent of what was possible to do with a team of 10 engineers before AI.<p>We’re looking for 10+ years of software engineering experience, including building and operating multi-tenant SaaS and working hands-on with Terraform, Kubernetes, and AWS or Google Cloud. .<p>Berlin time zone overlap is preferred. We don’t sponsor visas. Base salary is localized, with founding-team equity. While fully remote, we do quarterly team gatherings in Berlin which means somewhat regular travel to Berlin is required.<p>To apply, open a small feature PR in our open-source CLI, Python or TypeScript SDK, or Chrome extension. Explain why you built it, who it helps and how you built it. Once it’s ready for review, email jobs@example.com with the PR link, your GitHub username, the role title, and a short note on your experience. You can email us while the PR is still open.<p>The ideal candidate has used Proofline (it&#x27;s free) and h"
+  },
+  {
+   "objectID": "50742258",
+   "parent_id": 50716606,
+   "story_id": 50716606,
+   "story_title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-03T07:54:32Z",
+   "comment_text": "StaysUp | AI Engineer &#x2F; Founding Engineer | REMOTE (2h CET overlap) | Full-time&#x2F;Contract<p>We build AgentBus: a distributed runtime for agents. We&#x27;re early and small, so you&#x27;ll work across the whole product. Source on GitHub: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;staysup&#x2F;agentbus\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;staysup&#x2F;agentbus</a><p>We&#x27;re looking for:<p>- Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React.<p>- Good systems design: queues, leases, fencing, distributed algorithms.<p>- Real fluency with AI coding agents, and a healthy suspicion of their output.<p>- A habit of checking how others solved a problem before designing your own.<p>We don&#x27;t read resumes. We look at work you&#x27;ve done. No public work? A pull request counts too.<p>Apply here: <a href=\"https:&#x2F;&#x2F;staysup.io&#x2F;apply\" rel=\"nofollow\">https:&#x2F;&#x2F;staysup.io&#x2F;apply</a>"
+  },
+  {
+   "objectID": "50854406",
+   "parent_id": 50716606,
+   "story_id": 50716606,
+   "story_title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-11T15:29:05Z",
+   "comment_text": "Consumer social app (stealth name) | Co-founder &amp; CTO | San Francisco (relocating; Europe-based for now) | Equity<p>I&#x27;m the founder of a consumer social app (iOS, Android and web), launching soon in Europe and the Americas, now heading to San Francisco. I&#x27;m looking for a technical co-founder with real equity, not an employee.<p>Stack: TypeScript API on Cloudflare Workers, Postgres, Expo (React Native) for iOS&#x2F;Android, Next.js for the web.<p>What you would own: security, scaling to millions of users, and production reliability.<p>French speaker strongly preferred (the founding team works in French).<p>Interested? DM me on X: @AdamLepell56172"
+  },
+  {
+   "objectID": "50844602",
+   "parent_id": 50716606,
+   "story_id": 50716606,
+   "story_title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-10T21:15:19Z",
+   "comment_text": "Multifactor (YC F25) | San Francisco | ONSITE | Full-time | Senior Software Engineer, Agent Infrastructure; Senior Full-Stack Engineer | $160k–$230k + 0.25%–0.5%<p>Multifactor is the best way to securely share online accounts with people and AI agents. You sign in to an account once, we keep that sign-in working, and a person or an agent uses the account through a link, without anyone being handed the password.<p>I&#x27;m Vivek, the founder. We are hiring two senior engineers:<p>Agent Infrastructure: own the AI agent that signs real people in to any website through a real browser, and the browsers it runs on. Signing in is the hardest step on the web to automate: every site does it differently, sites change without notice, and many treat any automated browser as an attack. You have shipped AI agents, automated real browsers at scale, and kept automation working on sites that fight it.<p>Full-Stack: own our core product, a security product centered on end-to-end encryption, built by fleets of coding agents that you direct and check. One TypeScript codebase: a web app, an API, browser extensions, and desktop and mobile apps.<p>We work in person in San Francisco, and we cannot sponsor a new visa. $15M seed round led by Nexus Venture Partners.<p>Agent Infrastructure: <a href=\"https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;multifactor&#x2F;jobs&#x2F;JR7YPJD-senior-software-engineer-agent-infrastructure\">https:&#x2F;&#x2F;www.ycombinator.com&#x2F;companies&#x2F;multifact"
+  },
+  {
+   "objectID": "50779805",
+   "parent_id": 50716606,
+   "story_id": 50716606,
+   "story_title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-06T01:09:06Z",
+   "comment_text": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs&#x2F;week<p>We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React&#x2F;TypeScript prototype and need a senior engineer to own the production foundation: Postgres&#x2F;Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027.<p>Apply at <a href=\"https:&#x2F;&#x2F;akademeiatech.com\" rel=\"nofollow\">https:&#x2F;&#x2F;akademeiatech.com</a> (Careers)."
+  }
+ ]
+}

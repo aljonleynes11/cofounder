@@ -1,0 +1,45 @@
+{
+  "about": "Full stack mobile developer and AI integration specialist, 6+ years, led 3 developers, based in the Philippines. Source: aljonleynes11.github.io/me",
+  "min_fit": 20,
+  "min_monthly_php": 0,
+  "rates_to_php": {"PHP": 1, "USD": 64.09, "EUR": 69.18, "GBP": 82.83, "CAD": 44.6, "AUD": 41.78, "SGD": 49.44, "INR": 0.69, "CHF": 74.32},
+  "rates_date": "2026-12-13",
+  "exclude_title_patterns": ["\\[for hire\\]", "seeking work", "^i('m| am) an? ", "\\bavailable for (hire|work)\\b"],
+  "roles": [
+    {"type": "founding", "points": 50, "title_patterns": ["co-?\\s?founder", "\\bcto\\b", "chief technology officer", "founding\\b.{0,40}\\b(engineer|developer|programmer)", "first engineer\\b"]},
+    {"type": "lead", "points": 20, "title_patterns": ["\\b(looking for|need|want|seeking)\\b.{0,40}\\b(chat ?bot|chat assistant|ai assistant|workflow automation|crm integration|(booking|appointment) (system|app)|lead capture|website|(accounting|ledger) automation)\\b", "\\[hiring\\]", "seeking (a )?freelancer", "(looking for|need|seeking|searching for) (an? |some )?.{0,40}\\b(developer|programmer|dev|coder|app builder)\\b", "\\bneed (an? |some )?.{0,20}\\b(app|website|web ?site|software|mvp)\\b.{0,30}\\b(built|made|developed|for my|for our)\\b"]},
+    {"type": "annotation", "points": 20, "title_patterns": ["annotat", "data label", "\\bai (trainer|tutor)", "\\brlhf\\b", "(search|ads|ai|content) (quality )?(rater|evaluator)", "model evaluat", "ai training"]},
+    {"type": "playtest", "points": 20, "title_patterns": ["play\\s?test", "game test", "\\bqa tester", "(game|mobile|app) qa\\b", "(app|user|product) tester", "\\bqa\\b.{0,20}\\bgames?\\b"]},
+    {"type": "trading", "points": 20, "title_patterns": ["\\btrader\\b", "\\btrading\\b", "\\bquant\\b", "\\bquantitative\\b", "\\bmt[45]\\b", "pine ?script", "expert advisor", "\\bforex\\b", "prop firm"]},
+    {"type": "tech", "points": 15, "title_patterns": ["(?<!business )\\bdeveloper", "software (engineer|architect)", "full.?stack", "front.?end", "back.?end", "\\b(mobile|android|ios|web|product|ai|ml|llm|automation|platform|applications?|agent|forward deployed)\\b.{0,20}\\bengineer", "engineer.{0,30}\\b(ai|mobile|web|software)\\b", "machine learning", "\\b(flutter|laravel|php|vue|n8n)\\b", "(tech|technical|engineering) lead", "\\bprogrammer", "\\b(ai|n8n|workflow|make\\.com)\\b.{0,30}\\b(automations?|integrations?)\\b", "\\bautomations?\\b.{0,20}\\b(ai|n8n)\\b", "head of (engineering|ai)\\b"]}
+  ],
+  "stack": {
+    "flutter": 12, "dart": 8, "laravel": 12, "php": 8, "vue": 8, "livewire": 8,
+    "stripe": 5, "supabase": 6, "firebase": 6, "google maps": 3,
+    "llm": 6, "llms": 6, "rag": 6, "ollama": 5, "n8n": 10, "make.com": 8, "ocr": 4,
+    "ai agent": 6, "ai agents": 6, "ai automation": 6, "openai": 4, "claude": 4,
+    "mobile app": 4, "mobile apps": 4, "react native": 3, "mysql": 2, "postgresql": 2,
+    "mql5": 8, "pine script": 6,
+    "ai chatbot": 8, "chatbot": 5, "ai chat assistant": 8, "ai assistant": 5, "workflow automation": 8,
+    "crm integration": 8, "booking system": 6, "appointment system": 6, "lead capture": 5,
+    "website development": 4, "web development": 3, "accounting automation": 8, "ledger automation": 8
+  },
+  "stack_cap": 40,
+  "employment_points": 10,
+  "employment_patterns": {"part-time": "part[\\s_-]?time|fractional", "contract": "\\bcontract(or)?\\b", "freelance": "freelanc"},
+  "hours_points": {"good": 15, "unknown": 0, "bad": -30},
+  "bad_phrases": [
+    "\\b(us|u\\.s\\.|usa|united states)[\\s-]+(only|based only)",
+    "\\b(us|u\\.s\\.) (citizens?|citizenship|work authorization|persons?)\\b",
+    "must (be|reside|live) (based |located )?in the (us|u\\.s\\.|united states)",
+    "authorized to work in the (us|u\\.s\\.|united states)",
+    "\\b(est|pst|cst|edt|pdt|eastern|pacific|us|u\\.s\\.) (business |working |work )?hours\\b",
+    "\\b(night|graveyard) shift",
+    "overlap with (est|pst|et|pt|us)\\b",
+    "\\bon-?site (only|role|position)"
+  ],
+  "bad_locations": ["us", "u.s", "u.s.", "usa", "united states", "canada", "uk", "united kingdom", "north america", "americas", "latam", "latin america", "brazil", "mexico", "argentina", "colombia", "peru", "chile"],
+  "onsite_words": "on-?site|in.person|hybrid|in.office",
+  "good_locations": ["world\\s?wide", "anywhere", "\\bglobal", "\\basia", "\\bapac\\b", "philippines", "australia", "\\beurope\\b", "\\bemea\\b", "\\bcet\\b", "\\beu\\b", "any time ?zone"],
+  "good_phrases": ["\\basync(hronous)?\\b", "work from anywhere", "(remote|hire|hiring|open)[\\s,(-]+(world\\s?wide|global(ly)?|anywhere)", "any time ?zone", "flexible (working )?hours", "\\b(apac|philippines)\\b", "(utc|gmt) ?\\+ ?8\\b"]
+}

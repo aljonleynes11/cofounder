@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cofounder feed</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="wrap">
+<header>
+<h1>Cofounder feed</h1>
+<p id="status" class="status" role="status"></p>
+</header>
+
+<section aria-label="Filters">
+<details class="filters">
+<summary>Filters</summary>
+<fieldset class="group">
+<legend>Role</legend>
+<div class="chips">
+<button type="button" class="chip" data-group="roles" data-value="founding" aria-pressed="false">Founding</button>
+<button type="button" class="chip" data-group="roles" data-value="lead" aria-pressed="false">Client leads</button>
+<button type="button" class="chip" data-group="roles" data-value="tech" aria-pressed="false">Tech</button>
+<button type="button" class="chip" data-group="roles" data-value="annotation" aria-pressed="false">Annotation</button>
+<button type="button" class="chip" data-group="roles" data-value="playtest" aria-pressed="false">Play testing</button>
+<button type="button" class="chip" data-group="roles" data-value="trading" aria-pressed="false">Trading</button>
+<button type="button" class="chip" data-group="roles" data-value="other" aria-pressed="false">Other</button>
+</div>
+</fieldset>
+
+<fieldset class="group">
+<legend>Employment</legend>
+<div class="chips">
+<button type="button" class="chip" data-group="emps" data-value="part-time" aria-pressed="false">Part-time</button>
+<button type="button" class="chip" data-group="emps" data-value="contract" aria-pressed="false">Contract</button>
+<button type="button" class="chip" data-group="emps" data-value="freelance" aria-pressed="false">Freelance</button>
+</div>
+</fieldset>
+
+<fieldset class="group">
+<legend>Hours</legend>
+<div class="chips">
+<button type="button" class="chip" data-group="hours" data-value="good" aria-pressed="false">Good</button>
+<button type="button" class="chip" data-group="hours" data-value="unknown" aria-pressed="false">Unknown</button>
+<button type="button" class="chip" data-group="hours" data-value="bad" aria-pressed="false">Bad</button>
+</div>
+</fieldset>
+
+<fieldset class="group">
+<legend>Source</legend>
+<div id="source-chips" class="chips"></div>
+</fieldset>
+</details>
+
+<div class="row">
+<label class="field search">
+<span>Search</span>
+<input id="q" type="search" autocomplete="off" placeholder="Words in title, company, text, tags">
+</label>
+<label class="field">
+<span>View</span>
+<select id="view">
+<option value="all">All</option>
+<option value="new">New</option>
+<option value="saved">Saved</option>
+<option value="applied">Applied</option>
+<option value="contacted">Contacted</option>
+<option value="hidden">Hidden</option>
+</select>
+</label>
+<label class="field">
+<span>Sort</span>
+<select id="sort">
+<option value="best">Best fit</option>
+<option value="newest">Newest</option>
+</select>
+</label>
+</div>
+
+<div class="summary-row">
+<p id="count" aria-live="polite"></p>
+<button type="button" id="clear" class="btn">Clear filters</button>
+</div>
+</section>
+
+<details class="hand">
+<summary>Check by hand (open these boards yourself)</summary>
+<div class="hand-groups">
+<h2>Founding</h2>
+<ul>
+<li><a href="https://www.ycombinator.com/cofounder-matching" target="_blank" rel="noopener">YC cofounder matching</a></li>
+<li><a href="https://www.workatastartup.com/jobs" target="_blank" rel="noopener">Work at a Startup</a></li>
+<li><a href="https://wellfound.com/jobs" target="_blank" rel="noopener">Wellfound</a></li>
+<li><a href="https://cofounderslab.com" target="_blank" rel="noopener">CoFoundersLab</a></li>
+<li><a href="https://www.reddit.com/r/cofounder/" target="_blank" rel="noopener">r/cofounder</a></li>
+</ul>
+<h2>Tech</h2>
+<ul>
+<li><a href="https://www.linkedin.com/jobs/search/?keywords=flutter%20OR%20laravel%20OR%20%22founding%20engineer%22&amp;f_WT=2" target="_blank" rel="noopener">LinkedIn</a></li>
+<li><a href="https://ph.indeed.com/jobs?q=flutter+remote" target="_blank" rel="noopener">Indeed PH</a></li>
+<li><a href="https://www.onlinejobs.ph/jobseekers/jobsearch" target="_blank" rel="noopener">OnlineJobs.ph</a></li>
+</ul>
+<h2>Client leads</h2>
+<ul>
+<li><a href="https://www.reddit.com/r/forhire/" target="_blank" rel="noopener">r/forhire</a></li>
+</ul>
+<h2>Annotation</h2>
+<ul>
+<li><a href="https://work.mercor.com/explore" target="_blank" rel="noopener">Mercor</a></li>
+<li><a href="https://www.oneforma.com/projects/" target="_blank" rel="noopener">OneForma</a></li>
+<li><a href="https://www.micro1.ai/experts/opportunities" target="_blank" rel="noopener">micro1</a></li>
+<li><a href="https://www.dataannotation.tech/" target="_blank" rel="noopener">DataAnnotation</a></li>
+<li><a href="https://outlier.ai" target="_blank" rel="noopener">Outlier</a></li>
+</ul>
+<h2>Play testing</h2>
+<ul>
+<li><a href="https://antidote.gg/" target="_blank" rel="noopener">Antidote</a></li>
+<li><a href="https://betafamily.com/" target="_blank" rel="noopener">Beta Family</a></li>
+<li><a href="https://www.utest.com/projects" target="_blank" rel="noopener">uTest</a></li>
+<li><a href="https://www.usertesting.com/get-paid-to-test" target="_blank" rel="noopener">UserTesting</a></li>
+<li><a href="https://www.testlio.com/careers" target="_blank" rel="noopener">Testlio</a></li>
+<li><a href="https://www.playtestcloud.com" target="_blank" rel="noopener">PlaytestCloud</a></li>
+</ul>
+<h2>Trading</h2>
+<ul>
+<li><a href="https://www.mql5.com/en/job" target="_blank" rel="noopener">MQL5 Freelance</a></li>
+<li><a href="https://ftmo.com" target="_blank" rel="noopener">FTMO</a> (prop firm, paid challenge)</li>
+<li><a href="https://www.topstep.com" target="_blank" rel="noopener">Topstep</a> (prop firm, paid challenge)</li>
+</ul>
+</div>
+</details>
+
+<ul id="feed" class="feed"></ul>
+
+<footer>
+<p id="lastrun"></p>
+</footer>
+</main>
+
+<div id="mail-backdrop" class="mail-backdrop" hidden></div>
+<aside id="mail" class="mail" role="dialog" aria-modal="true" aria-labelledby="mail-h" hidden>
+<h2 id="mail-h">Send email</h2>
+<label class="field">
+<span>From</span>
+<select id="mail-from">
+<option value="zoho">Company address (Zoho Mail)</option>
+<option value="gmail">Personal (Gmail)</option>
+</select>
+</label>
+<label class="field">
+<span>To</span>
+<input id="mail-to" type="text" autocomplete="off">
+</label>
+<label class="field">
+<span>Subject</span>
+<input id="mail-subject" type="text" autocomplete="off">
+</label>
+<label class="field">
+<span>Body</span>
+<textarea id="mail-body" rows="8"></textarea>
+</label>
+<div class="mail-actions">
+<button type="button" id="mail-open" class="btn">Open in Gmail</button>
+<button type="button" id="mail-copy" class="btn">Copy</button>
+<button type="button" id="mail-close" class="btn">Close</button>
+</div>
+<p id="mail-hint" class="note"></p>
+<p id="mail-status" class="note" role="status"></p>
+<label class="field">
+<span>Company address</span>
+<input id="mail-zoho-addr" type="email" autocomplete="off">
+</label>
+<label class="field">
+<span>Personal Gmail address</span>
+<input id="mail-gmail-addr" type="email" autocomplete="off">
+</label>
+<p class="note">Saved in this browser only. Never sent anywhere.</p>
+</aside>
+</body>
+</html>
