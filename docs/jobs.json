@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:51:49Z",
+ "generated_at": "2026-12-16T09:40:04Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 138,
-   "kept": 115,
+   "kept": 116,
    "error": null
   },
   {
@@ -15,8 +15,8 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 196,
-   "kept": 53,
+   "fetched": 198,
+   "kept": 56,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 94,
+   "kept": 104,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 6,
+   "kept": 11,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 12,
-   "kept": 3,
+   "fetched": 23,
+   "kept": 6,
    "error": null
   },
   {
@@ -79,7 +79,7 @@
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
    "fetched": 108,
-   "kept": 2,
+   "kept": 1,
    "error": null
   }
  ],
@@ -904,48 +904,6 @@
     "Contract",
     "Open to UTC+8",
     "About PHP 115,362 to 153,816 a month"
-   ]
-  },
-  {
-   "id": "abd1671146ce99e2",
-   "source": "himalayas",
-   "title": "Mobile App Developer (WFH, Project-Based)",
-   "company": "Kwanii",
-   "url": "https://himalayas.app/companies/kwanii/jobs/mobile-app-developer-wfh-project-based",
-   "posted_at": "2026-12-02T16:52:01Z",
-   "expires_at": "2026-12-16T00:00:00Z",
-   "location": "Philippines",
-   "tags": [
-    "Mobile Application Developer",
-    "iOS Developer",
-    "Android Developer",
-    "Flutter Developer",
-    "React Native Developer",
-    "Mobile Application Engineer"
-   ],
-   "salary": null,
-   "excerpt": "We are seeking a Mobile App Developer for a one-time, project-based engagement focused on the enhancement, optimization, and improvement of an existing mobile application. The developer will be responsible for assessing the current application and its codebase, identifying…",
-   "score": 77,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "flutter",
-    "dart",
-    "firebase",
-    "mobile app",
-    "react native"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: flutter, dart, firebase, mobile app, react native",
-    "Contract",
-    "Open to UTC+8",
-    "Salary not stated"
    ]
   },
   {
@@ -2231,13 +2189,46 @@
    ]
   },
   {
+   "id": "b99c92ce204fc901",
+   "source": "jobicy",
+   "title": "Principal Software Engineer - XTM One",
+   "company": "Filigran",
+   "url": "https://jobicy.com/jobs/162276-principal-software-engineer-xtm-one",
+   "posted_at": "2026-12-16T02:56:35Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "France, Germany, Italy, Portugal, Spain, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source,…",
+   "score": 54,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai agents",
+    "Says \"asynchronous\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "bbd0fe3ebdaac0a8",
    "source": "himalayas",
    "title": "Flutter Developer",
    "company": "Hivex",
    "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849",
-   "posted_at": "2026-12-11T16:47:17Z",
-   "expires_at": "2027-02-09T16:47:17Z",
+   "posted_at": "2026-12-15T16:51:03Z",
+   "expires_at": "2027-02-13T16:51:03Z",
    "location": "Worldwide",
    "tags": [
     "Flutter Developer",
@@ -3252,42 +3243,6 @@
    ]
   },
   {
-   "id": "b33f014c6a84c6f6",
-   "source": "govasti",
-   "title": "Junior AI Engineer (Project Technical Specialist I)",
-   "company": "DOST-ASTI",
-   "url": "https://asti.dost.gov.ph/wp-content/uploads/Job-Posting-PTS-I-PROPEL.pdf",
-   "posted_at": "2026-12-13T04:45:18Z",
-   "expires_at": "2026-12-15T15:59:59Z",
-   "location": "Quezon City",
-   "tags": [],
-   "salary": {
-    "min": 45694,
-    "max": 45694,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "Research and Development Division. Apply by 15 December 2026. Salary Grade 16. Full posting is a PDF.",
-   "score": 45,
-   "tier": 2,
-   "role_type": "gov",
-   "employment": [
-    "contract"
-   ],
-   "stack": [],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 45694,
-    "max": 45694
-   },
-   "reasons": [
-    "Government job",
-    "Contract",
-    "Philippine office hours",
-    "About PHP 45,694 a month"
-   ]
-  },
-  {
    "id": "e2a0a69cb4168280",
    "source": "govasti",
    "title": "Mobile Developer (Project Technical Specialist I)",
@@ -3624,6 +3579,37 @@
     "Tech role",
     "Matches your stack: vue, web development, postgresql",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "2a8748c6bf116fc5",
+   "source": "jobicy",
+   "title": "AI Platform Engineer",
+   "company": "Supabase",
+   "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
+   "posted_at": "2026-12-16T02:56:11Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Anywhere",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "supabase",
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: supabase, llm",
+    "Location: Anywhere",
     "Salary not stated"
    ]
   },
@@ -6158,6 +6144,36 @@
    ]
   },
   {
+   "id": "d3b7d2149dd14da5",
+   "source": "arbeitnow",
+   "title": "Senior Product Engineer",
+   "company": "prolific",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/prolific/remote-senior-product-engineer-240577",
+   "posted_at": "2026-12-16T06:55:28Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Se nior Product Engineer Engineering Prolific Prolific is not just another player in the AI space – we are the architects of the human data infrastructure that's reshaping the landscape of AI development. In a world where foundational AI technologies are increasingly…",
+   "score": 23,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "630c93ba942da70f",
    "source": "jobicy",
    "title": "Ai Solution Engineer - (Technology Support)",
@@ -6228,6 +6244,75 @@
    "reasons": [
     "Tech role",
     "Matches your stack: vue",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "6a1c4c2a180846f7",
+   "source": "jobicy",
+   "title": "Staff Developer Advocate, Enterprise - EMEA",
+   "company": "Temporal Technologies",
+   "url": "https://jobicy.com/jobs/162481-staff-developer-advocate-enterprise-emea",
+   "posted_at": "2026-12-16T02:59:51Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Germany",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 128000,
+    "max": 168000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Role Summary Enterprise engineering teams adopt Temporal when someone they trust shows them how. The Staff Developer Advocate, Enterprise (EMEA) is a field-facing technical practitioner embedded in our enterprise motion, focused on helping enterprise engineering teams across…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 737920,
+    "max": 968520
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Work hours not stated",
+    "About PHP 737,920 to 968,520 a month"
+   ]
+  },
+  {
+   "id": "601a924d287e4005",
+   "source": "arbeitnow",
+   "title": "Customs AI Integration & Automation Engineer (France)",
+   "company": "Customs Support Group",
+   "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+   "posted_at": "2026-12-15T18:31:30Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "IT & Tech",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "About Customs Support Group Customs Support Group (CSG) is the European market leader in customs services, operating across 15 countries. CSG is owned by private equity and a fast-growing, dynamic, data-driven company, dedicated to expanding its presence through strong organic…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -6358,6 +6443,84 @@
     "Contract",
     "Says \"US work authorization\"",
     "About PHP 640,900 to 1,014,758 a month"
+   ]
+  },
+  {
+   "id": "825b0a432a655ae6",
+   "source": "jobicy",
+   "title": "Fuse - AI Engineer, People Operations",
+   "company": "Silver.dev",
+   "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+   "posted_at": "2026-12-15T13:44:34Z",
+   "expires_at": "2027-01-14T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 50000,
+    "max": 60000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City, we partner with US finance companies, credit unions, and banks to transform their lending…",
+   "score": 17,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "supabase",
+    "llm",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 267042,
+    "max": 320450
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: supabase, llm, ai agents, claude",
+    "Contract",
+    "Only open to: LATAM",
+    "About PHP 267,042 to 320,450 a month"
+   ]
+  },
+  {
+   "id": "cb2908e0ebb82dd5",
+   "source": "remoteok",
+   "title": "Engineering - Internal AI Transformation",
+   "company": "ElevenLabs",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+   "posted_at": "2026-12-15T03:00:20Z",
+   "expires_at": null,
+   "location": "UK Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": 17,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "n8n",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, llm, rag, ai agents, claude",
+    "Only open to: UK Only",
+    "Salary not stated"
    ]
   },
   {
@@ -6655,6 +6818,48 @@
    ]
   },
   {
+   "id": "8f5cd719b111d2a2",
+   "source": "jobicy",
+   "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+   "company": "Silver.dev",
+   "url": "https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization",
+   "posted_at": "2026-12-15T13:43:33Z",
+   "expires_at": "2027-01-14T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 50000,
+    "max": 60000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Fuse Fuse is an AI-native fintech building the modern loan origination system, and the automation products around it, for US credit unions and banks. With Fuse 3.0 we rebuilt the product to be fast to implement and fully configurable, and rebuilt how we work around it:…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "supabase",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 267042,
+    "max": 320450
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: supabase, claude",
+    "Contract",
+    "Only open to: LATAM",
+    "About PHP 267,042 to 320,450 a month"
+   ]
+  },
+  {
    "id": "d8b615abd298ecb0",
    "source": "remoteok",
    "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
@@ -6767,6 +6972,40 @@
     "Matches your stack: php, vue, web development",
     "Says \"authorized to work in the US\"",
     "About PHP 453,971 to 534,083 a month"
+   ]
+  },
+  {
+   "id": "78e9491a6a3d5612",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer (f/m/x)",
+   "company": "CarOnSale",
+   "url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
+   "posted_at": "2026-12-16T02:59:15Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "You don't want another agency contract where someone else owns the architecture and you own the tickets. Here you pick the technology, design the architecture, and set the standards the backend runs on. 40,000 buyers. 20+ countries. 130,000 vehicles sold a year through one…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "Contract",
+    "Only open to: Brazil",
+    "Salary not stated"
    ]
   },
   {
@@ -6991,6 +7230,75 @@
     "Matches your stack: llms, ai agent, ai agents",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,442,025 a month"
+   ]
+  },
+  {
+   "id": "c5c6c08d80b895df",
+   "source": "jobicy",
+   "title": "Salesforce Developer (f/m/x)",
+   "company": "CarOnSale",
+   "url": "https://jobicy.com/jobs/162430-salesforce-developer-f-m-x",
+   "posted_at": "2026-12-16T02:58:45Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "40,000 buyers. 20+ countries. One Salesforce org carrying all of it. You own the two-way sync between Salesforce and our core platform, plus the migration off Aura and Visualforce that has been waiting for someone senior enough to do it properly. Location: Remote from anywhere…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Contract",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "27737e4c2ea5dabc",
+   "source": "hackernews",
+   "title": "Tech Lead – Marketplace (Spryker/PHP) & Tech Lead – ERP (TypeScript/React/AWS Lambda)",
+   "company": "June (by BridgeMaker)",
+   "url": "https://news.ycombinator.com/item?id=50906475",
+   "posted_at": "2026-12-15T15:56:26Z",
+   "expires_at": null,
+   "location": "HYBRID (3 days/week in office)",
+   "tags": [],
+   "salary": {
+    "min": 90000,
+    "max": 110000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "June (by BridgeMaker) | Tech Lead – Marketplace (Spryker/PHP) & Tech Lead – ERP (TypeScript/React/AWS Lambda) | Berlin Mitte | HYBRID (3 days/week in office) | Full-time | €90k–110k + VSOP We're building June, the digital infrastructure for European horticulture. Growers,…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 518850,
+    "max": 634150
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php",
+    "On-site or hybrid: HYBRID (3 days/week in office)",
+    "About PHP 518,850 to 634,150 a month"
    ]
   },
   {
@@ -7332,6 +7640,76 @@
    ]
   },
   {
+   "id": "104f56d7b1d472d1",
+   "source": "jobicy",
+   "title": "Junior Software Engineer",
+   "company": "PolicyMe",
+   "url": "https://jobicy.com/jobs/153164-junior-software-engineer-2",
+   "posted_at": "2026-12-16T02:56:01Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 80000,
+    "max": 110000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "Overview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first,…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "n8n",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 297333,
+    "max": 408833
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, postgresql",
+    "Only open to: Canada",
+    "About PHP 297,333 to 408,833 a month"
+   ]
+  },
+  {
+   "id": "dc2369da079b214b",
+   "source": "remoteok",
+   "title": "Safety Engineer (Backend Leaning)",
+   "company": "ElevenLabs",
+   "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
+   "posted_at": "2026-12-15T02:40:21Z",
+   "expires_at": null,
+   "location": "UK Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Only open to: UK Only",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "82a54d13a17a4f0a",
    "source": "jobicy",
    "title": "AI/ML Engineer — Generative AI Mission Systems",
@@ -7564,6 +7942,38 @@
    ]
   },
   {
+   "id": "8e7f878f55f9c434",
+   "source": "jobicy",
+   "title": "The Mobile First Company - Senior/Staff Mobile Engineer",
+   "company": "Silver.dev",
+   "url": "https://jobicy.com/jobs/169213-the-mobile-first-company-senior-staff-mobile-engineer",
+   "posted_at": "2026-12-15T13:42:15Z",
+   "expires_at": "2027-01-14T23:59:59Z",
+   "location": "Argentina",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About The Mobile-First Company Most tools for small businesses weren’t built for real operators. They were built for employees in offices, not people running a business from their phone. We’re changing that. We build mobile-first business software that feels like a consumer app,…",
+   "score": -4,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "mobile app",
+    "mobile apps",
+    "react native"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mobile app, mobile apps, react native",
+    "Only open to: Argentina",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "2e9a6d6cd05d3b3d",
    "source": "jobicy",
    "title": "Senior Full Stack Engineer",
@@ -7601,6 +8011,49 @@
     "Matches your stack: llms, web development, postgresql",
     "Only open to: USA",
     "About PHP 749,853 to 937,316 a month"
+   ]
+  },
+  {
+   "id": "35182b774d5f15c2",
+   "source": "himalayas",
+   "title": "Software Engineer - Remote",
+   "company": "CareerTEAM, LLC",
+   "url": "https://himalayas.app/companies/careerteam-llc/jobs/software-engineer-remote",
+   "posted_at": "2026-12-15T21:04:03Z",
+   "expires_at": "2027-02-13T21:04:03Z",
+   "location": "Philippines",
+   "tags": [
+    "Software Engineer",
+    "Full Stack Developer",
+    "Web Developer",
+    "Backend Engineer",
+    "Front End Developer"
+   ],
+   "salary": {
+    "min": 30000,
+    "max": 90000,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Job Title: Software Engineer - Remote Level: Mid-Level Location: Manila, Cebu, Davao (aside from Remote) Work Hours: Night Shift (10PM - 7am PHT) Pay Band: Php 30,000 - 90,000 It’s not just about the tech; it’s about the people! At Career TEAM we work to “accelerate the human…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 30000,
+    "max": 90000
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php, mysql",
+    "Says \"Night Shift\"",
+    "About PHP 30,000 to 90,000 a month"
    ]
   },
   {
@@ -7808,6 +8261,43 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "aed4a06c51e4f31c",
+   "source": "hackernews",
+   "title": "Software Engineer, Senior Software Engineer, Staff Software Engineer",
+   "company": "SalesJack",
+   "url": "https://news.ycombinator.com/item?id=50914156",
+   "posted_at": "2026-12-16T02:46:40Z",
+   "expires_at": null,
+   "location": "HYBRID (3 days/week in office)",
+   "tags": [],
+   "salary": {
+    "min": 130000,
+    "max": 240000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "SalesJack | Software Engineer, Senior Software Engineer, Staff Software Engineer | Toronto, ON | HYBRID (3 days/week in office) | CA$130K-CA$240K + equity SalesJack builds AI sales software for building-supply dealers: lumber yards, hardware stores, drywall and insulation…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 483167,
+    "max": 892000
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "On-site or hybrid: HYBRID (3 days/week in office)",
+    "About PHP 483,167 to 892,000 a month"
    ]
   },
   {
@@ -8186,6 +8676,45 @@
    ]
   },
   {
+   "id": "fa0112e748fb7b63",
+   "source": "jobicy",
+   "title": "Software Engineering Manager, Mobile Products",
+   "company": "NerdWallet",
+   "url": "https://jobicy.com/jobs/162427-software-engineering-manager-mobile-products",
+   "posted_at": "2026-12-16T02:58:44Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 160000,
+    "max": 294000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "At NerdWallet , we’re on a mission to bring clarity to all of life’s financial decisions and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow, take smart risks, and be unapologetically…",
+   "score": -8,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "mobile app",
+    "react native"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 854533,
+    "max": 1570205
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mobile app, react native",
+    "Says \"U.S. Citizenship\"",
+    "About PHP 854,533 to 1,570,205 a month"
+   ]
+  },
+  {
    "id": "e7f01e17b5d9c813",
    "source": "jobicy",
    "title": "Senior Software Engineer, Cloud Growth",
@@ -8259,6 +8788,36 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "c1ffc57efec56049",
+   "source": "remoteok",
+   "title": "Senior Forward Deployed Engineer, Post-Training",
+   "company": "NVIDIA",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+   "posted_at": "2026-12-15T08:20:21Z",
+   "expires_at": null,
+   "location": "UK Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "Do you want to help the world build custom AI? We're hiring a Senior Forward Deployed Engineer to drive technical engagement with partners and customers across NVIDIA's open model portfolio, including NVIDIA Nemotron and NVIDIA Cosmos. The mission is to turn open models into…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: UK Only",
+    "Salary not stated"
    ]
   },
   {
@@ -9108,6 +9667,36 @@
    ]
   },
   {
+   "id": "604fc1536bab5e2a",
+   "source": "remoteok",
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "company": "ElevenLabs",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
+   "posted_at": "2026-12-14T21:40:20Z",
+   "expires_at": null,
+   "location": "UK Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai assistant"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai assistant",
+    "Only open to: UK Only",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "58182d8507d01a32",
    "source": "jobicy",
    "title": "Senior Full Stack Engineer, Premium",
@@ -9696,6 +10285,51 @@
     "Matches your stack: n8n, llm, rag, ai agents",
     "Location: Anywhere in the World",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "2cd056854f0dc9f7",
+   "source": "himalayas",
+   "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+   "company": "FlexQ",
+   "url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+   "posted_at": "2026-12-16T01:14:04Z",
+   "expires_at": "2027-01-11T07:22:01Z",
+   "location": "Worldwide",
+   "tags": [
+    "Full Stack Engineer (Node.Js TypeScript)",
+    "Full Stack Developer (Node.Js TypeScript)",
+    "Full Stack Engineer (TypeScript Angular Node)",
+    "Full Stack Engineer (Angular React Node.Js)",
+    "Full Stack Engineer React Node.Js",
+    "Full Stack Developer (Angular Node)",
+    "Full Stack JavaScript Engineer",
+    "Full Stack Engineer"
+   ],
+   "salary": {
+    "min": 45,
+    "max": 60,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "We are FlexQ, a two-person team in Mexico City (). We build a desktop copilot for live calls: it runs on your own machine, keeps the context you give it, a resume and a job description or a project folder, and shows short hints in an overlay while you speak. It doesn't join the…",
+   "score": 40,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 461448,
+    "max": 615264
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 461,448 to 615,264 a month"
    ]
   },
   {
@@ -10427,6 +11061,40 @@
    ]
   },
   {
+   "id": "3ce2e0611cbeab21",
+   "source": "arbeitnow",
+   "title": "SEO Specialist",
+   "company": "TransPerfect",
+   "url": "https://www.arbeitnow.com/jobs/companies/transperfect/remote-seo-specialist-berlin-145852",
+   "posted_at": "2026-12-16T06:31:51Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Project Management",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Ready to turn SEO into measurable business growth? TransPerfect are looking for a strategic, data-driven SEO Specialist to support their digital department to help global brands expand into the German market. We're looking for a freelance expert to support businesses expanding…",
+   "score": 22,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: llm, llms",
+    "Freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "cf86b0a341eafe6a",
    "source": "hackernews",
    "title": "https://pumpup.com",
@@ -10575,6 +11243,34 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "5a63c4b0d44509a6",
+   "source": "hackernews",
+   "title": "Software Engineer – AI Projects",
+   "company": "Osean Labs K.K.",
+   "url": "https://news.ycombinator.com/item?id=50916734",
+   "posted_at": "2026-12-16T08:54:22Z",
+   "expires_at": null,
+   "location": "REMOTE (US)",
+   "tags": [],
+   "salary": null,
+   "excerpt": "Osean Labs K.K. | Software Engineer – AI Projects | REMOTE (US) | Contract Osean Labs K.K. is an AI training and evaluation company based in Osaka, Japan. We work with companies developing AI language models and intelligent systems, helping improve their coding and technical…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: REMOTE (US)",
+    "Salary not stated"
    ]
   },
   {
@@ -10846,6 +11542,37 @@
    "reasons": [
     "Matches your stack: llm, ai agent, ai agents, claude",
     "Only open to: Mexico",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "83ac4b951e2755f3",
+   "source": "remoteok",
+   "title": "Product Owner, Integrations",
+   "company": "agiloft",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963",
+   "posted_at": "2026-12-15T00:00:21Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "product"
+   ],
+   "salary": null,
+   "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With…",
+   "score": -10,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: workflow automation, llm, ai agents",
+    "Says \"US Only\"",
     "Salary not stated"
    ]
   },
