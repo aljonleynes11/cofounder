@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:40:04Z",
+ "generated_at": "2026-12-17T01:58:25Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 138,
-   "kept": 116,
+   "kept": 117,
    "error": null
   },
   {
@@ -15,8 +15,8 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 198,
-   "kept": 56,
+   "fetched": 200,
+   "kept": 58,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 104,
+   "kept": 111,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 16,
+   "kept": 18,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "kept": 4,
    "error": null
   },
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 23,
-   "kept": 6,
+   "fetched": 13,
+   "kept": 7,
    "error": null
   },
   {
@@ -78,8 +78,8 @@
    "label": "DOST-ASTI careers",
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
-   "fetched": 108,
-   "kept": 1,
+   "fetched": 111,
+   "kept": 2,
    "error": null
   }
  ],
@@ -2834,6 +2834,43 @@
    ]
   },
   {
+   "id": "932fa44b401c507a",
+   "source": "himalayas",
+   "title": "WordPress Programmer (DH - 01232025 - WP)",
+   "company": "Rippedboxstation",
+   "url": "https://himalayas.app/companies/rippedboxstation/jobs/wordpress-programmer-dh-01232025-wp",
+   "posted_at": "2026-12-16T19:32:50Z",
+   "expires_at": "2027-01-15T04:27:17Z",
+   "location": "Philippines",
+   "tags": [
+    "WordPress Developer",
+    "PHP Developer",
+    "Backend Engineer",
+    "WordPress Specialist",
+    "WordPress Engineer",
+    "WordPress Development",
+    "Developer"
+   ],
+   "salary": null,
+   "excerpt": "Position: WordPress Programmer Number of hours: 40 hours/week Schedule: UK Time Tasks required: Manage and maintain the backend of the WordPress website. Ensure smooth operation and performance of the WordPress platform. Must have a minimum of 1 year of experience in WordPress.…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "4a510075c47295cb",
    "source": "himalayas",
    "title": "Back End Engineer [Remote PH]",
@@ -2963,43 +3000,6 @@
    ],
    "salary": null,
    "excerpt": "⚠️ We Prioritize Candidates from the Republic of the Philippines 🇵🇭 ⚠️ And those who actually read the full job description 🧠 Job Title: Shopify _WordPress Developer Job Category: Full-time, remote setup Work Schedule: 9:00 AM - 6:00 PM Pacific Time; 12:00 AM - 9:00 AM…",
-   "score": 50,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "laravel",
-    "php"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: laravel, php",
-    "Open to UTC+8",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "932fa44b401c507a",
-   "source": "himalayas",
-   "title": "WordPress Programmer (DH - 01232025 - WP)",
-   "company": "Rippedboxstation",
-   "url": "https://himalayas.app/companies/rippedboxstation/jobs/wordpress-programmer-dh-01232025-wp",
-   "posted_at": "2026-10-17T17:30:02Z",
-   "expires_at": "2026-12-16T17:30:01Z",
-   "location": "Philippines",
-   "tags": [
-    "WordPress Developer",
-    "PHP Developer",
-    "Backend Engineer",
-    "WordPress Specialist",
-    "WordPress Engineer",
-    "WordPress Development",
-    "Developer"
-   ],
-   "salary": null,
-   "excerpt": "Position: WordPress Programmer Number of hours: 40 hours/week Schedule: UK Time Tasks required: Manage and maintain the backend of the WordPress website. Ensure smooth operation and performance of the WordPress platform. Must have a minimum of 1 year of experience in WordPress.…",
    "score": 50,
    "tier": 2,
    "role_type": "tech",
@@ -3240,6 +3240,42 @@
     "Matches your stack: vue",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "545eb44d981c2778",
+   "source": "govasti",
+   "title": "Full Stack Developer (Project Technical Specialist I)",
+   "company": "DOST-ASTI",
+   "url": "https://asti.dost.gov.ph/wp-content/uploads/Publication-of-Vacant-Position-Project-Based-AqWaNetIO_SG-16_PTS1_Full-Stack-Developer-3.pdf",
+   "posted_at": "2026-12-17T01:58:25Z",
+   "expires_at": "2026-12-18T15:59:59Z",
+   "location": "Quezon City",
+   "tags": [],
+   "salary": {
+    "min": 45694,
+    "max": 45694,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Solutions and Services Engineering Division. Apply by 18 December 2026. Salary Grade 16. Full posting is a PDF.",
+   "score": 45,
+   "tier": 2,
+   "role_type": "gov",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 45694,
+    "max": 45694
+   },
+   "reasons": [
+    "Government job",
+    "Contract",
+    "Philippine office hours",
+    "About PHP 45,694 a month"
    ]
   },
   {
@@ -4310,6 +4346,39 @@
    ]
   },
   {
+   "id": "50b48e488202461f",
+   "source": "himalayas",
+   "title": "Sr. \"Rock Star\" Web Developer For U.S. Digital Marketing Agency",
+   "company": "Gloss",
+   "url": "https://himalayas.app/companies/gloss/jobs/sr-rock-star-web-developer-for-u-s-digital-marketing-agency",
+   "posted_at": "2026-12-16T17:27:17Z",
+   "expires_at": "2027-02-14T17:27:17Z",
+   "location": "Philippines",
+   "tags": [
+    "Web Developer",
+    "WordPress Developer",
+    "PHP Developer",
+    "Full Stack Developer"
+   ],
+   "salary": null,
+   "excerpt": "Gloss is a U.S. based digital marketing agency founded in 2007, and we've had a full-time Filipino staff since 2008. We are seeking a full-time, senior level \"Rock Star\" Web Developer with at least 5 years experience who can work from home in the Philippines. This is a dynamic…",
+   "score": 38,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "2508a37bfa6540ec",
    "source": "jobicy",
    "title": "Senior Backend Engineer (Data serving)",
@@ -4774,6 +4843,34 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "2b7cdfb21af45b13",
+   "source": "hackernews",
+   "title": "Staff Platform Engineer",
+   "company": "Ojin",
+   "url": "https://news.ycombinator.com/item?id=50919474",
+   "posted_at": "2026-12-16T13:38:59Z",
+   "expires_at": null,
+   "location": "HYBRID (Berlin) or REMOTE (CET ±2h)",
+   "tags": [],
+   "salary": null,
+   "excerpt": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time Hi HN! I'm Seema, Tech Recruiter at Ojin. We build real-time AI agents with a face and a voice, running on a globally distributed GPU fabric and we're now opening our technology up as a developer…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Location: HYBRID (Berlin) or REMOTE (CET ±2h)",
     "Salary not stated"
    ]
   },
@@ -5309,6 +5406,36 @@
     "Tech role",
     "Matches your stack: ai agent",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f9a12d4d363dc839",
+   "source": "jobicy",
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "company": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/169475-full-stack-engineer-frontend-leaning-elevenai",
+   "posted_at": "2026-12-16T10:47:36Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Bulgaria, Czechia, Denmark, Germany, Hungary, Ireland, Sweden, Switzerland, UAE, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": 35,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai assistant"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai assistant",
+    "Says \"GMT+8\"",
     "Salary not stated"
    ]
   },
@@ -6404,6 +6531,36 @@
    ]
   },
   {
+   "id": "01ddf8ab2a3ade0f",
+   "source": "jobicy",
+   "title": "Full-Stack Engineer (Backend Leaning) - Poland",
+   "company": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/169469-full-stack-engineer-backend-leaning-poland",
+   "posted_at": "2026-12-16T10:46:50Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ElevenLabs was founded by two Poles, and we're now building our strongest engineering teams in Poland. Teams here own products used by millions and some of the hardest problems in AI, with the autonomy to set direction and ship fast. We back our people in becoming recognised…",
+   "score": 20,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "8730d4a8da6f7353",
    "source": "hackernews",
    "title": "AI Engineer (Forward Deployed)",
@@ -6668,6 +6825,48 @@
     "Matches your stack: workflow automation, llms, rag",
     "Contract",
     "Says \"overlap with US\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "1cf28547c7e3f7af",
+   "source": "wwr",
+   "title": "Senior Software Engineer",
+   "company": "Collaboration.Ai",
+   "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1",
+   "posted_at": "2026-12-16T18:35:56Z",
+   "expires_at": "2027-01-15T18:35:56Z",
+   "location": "Anywhere in the World",
+   "tags": [
+    "Back-End Programming",
+    "Docker",
+    "GraphQL",
+    "Java",
+    "PostgreSQL",
+    "Python",
+    "Large Language Models (LLMs)",
+    "Kubernetes"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: Minneapolis, MN URL: https://collaboration.ai Who We Are Collaboration.Ai is a mission-focused, AI-powered software and services company based in Minnesota, with employees, partners, and customers around the world. We unite people, technology, and purpose to…",
+   "score": 13,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai, claude, postgresql",
+    "Says \"U.S. citizenship\"",
     "Salary not stated"
    ]
   },
@@ -7302,6 +7501,54 @@
    ]
   },
   {
+   "id": "c94b774e64a3abc3",
+   "source": "remotive",
+   "title": "Tech Lead Full-Stack Rails Engineer",
+   "company": "Mitre Media",
+   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
+   "posted_at": "2026-12-14T20:34:41Z",
+   "expires_at": null,
+   "location": "USA, Canada, USA timezones",
+   "tags": [
+    "api",
+    "CSS",
+    "docker",
+    "elasticsearch",
+    "fullstack",
+    "html",
+    "javascript",
+    "kubernetes"
+   ],
+   "salary": {
+    "min": 170000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "mysql",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 907942,
+    "max": 1068167
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, mysql, postgresql",
+    "Only open to: USA, Canada, USA timezones",
+    "About PHP 907,942 to 1,068,167 a month"
+   ]
+  },
+  {
    "id": "280490dbcea80ccf",
    "source": "jobicy",
    "title": "Senior Software Engineer, Internal Tools & AI Automation",
@@ -7443,51 +7690,43 @@
    ]
   },
   {
-   "id": "c94b774e64a3abc3",
-   "source": "remotive",
-   "title": "Tech Lead Full-Stack Rails Engineer",
-   "company": "Mitre Media",
-   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-   "posted_at": "2026-11-14T20:33:53Z",
-   "expires_at": null,
-   "location": "USA, Canada, USA timezones",
+   "id": "2960795db021911f",
+   "source": "jobicy",
+   "title": "Senior Software Engineer",
+   "company": "PolicyMe",
+   "url": "https://jobicy.com/jobs/169411-senior-software-engineer-38",
+   "posted_at": "2026-12-16T10:38:02Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Canada",
    "tags": [
-    "api",
-    "CSS",
-    "docker",
-    "elasticsearch",
-    "fullstack",
-    "html",
-    "javascript",
-    "kubernetes"
+    "Software Engineering"
    ],
    "salary": {
-    "min": 170000,
-    "max": 200000,
-    "currency": "USD",
+    "min": 160000,
+    "max": 195000,
+    "currency": "CAD",
     "period": "yearly"
    },
-   "excerpt": "About Mitre Media Mitre Media is redefining FinTech with AI-driven tools that empower millions of investors. Our portfolio, including Dividend.com and MutualFunds.com, leverages LLMs to deliver novel data insights and visually rich user experiences. For over a decade, we’ve…",
-   "score": 1,
+   "excerpt": "Overview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first,…",
+   "score": 0,
    "tier": 2,
    "role_type": "tech",
    "employment": [],
    "stack": [
-    "llm",
-    "llms",
-    "mysql",
-    "postgresql"
+    "n8n",
+    "postgresql",
+    "web development"
    ],
    "hours_fit": "bad",
    "salary_php": {
-    "min": 907942,
-    "max": 1068167
+    "min": 594667,
+    "max": 724750
    },
    "reasons": [
     "Tech role",
-    "Matches your stack: llm, llms, mysql, postgresql",
-    "Only open to: USA, Canada, USA timezones",
-    "About PHP 907,942 to 1,068,167 a month"
+    "Matches your stack: n8n, web development, postgresql",
+    "Only open to: Canada",
+    "About PHP 594,667 to 724,750 a month"
    ]
   },
   {
@@ -8264,6 +8503,43 @@
    ]
   },
   {
+   "id": "a696c150184887e5",
+   "source": "hackernews",
+   "title": "Senior Software Engineer, Software Engineer",
+   "company": "Exponent",
+   "url": "https://news.ycombinator.com/item?id=50922007",
+   "posted_at": "2026-12-16T16:37:54Z",
+   "expires_at": null,
+   "location": "HYBRID",
+   "tags": [],
+   "salary": {
+    "min": 175000,
+    "max": 190000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Exponent | Senior Software Engineer, Software Engineer | New York City (Flatiron) | HYBRID | Full-time | Senior $175k-$190k, Software Engineer $130k-$145k, plus bonus and equity | https://exponentfi.com/careers Exponent is a fintech for franchise and multi-unit restaurant…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 934646,
+    "max": 1014758
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "On-site or hybrid: HYBRID",
+    "About PHP 934,646 to 1,014,758 a month"
+   ]
+  },
+  {
    "id": "aed4a06c51e4f31c",
    "source": "hackernews",
    "title": "Software Engineer, Senior Software Engineer, Staff Software Engineer",
@@ -8788,6 +9064,168 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "fafd1869f46804ed",
+   "source": "jobicy",
+   "title": "Senior Developer, Device Trust",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/169486-senior-developer-device-trust",
+   "posted_at": "2026-12-16T15:23:32Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 153000,
+    "max": 214000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 817148,
+    "max": 1142938
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada, USA",
+    "About PHP 817,148 to 1,142,938 a month"
+   ]
+  },
+  {
+   "id": "28cee214138016a0",
+   "source": "jobicy",
+   "title": "Forward Deployed Engineer, AI Adoption Acceleration",
+   "company": "Kong Inc.",
+   "url": "https://jobicy.com/jobs/169315-forward-deployed-engineer-ai-adoption-acceleration",
+   "posted_at": "2026-12-16T09:40:07Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "5012934b04bf3767",
+   "source": "jobicy",
+   "title": "Senior Full-stack Engineer (Java/Go) - Media (Mexico)",
+   "company": "Truelogic",
+   "url": "https://jobicy.com/jobs/169307-senior-full-stack-engineer-java-go-media-mexico",
+   "posted_at": "2026-12-16T09:38:57Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Mexico",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Mexico",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "46aeb09d397f43ad",
+   "source": "jobicy",
+   "title": "Senior Full-stack Engineer (Java/Go) - Media (Brazil)",
+   "company": "Truelogic",
+   "url": "https://jobicy.com/jobs/169295-senior-full-stack-engineer-java-go-media-brazil",
+   "posted_at": "2026-12-16T09:36:37Z",
+   "expires_at": "2027-01-15T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "115022ebd13f6d86",
+   "source": "remoteok",
+   "title": "Staff Engineer AI Native Commerce",
+   "company": "Reign",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+   "posted_at": "2026-12-15T16:00:22Z",
+   "expires_at": null,
+   "location": "U.S.",
+   "tags": [
+    "marketing",
+    "ops",
+    "engineer",
+    "ecommerce",
+    "shopify"
+   ],
+   "salary": null,
+   "excerpt": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money, with the least headache, on their own…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: U.S.",
+    "Salary not stated"
    ]
   },
   {
@@ -9664,36 +10102,6 @@
     "Matches your stack: llm",
     "On-site or hybrid: NYC - hybrid",
     "About PHP 961,350 to 1,201,688 a month"
-   ]
-  },
-  {
-   "id": "604fc1536bab5e2a",
-   "source": "remoteok",
-   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
-   "company": "ElevenLabs",
-   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
-   "posted_at": "2026-12-14T21:40:20Z",
-   "expires_at": null,
-   "location": "UK Only",
-   "tags": [
-    "programming"
-   ],
-   "salary": null,
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
-   "score": -10,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "ai assistant"
-   ],
-   "hours_fit": "bad",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: ai assistant",
-    "Only open to: UK Only",
-    "Salary not stated"
    ]
   },
   {
@@ -10679,6 +11087,52 @@
    ]
   },
   {
+   "id": "bff775839706d4ae",
+   "source": "himalayas",
+   "title": "Business Operations & AI Transformation Lead",
+   "company": "Urrly",
+   "url": "https://himalayas.app/companies/urrly/jobs/business-operations-ai-transformation-lead",
+   "posted_at": "2026-12-16T21:37:37Z",
+   "expires_at": "2027-02-14T21:37:37Z",
+   "location": "Argentina, Bolivia, Brazil, Brunei Darussalam, Cambodia, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Paraguay, Peru, Philippines, Singapore, Suriname, Thailand, Timor-Leste, Uruguay, Venezuela, Vietnam",
+   "tags": [
+    "Business Operations Lead",
+    "Operations Manager",
+    "Business Analyst",
+    "Process Improvement Specialist",
+    "Business Transformation Manager",
+    "AI Transformation Lead",
+    "AI Operations Lead",
+    "Business AI Lead"
+   ],
+   "salary": {
+    "min": 3500,
+    "max": 5000,
+    "currency": "USD",
+    "period": "monthly"
+   },
+   "excerpt": "Business Operations & AI Transformation Lead Own the changes that make a growing healthcare business run better—from identifying workflow bottlenecks to implementing AI-enabled solutions and helping teams adopt them. Join a rapidly growing healthcare technology company…",
+   "score": 37,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "n8n",
+    "claude",
+    "workflow automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 224315,
+    "max": 320450
+   },
+   "reasons": [
+    "Matches your stack: n8n, workflow automation, claude",
+    "Open to UTC+8",
+    "About PHP 224,315 to 320,450 a month"
+   ]
+  },
+  {
    "id": "41296245d730b8ff",
    "source": "himalayas",
    "title": "Agentic AI Lead (Architect)",
@@ -10755,52 +11209,6 @@
     "Matches your stack: n8n, make.com, claude",
     "Open to UTC+8",
     "About PHP 57,681 to 76,908 a month"
-   ]
-  },
-  {
-   "id": "bff775839706d4ae",
-   "source": "himalayas",
-   "title": "Business Operations & AI Transformation Lead",
-   "company": "Urrly",
-   "url": "https://himalayas.app/companies/urrly/jobs/business-operations-ai-transformation-lead",
-   "posted_at": "2026-11-19T17:17:47Z",
-   "expires_at": "2026-12-16T21:31:31Z",
-   "location": "Argentina, Bolivia, Brazil, Brunei Darussalam, Cambodia, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French Guiana, Guyana, Indonesia, Lao People's Democratic Republic, Malaysia, Myanmar, Paraguay, Peru, Philippines, Singapore, Suriname, Thailand, Timor-Leste, Uruguay, Venezuela, Vietnam",
-   "tags": [
-    "Business Operations Lead",
-    "Operations Manager",
-    "Business Analyst",
-    "Process Improvement Specialist",
-    "Business Transformation Manager",
-    "AI Transformation Lead",
-    "AI Operations Lead",
-    "Business AI Lead"
-   ],
-   "salary": {
-    "min": 3500,
-    "max": 5000,
-    "currency": "USD",
-    "period": "monthly"
-   },
-   "excerpt": "Business Operations & AI Transformation Lead Own the changes that make a growing healthcare business run better—from identifying workflow bottlenecks to implementing AI-enabled solutions and helping teams adopt them. Join a rapidly growing healthcare technology company…",
-   "score": 37,
-   "tier": 3,
-   "role_type": "other",
-   "employment": [],
-   "stack": [
-    "n8n",
-    "claude",
-    "workflow automation"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 224315,
-    "max": 320450
-   },
-   "reasons": [
-    "Matches your stack: n8n, workflow automation, claude",
-    "Open to UTC+8",
-    "About PHP 224,315 to 320,450 a month"
    ]
   },
   {
@@ -11030,6 +11438,38 @@
    ]
   },
   {
+   "id": "36a163d0cee8b133",
+   "source": "arbeitnow",
+   "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+   "company": "Sidekick Network GmbH & Co. KG",
+   "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+   "posted_at": "2026-12-16T15:30:51Z",
+   "expires_at": null,
+   "location": "Bonn",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "salary": null,
+   "excerpt": "For a long-term EU cloud and edge infrastructure project, we are looking for an experienced Go / Kubernetes Platform Engineer to join an international engineering team. The project focuses on developing a distributed, provider-independent cloud platform, incl. multi-cloud…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract",
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract, freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "47f7fa0b4d97b4b6",
    "source": "arbeitnow",
    "title": "Detection & Security Automation Engineer (m/w/d)",
@@ -11160,6 +11600,39 @@
     "Matches your stack: llm, llms, ai agents, stripe, openai, claude",
     "Contract",
     "Only open to: Argentina",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "a99697fa00b8c4ee",
+   "source": "wwr",
+   "title": "GTM AI Systems, Revenue Ops",
+   "company": "TRM Labs",
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops",
+   "posted_at": "2026-12-16T17:00:30Z",
+   "expires_at": "2027-01-15T17:00:07Z",
+   "location": "Latin America Only",
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: São Paulo, Brazil Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
+   "score": 2,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llm",
+    "n8n",
+    "ai agent",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: n8n, llm, ai agent, ai agents, claude",
+    "Says \"overlap with US\"",
     "Salary not stated"
    ]
   },
