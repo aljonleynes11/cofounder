@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T01:58:25Z",
+ "generated_at": "2026-12-18T01:04:39Z",
  "sources": [
   {
    "name": "himalayas",
    "label": "Himalayas",
    "homepage": "https://himalayas.app",
    "ok": true,
-   "fetched": 138,
-   "kept": 117,
+   "fetched": 139,
+   "kept": 120,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 111,
+   "kept": 127,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 18,
+   "kept": 16,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 13,
-   "kept": 7,
+   "fetched": 21,
+   "kept": 10,
    "error": null
   },
   {
@@ -78,7 +78,7 @@
    "label": "DOST-ASTI careers",
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
-   "fetched": 111,
+   "fetched": 113,
    "kept": 2,
    "error": null
   }
@@ -148,6 +148,51 @@
    ]
   },
   {
+   "id": "d640904054ec8e76",
+   "source": "himalayas",
+   "title": "Founding Harness Engineer",
+   "company": "Clera",
+   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690",
+   "posted_at": "2026-12-17T02:49:39Z",
+   "expires_at": "2027-02-15T02:49:39Z",
+   "location": "Worldwide",
+   "tags": [
+    "Harness Engineer",
+    "Harness Engineering",
+    "Founding Engineer",
+    "Harness Design Release Engineer",
+    "Wiring Harness Engineer",
+    "Hardware Engineer",
+    "Electrical Hardware Engineer",
+    "Principal Engineer"
+   ],
+   "salary": {
+    "min": 60000,
+    "max": 60000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About the Role Join an early-stage AI company building an AI coworker for teams. As Founding Harness Engineer, you will create the runtime and safeguards that help tool-using agents take useful initiative and reliably complete real work. What You'll Do Design and build the agent…",
+   "score": 71,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 320450,
+    "max": 320450
+   },
+   "reasons": [
+    "Founding or cofounder role",
+    "Matches your stack: llm",
+    "Open to UTC+8",
+    "About PHP 320,450 a month"
+   ]
+  },
+  {
    "id": "8fab12e8644d2517",
    "source": "himalayas",
    "title": "Industry CTO - Financial Services",
@@ -184,7 +229,7 @@
   {
    "id": "0da59876f7a19cab",
    "source": "hackernews",
-   "title": "Founding Backend Engineer (Go), Founding AI Engineer",
+   "title": "CTO, Founding Engineer",
    "company": "Starloom AI",
    "url": "https://news.ycombinator.com/item?id=50905278",
    "posted_at": "2026-12-15T14:24:12Z",
@@ -192,7 +237,7 @@
    "location": "REMOTE (worldwide)",
    "tags": [],
    "salary": null,
-   "excerpt": "Starloom AI | Founding Backend Engineer (Go), Founding AI Engineer | REMOTE (worldwide) | Equity now, salary + equity after funding Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its…",
+   "excerpt": "Starloom AI | CTO, Founding Engineer | REMOTE (worldwide) | Founding equity now, salary + equity once funded Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration…",
    "score": 70,
    "tier": 1,
    "role_type": "founding",
@@ -907,6 +952,48 @@
    ]
   },
   {
+   "id": "abd1671146ce99e2",
+   "source": "himalayas",
+   "title": "Mobile App Developer (WFH, Project-Based)",
+   "company": "Kwanii",
+   "url": "https://himalayas.app/companies/kwanii/jobs/mobile-app-developer-wfh-project-based",
+   "posted_at": "2026-12-17T21:18:32Z",
+   "expires_at": "2027-02-15T21:18:32Z",
+   "location": "Philippines",
+   "tags": [
+    "Mobile Application Developer",
+    "iOS Developer",
+    "Android Developer",
+    "Flutter Developer",
+    "React Native Developer",
+    "Mobile Application Engineer"
+   ],
+   "salary": null,
+   "excerpt": "We are seeking a Mobile App Developer for a one-time, project-based engagement focused on the enhancement, optimization, and improvement of an existing mobile application. The developer will be responsible for assessing the current application and its codebase, identifying…",
+   "score": 77,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "flutter",
+    "dart",
+    "firebase",
+    "mobile app",
+    "react native"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: flutter, dart, firebase, mobile app, react native",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "bf5f1a7dfc7769d5",
    "source": "himalayas",
    "title": "PHP Engineer",
@@ -1541,6 +1628,48 @@
    "reasons": [
     "Tech role",
     "Matches your stack: flutter, dart, firebase",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f741507f4d44c043",
+   "source": "himalayas",
+   "title": "Remote Machine Learning Engineer",
+   "company": "Scopic",
+   "url": "https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer",
+   "posted_at": "2026-12-17T05:25:06Z",
+   "expires_at": "2027-02-15T05:25:05Z",
+   "location": "Worldwide",
+   "tags": [
+    "Machine Learning Engineer",
+    "AI Engineer",
+    "LLM Engineer",
+    "MLOps Engineer",
+    "Software Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Category: IT Services Location: Are you a M achine Learning Engineer who builds production AI systems in Python and TypeScript, from LLM-powered agents to custom deep learning models, and ships them on the cloud? Do you use AI coding agents every day but still own every line…",
+   "score": 66,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "rag",
+    "ocr",
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, ocr, openai, claude, postgresql",
+    "Contract",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -2834,6 +2963,38 @@
    ]
   },
   {
+   "id": "046612e0fbdb7e32",
+   "source": "jobicy",
+   "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
+   "company": "GitLab",
+   "url": "https://jobicy.com/jobs/155430-backend-engineer-pythonai-engineering-agent-foundations",
+   "posted_at": "2026-12-17T02:42:01Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "Canada, Poland, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, ai agents",
+    "Says \"asynchronous\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "932fa44b401c507a",
    "source": "himalayas",
    "title": "WordPress Programmer (DH - 01232025 - WP)",
@@ -3503,46 +3664,6 @@
    ]
   },
   {
-   "id": "2d13b4ce629658a2",
-   "source": "wwr",
-   "title": "AI Creative Engineer (Social Media)",
-   "company": "Elvoro",
-   "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media",
-   "posted_at": "2026-11-18T00:12:31Z",
-   "expires_at": "2026-12-18T00:12:31Z",
-   "location": "Anywhere in the World",
-   "tags": [
-    "Back-End Programming",
-    "Digital Marketing",
-    "Google Cloud",
-    "JavaScript",
-    "Marketing",
-    "Marketing Automation",
-    "Python",
-    "Social Media Marketing"
-   ],
-   "salary": null,
-   "excerpt": "Headquarters: Elvoro URL: https://elvoro.com/ Python AI Creative Engineer (Social Media) – Elvoro Ltd Engagement: Project-based contract with planned expansion to Full-time Location: Remote, Worldwide Compensation: To be agreed About & Mission Elvoro is a founder-led AI social…",
-   "score": 44,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "claude"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: claude",
-    "Contract",
-    "Location: Anywhere in the World",
-    "Salary not stated"
-   ]
-  },
-  {
    "id": "1f0847ebc94e862c",
    "source": "himalayas",
    "title": "Senior Full Stack Developer",
@@ -3615,6 +3736,42 @@
     "Tech role",
     "Matches your stack: vue, web development, postgresql",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "7eca70cfcc3015a7",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer: Product Application Team",
+   "company": "Logz.io",
+   "url": "https://jobicy.com/jobs/169669-senior-backend-engineer-product-application-team",
+   "posted_at": "2026-12-17T14:00:21Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Logz.io At Logz.io, we’re redefining observability for the age of AI. Trusted by 1,000+ customers worldwide, our platform helps engineering teams monitor, troubleshoot, and secure complex cloud environments. Now, with OrionIQ, we’re taking the next step toward AI-powered…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "stripe",
+    "llm",
+    "openai",
+    "mysql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, stripe, openai, mysql",
+    "Contract",
+    "Work hours not stated",
     "Salary not stated"
    ]
   },
@@ -3970,43 +4127,6 @@
     "Engineering Leader",
     "Engineering Team Lead",
     "Team Lead Engineering"
-   ],
-   "salary": null,
-   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.…",
-   "score": 42,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "flutter"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: flutter",
-    "Open to UTC+8",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "7c41efc65f5d0a91",
-   "source": "himalayas",
-   "title": "Ubuntu Software Engineer",
-   "company": "Canonical",
-   "url": "https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer",
-   "posted_at": "2026-11-19T18:18:11Z",
-   "expires_at": "2026-12-17T16:57:07Z",
-   "location": "Worldwide",
-   "tags": [
-    "Software Engineer",
-    "Linux Engineering",
-    "Open Source Development",
-    "Systems Programming",
-    "DevOps",
-    "Distribution Engineering",
-    "Software Development",
-    "Backend Development"
    ],
    "salary": null,
    "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.…",
@@ -4847,6 +4967,36 @@
    ]
   },
   {
+   "id": "f5db27d88a70d050",
+   "source": "jobicy",
+   "title": "Automation Engineer",
+   "company": "Kasada",
+   "url": "https://jobicy.com/jobs/169562-automation-engineer-2",
+   "posted_at": "2026-12-17T11:00:37Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Australia",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Kasada Join us in stopping bad bots, for good! Kasada protects millions of online users everyday. Founded to stop automated bot attacks, we believe the internet should be a safe place for everyone. Bad bots are highly destructive. They take over accounts, steal content,…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Location: Australia",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "2b7cdfb21af45b13",
    "source": "hackernews",
    "title": "Staff Platform Engineer",
@@ -5410,6 +5560,74 @@
    ]
   },
   {
+   "id": "cb1fb2ce15ee46aa",
+   "source": "jobicy",
+   "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
+   "company": "Logz.io",
+   "url": "https://jobicy.com/jobs/169664-full-stack-engineer-mid-level-product-application-team",
+   "posted_at": "2026-12-17T13:59:43Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Logz.io At Logz.io, we’re redefining observability for the age of AI. Trusted by 1,000+ customers worldwide, our platform helps engineering teams monitor, troubleshoot, and secure complex cloud environments. Now, with OrionIQ, we’re taking the next step toward AI-powered…",
+   "score": 35,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "openai"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, openai",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "6c245e9dcb2ac41d",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+   "company": "Samsara",
+   "url": "https://jobicy.com/jobs/169658-senior-software-engineer-agentic-customer-platform-poland-remote-b2b-3",
+   "posted_at": "2026-12-17T13:55:38Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara,…",
+   "score": 35,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, claude",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f9a12d4d363dc839",
    "source": "jobicy",
    "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
@@ -5855,6 +6073,45 @@
    ]
   },
   {
+   "id": "c0b95be971696f02",
+   "source": "arbeitnow",
+   "title": "AI Product Engineer",
+   "company": "Finary",
+   "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
+   "posted_at": "2026-12-17T21:40:22Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Operations"
+   ],
+   "salary": {
+    "min": 65000,
+    "max": 80000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "What is Finary? Money is broken: most people’s wealth sits in products they did not choose, with fees they cannot see. We are putting a private banker in everyone’s pocket, with the same quality of advice for a €10K saver and a €10M client. Mounir launched Finary in 2021, and…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 374725,
+    "max": 461200
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Work hours not stated",
+    "About PHP 374,725 to 461,200 a month"
+   ]
+  },
+  {
    "id": "c2b9554a4a95a0cd",
    "source": "jobicy",
    "title": "Forward Deployed Engineer",
@@ -6051,6 +6308,77 @@
     "Matches your stack: ai agents",
     "Work hours not stated",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "dccb868419f046ea",
+   "source": "arbeitnow",
+   "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+   "company": "1KOMMA5˚",
+   "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
+   "posted_at": "2026-12-17T19:00:37Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "salary": null,
+   "excerpt": "1KOMMA5° Bei 1KOMMA5° verfolgen wir eine Vision: Living on wind and sunlight forever for free . Dafür bauen wir mit Heartbeat AI das Energiesystem der Zukunft. Bist du dabei? Wir bringen regionales Handwerk und skalierbare Software zusammen: Solar, Speicher, Wärmepumpe und…",
+   "score": 25,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "55aeec12087e14c9",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Containers",
+   "company": "Chainguard",
+   "url": "https://jobicy.com/jobs/169649-senior-software-engineer-containers-2",
+   "posted_at": "2026-12-17T13:53:50Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Canada, Germany, UK, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 157000,
+    "max": 184000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include…",
+   "score": 25,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 838511,
+    "max": 982713
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, openai",
+    "Work hours not stated",
+    "About PHP 838,511 to 982,713 a month"
    ]
   },
   {
@@ -6531,6 +6859,40 @@
    ]
   },
   {
+   "id": "938cb4e2a764782f",
+   "source": "arbeitnow",
+   "title": "Product Engineer (Web)",
+   "company": "Searoutes",
+   "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+   "posted_at": "2026-12-17T18:20:17Z",
+   "expires_at": null,
+   "location": "Germany",
+   "tags": [
+    "Engineering",
+    "Logistics and Supply Chain",
+    "Tech",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "We are looking for a Product Engineer (Web) to join our Product Engineering team and contribute to the development and continuous improvement of our web platform. This role combines strong frontend engineering skills with a product-oriented mindset. You will be responsible for…",
+   "score": 20,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "postgresql",
+    "web development"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: web development, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "01ddf8ab2a3ade0f",
    "source": "jobicy",
    "title": "Full-Stack Engineer (Backend Leaning) - Poland",
@@ -6829,6 +7191,46 @@
    ]
   },
   {
+   "id": "0f594be4717cdad1",
+   "source": "jobicy",
+   "title": "Sr. Software Engineer",
+   "company": "Felix Health",
+   "url": "https://jobicy.com/jobs/169620-sr-software-engineer-7",
+   "posted_at": "2026-12-17T11:48:42Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 160000,
+    "max": 200000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "About Felix Founded in 2019, Felix is a digital healthcare company that puts the patient in control of their own health and well-being. We’re passionate about building technology and beautiful customer experiences to make healthcare more accessible (and more enjoyable) for all…",
+   "score": 13,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "vue"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 594667,
+    "max": 743333
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, vue",
+    "Only open to: Canada",
+    "About PHP 594,667 to 743,333 a month"
+   ]
+  },
+  {
    "id": "1cf28547c7e3f7af",
    "source": "wwr",
    "title": "Senior Software Engineer",
@@ -6939,6 +7341,47 @@
     "Matches your stack: llm, ai agent, ai agents",
     "Only open to: Canada",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "37849eae2700c018",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, CKD",
+   "company": "NerdWallet",
+   "url": "https://jobicy.com/jobs/162653-staff-software-engineer-ckd",
+   "posted_at": "2026-12-17T02:44:03Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 152000,
+    "max": 282000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "At NerdWallet , we’re on a mission to bring clarity to all of life’s financial decisions and every great mission needs a team of exceptional Nerds. We’ve built an inclusive, flexible, and candid culture where you’re empowered to grow, take smart risks, and be unapologetically…",
+   "score": 8,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai assistant"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 811807,
+    "max": 1506115
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai assistant",
+    "Says \"U.S. Citizenship\"",
+    "About PHP 811,807 to 1,506,115 a month"
    ]
   },
   {
@@ -7770,6 +8213,46 @@
    ]
   },
   {
+   "id": "54f1f86f76625761",
+   "source": "jobicy",
+   "title": "Senior Engineer, AI & Data Platform",
+   "company": "Vantage",
+   "url": "https://jobicy.com/jobs/169514-senior-engineer-ai-data-platform",
+   "posted_at": "2026-12-17T04:12:10Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 175000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "About the Team The AI & Data Platform team builds the foundation that makes Vantage 's retail media platform intelligent. We own the data platform that turns campaign activity across onsite, offsite, and in-store channels into the trusted reporting that retailers and brands rely…",
+   "score": -1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 557500,
+    "max": 650417
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, mysql",
+    "Only open to: Canada",
+    "About PHP 557,500 to 650,417 a month"
+   ]
+  },
+  {
    "id": "979de64f3c1bdf4d",
    "source": "hackernews",
    "title": "Senior Full Stack Developer – Data Systems and Services",
@@ -7875,6 +8358,76 @@
     "Matches your stack: web development",
     "Contract",
     "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "d8ef827f674f0a44",
+   "source": "jobicy",
+   "title": "Principal Software Engineer - Observability & Telemetry Data",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/162553-principal-software-engineer-observability-telemetry-data",
+   "posted_at": "2026-12-17T02:42:47Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 222500,
+    "max": 257500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1188335,
+    "max": 1375265
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Only open to: USA",
+    "About PHP 1,188,335 to 1,375,265 a month"
+   ]
+  },
+  {
+   "id": "3b5d17bca1f30898",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Backend - Platform Team",
+   "company": "Cresta",
+   "url": "https://jobicy.com/jobs/146081-senior-software-engineer-backend-platform-team",
+   "posted_at": "2026-12-17T02:41:00Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Only open to: Canada, USA",
     "Salary not stated"
    ]
   },
@@ -8253,6 +8806,45 @@
    ]
   },
   {
+   "id": "f0204978f8620508",
+   "source": "jobicy",
+   "title": "Product Engineer (AI Driven)",
+   "company": "AE Studio",
+   "url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
+   "posted_at": "2026-12-17T02:44:18Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 115000,
+    "max": 185000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "AE Studio is a development, data science, and design studio that works closely with founders and executives to create custom software and machine learning solutions. We build products, platforms, and internal ventures that increase agency for all conscious beings. We combine…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "openai"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 614196,
+    "max": 988054
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, openai",
+    "Only open to: Brazil",
+    "About PHP 614,196 to 988,054 a month"
+   ]
+  },
+  {
    "id": "35182b774d5f15c2",
    "source": "himalayas",
    "title": "Software Engineer - Remote",
@@ -8500,6 +9092,37 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "4d8194c1607ca5bf",
+   "source": "jobicy",
+   "title": "Staff Backend Developer - Threat Intelligence",
+   "company": "Zscaler",
+   "url": "https://jobicy.com/jobs/162597-staff-backend-developer-threat-intelligence",
+   "posted_at": "2026-12-17T02:43:14Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, postgresql",
+    "Only open to: UK",
+    "Salary not stated"
    ]
   },
   {
@@ -9064,6 +9687,44 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "4bdf6375796a5df4",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, Provider",
+   "company": "Headway.co",
+   "url": "https://jobicy.com/jobs/169609-staff-software-engineer-provider",
+   "posted_at": "2026-12-17T11:46:09Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 265000,
+    "max": 315000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1 in 4 people in the US have a treatable mental health condition, but most providers don't accept insurance, making therapy too expensive for most people. Headway’s mission is to fix this by building a new mental healthcare system everyone can access. We started by solving the…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1415321,
+    "max": 1682362
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: USA",
+    "About PHP 1,415,321 to 1,682,362 a month"
    ]
   },
   {
@@ -11087,6 +11748,42 @@
    ]
   },
   {
+   "id": "e145853736fad538",
+   "source": "himalayas",
+   "title": "AI Implementation & Client Support Specialist",
+   "company": "Scale Virtually",
+   "url": "https://himalayas.app/companies/scale-virtually/jobs/ai-implementation-client-support-specialist",
+   "posted_at": "2026-12-17T03:02:54Z",
+   "expires_at": "2027-02-15T03:02:54Z",
+   "location": "Philippines",
+   "tags": [
+    "AI Implementation Specialist",
+    "Technical Support Specialist",
+    "Implementation Specialist",
+    "Customer Support Specialist",
+    "Solutions Engineer"
+   ],
+   "salary": null,
+   "excerpt": "ROLE TITLE AI Implementation and Client Support Specialist Leep AI needs a technically capable specialist who can carry approved client requirements through setup, testing and review, then help clients use and maintain the result. The role combines practical implementation with…",
+   "score": 37,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "supabase",
+    "ai agents",
+    "postgresql",
+    "workflow automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: workflow automation, supabase, ai agents, postgresql",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "bff775839706d4ae",
    "source": "himalayas",
    "title": "Business Operations & AI Transformation Lead",
@@ -11604,19 +12301,19 @@
    ]
   },
   {
-   "id": "a99697fa00b8c4ee",
-   "source": "wwr",
+   "id": "d1e291aa1406dcfb",
+   "source": "jobicy",
    "title": "GTM AI Systems, Revenue Ops",
    "company": "TRM Labs",
-   "url": "https://weworkremotely.com/remote-jobs/trm-labs-gtm-ai-systems-revenue-ops",
-   "posted_at": "2026-12-16T17:00:30Z",
-   "expires_at": "2027-01-15T17:00:07Z",
-   "location": "Latin America Only",
+   "url": "https://jobicy.com/jobs/169602-gtm-ai-systems-revenue-ops",
+   "posted_at": "2026-12-17T11:39:59Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "Argentina, Brazil",
    "tags": [
-    "DevOps and Sysadmin"
+    "Software Engineering"
    ],
    "salary": null,
-   "excerpt": "Headquarters: São Paulo, Brazil Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct…",
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks.…",
    "score": 2,
    "tier": 3,
    "role_type": "other",
@@ -11716,6 +12413,36 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "9956388625a7a2d2",
+   "source": "jobicy",
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+   "company": "Truelogic",
+   "url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+   "posted_at": "2026-12-17T04:12:08Z",
+   "expires_at": "2027-01-16T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: LATAM",
+    "Salary not stated"
    ]
   },
   {
