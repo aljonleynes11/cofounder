@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:04:39Z",
+ "generated_at": "2026-12-19T00:57:50Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 139,
-   "kept": 120,
+   "kept": 126,
    "error": null
   },
   {
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 200,
+   "fetched": 199,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 127,
+   "kept": 140,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 16,
+   "kept": 17,
    "error": null
   },
   {
@@ -42,8 +42,8 @@
    "label": "Remote OK",
    "homepage": "https://remoteok.com",
    "ok": true,
-   "fetched": 100,
-   "kept": 11,
+   "fetched": 99,
+   "kept": 15,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "kept": 4,
    "error": null
   },
@@ -60,18 +60,18 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 21,
-   "kept": 10,
+   "fetched": 32,
+   "kept": 20,
    "error": null
   },
   {
    "name": "govjobs",
    "label": "GovJobs.ph (CSC postings)",
    "homepage": "https://govjobs.ph",
-   "ok": true,
-   "fetched": 28,
+   "ok": false,
+   "fetched": 0,
    "kept": 3,
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   {
    "name": "govasti",
@@ -79,7 +79,7 @@
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
    "fetched": 113,
-   "kept": 2,
+   "kept": 1,
    "error": null
   }
  ],
@@ -229,7 +229,7 @@
   {
    "id": "0da59876f7a19cab",
    "source": "hackernews",
-   "title": "CTO, Founding Engineer",
+   "title": "CTO",
    "company": "Starloom AI",
    "url": "https://news.ycombinator.com/item?id=50905278",
    "posted_at": "2026-12-15T14:24:12Z",
@@ -237,7 +237,7 @@
    "location": "REMOTE (worldwide)",
    "tags": [],
    "salary": null,
-   "excerpt": "Starloom AI | CTO, Founding Engineer | REMOTE (worldwide) | Founding equity now, salary + equity once funded Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration…",
+   "excerpt": "Starloom AI | CTO | REMOTE (worldwide) | Founding equity now, salary + equity once funded Starloom AI, founded by Zainab Arif. Businesses run on data moving between apps (payments, ledgers, CRMs, ERPs). When one app quietly changes its data, the integration breaks silently:…",
    "score": 70,
    "tier": 1,
    "role_type": "founding",
@@ -291,6 +291,33 @@
     "Matches your stack: llm, llms, ai agents, stripe, openai, claude",
     "Contract",
     "Only open to: Argentina",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e479b983f6171475",
+   "source": "jobicy",
+   "title": "Chief Technology Officer",
+   "company": "Toptal",
+   "url": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
+   "posted_at": "2026-12-18T02:28:42Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "LATAM, Canada, Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Toptal Toptal is a global network of top talent in business, design, and technology that enables companies to scale their teams, on-demand. With $200+ million in annual revenue and team members based around the globe , Toptal is the world’s largest fully remote workforce .…",
+   "score": 65,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Founding or cofounder role",
+    "Location: LATAM, Canada, Europe",
     "Salary not stated"
    ]
   },
@@ -2318,6 +2345,39 @@
    ]
   },
   {
+   "id": "8a6e8e1124e31fde",
+   "source": "arbeitnow",
+   "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal) - 100% Remote Worldwide",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide-united-kindom-442530",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 54,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents",
+    "Says \"Remote Worldwide\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "b99c92ce204fc901",
    "source": "jobicy",
    "title": "Principal Software Engineer - XTM One",
@@ -3069,6 +3129,45 @@
    ]
   },
   {
+   "id": "985d1aac9621273c",
+   "source": "himalayas",
+   "title": "AI & Automation Virtual Assistant",
+   "company": "Virtual Assist",
+   "url": "https://himalayas.app/companies/virtual-assist/jobs/ai-automation-virtual-assistant",
+   "posted_at": "2026-12-09T16:53:34Z",
+   "expires_at": "2027-02-07T16:53:34Z",
+   "location": "Philippines",
+   "tags": [
+    "Virtual Assistant",
+    "Executive Assistant",
+    "Operations Assistant",
+    "Automation Specialist",
+    "AI Specialist",
+    "AI Automation",
+    "Automation and Workflow Assistant",
+    "AI and Automation"
+   ],
+   "salary": null,
+   "excerpt": "We are seeking a highly capable and proactive AI & Automation Virtual Assist ant to provide administrative support while helping our team leverage AI and automation to improve productivity and efficiency. This role goes beyond traditional virtual assistant responsibilities. The…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "n8n",
+    "ai automation",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, ai automation, claude",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "03720f48071fbb2d",
    "source": "himalayas",
    "title": "Junior Web Developer (WFH)",
@@ -3404,42 +3503,6 @@
    ]
   },
   {
-   "id": "545eb44d981c2778",
-   "source": "govasti",
-   "title": "Full Stack Developer (Project Technical Specialist I)",
-   "company": "DOST-ASTI",
-   "url": "https://asti.dost.gov.ph/wp-content/uploads/Publication-of-Vacant-Position-Project-Based-AqWaNetIO_SG-16_PTS1_Full-Stack-Developer-3.pdf",
-   "posted_at": "2026-12-17T01:58:25Z",
-   "expires_at": "2026-12-18T15:59:59Z",
-   "location": "Quezon City",
-   "tags": [],
-   "salary": {
-    "min": 45694,
-    "max": 45694,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "Solutions and Services Engineering Division. Apply by 18 December 2026. Salary Grade 16. Full posting is a PDF.",
-   "score": 45,
-   "tier": 2,
-   "role_type": "gov",
-   "employment": [
-    "contract"
-   ],
-   "stack": [],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 45694,
-    "max": 45694
-   },
-   "reasons": [
-    "Government job",
-    "Contract",
-    "Philippine office hours",
-    "About PHP 45,694 a month"
-   ]
-  },
-  {
    "id": "e2a0a69cb4168280",
    "source": "govasti",
    "title": "Mobile Developer (Project Technical Specialist I)",
@@ -3740,6 +3803,113 @@
    ]
   },
   {
+   "id": "e1d265813e5acfdf",
+   "source": "himalayas",
+   "title": "AI Engineer (LLM Applications)",
+   "company": "Wansom AI",
+   "url": "https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications",
+   "posted_at": "2026-12-18T21:41:01Z",
+   "expires_at": "2027-01-17T21:41:01Z",
+   "location": "Worldwide",
+   "tags": [
+    "AI LLM Engineer",
+    "LLM Applications Engineer",
+    "AI LLM Software Engineer",
+    "LLM Engineer",
+    "AI LLM Research Engineer",
+    "LLM Applications Engineering",
+    "AI Applications Engineer",
+    "AI Application Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Build and evaluate the retrieval, drafting, and summarization systems behind Wansom AI’s legal research and Briefly’s automated court and regulatory coverage. Wansom AI ingests thousands of court decisions, statutes, and regulatory updates each week. As an AI Engineer you will…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "7c41efc65f5d0a91",
+   "source": "himalayas",
+   "title": "Ubuntu Software Engineer",
+   "company": "Canonical",
+   "url": "https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer",
+   "posted_at": "2026-12-18T21:18:22Z",
+   "expires_at": "2027-02-16T01:14:14Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software Engineer",
+    "Linux Engineering",
+    "Open Source Development",
+    "Systems Programming",
+    "DevOps",
+    "Distribution Engineering",
+    "Software Development",
+    "Backend Development"
+   ],
+   "salary": null,
+   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "flutter"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: flutter",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "d9ef2d0c6144b0e6",
+   "source": "himalayas",
+   "title": "Junior Ubuntu Software Engineer",
+   "company": "Canonical",
+   "url": "https://himalayas.app/companies/canonical/jobs/junior-ubuntu-software-engineer",
+   "posted_at": "2026-12-18T21:18:22Z",
+   "expires_at": "2027-02-16T05:52:25Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software Engineer",
+    "Linux Engineering",
+    "DevOps",
+    "Systems Programming"
+   ],
+   "salary": null,
+   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "flutter"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: flutter",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "7eca70cfcc3015a7",
    "source": "jobicy",
    "title": "Senior Backend Engineer: Product Application Team",
@@ -3900,36 +4070,6 @@
     "Tech role",
     "Matches your stack: llm, ai agents",
     "Location: Anywhere in the World",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "9c76be011e6cd6e2",
-   "source": "jobicy",
-   "title": "Junior Ubuntu Software Engineer",
-   "company": "Canonical",
-   "url": "https://jobicy.com/jobs/161675-junior-ubuntu-software-engineer",
-   "posted_at": "2026-12-13T03:31:58Z",
-   "expires_at": "2027-01-13T23:59:59Z",
-   "location": "EMEA, LATAM, Canada, USA",
-   "tags": [
-    "Software Engineering"
-   ],
-   "salary": null,
-   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT.…",
-   "score": 42,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "flutter"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: flutter",
-    "Location: EMEA, LATAM, Canada, USA",
     "Salary not stated"
    ]
   },
@@ -4967,6 +5107,99 @@
    ]
   },
   {
+   "id": "e16f5bc7ea0f5f5e",
+   "source": "arbeitnow",
+   "title": "AI Research Engineer (Agentic Post-training) - 100% Remote Worldwide",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-post-training-100-remote-worldwide-united-kindom-96603",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Says \"Remote Worldwide\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "192cdbbb28c71b0c",
+   "source": "arbeitnow",
+   "title": "AI Research Engineer (Multi-Modal & Vision) - 100% Remote Worldwide",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-multi-modal-vision-100-remote-worldwide-united-kindom-72011",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Says \"Remote Worldwide\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "219829509d9670ef",
+   "source": "arbeitnow",
+   "title": "Fullstack Engineer - AgenticOps (100% Remote)",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/fullstack-engineer-agenticops-100-remote-united-kindom-333132",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Says \"remote, globally\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f5db27d88a70d050",
    "source": "jobicy",
    "title": "Automation Engineer",
@@ -5829,6 +6062,70 @@
    ]
   },
   {
+   "id": "f524569cd9fe0479",
+   "source": "arbeitnow",
+   "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-pre-training-llm-multi-modal-united-kindom-497269",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 33,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "1822eb5528320816",
+   "source": "jobicy",
+   "title": "Senior Software Engineer - XTM One",
+   "company": "Filigran",
+   "url": "https://jobicy.com/jobs/169921-senior-software-engineer-xtm-one",
+   "posted_at": "2026-12-18T17:42:55Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "France",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source,…",
+   "score": 33,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, ai agents",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "3754582e8bb67ef4",
    "source": "jobicy",
    "title": "Senior PHP/Wordpress Developer",
@@ -5887,6 +6184,39 @@
    "reasons": [
     "Tech role",
     "Matches your stack: llms, rag, ai agents",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "29fc7dd730ad05a0",
+   "source": "arbeitnow",
+   "title": "Product Engineering Lead (QVAC) (100% remote)",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/product-engineering-lead-qvac-100-remote-london-273021",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 32,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents",
+    "ai assistant"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents, ai assistant",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -6068,6 +6398,138 @@
    "reasons": [
     "Tech role",
     "Matches your stack: ai agents, stripe, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "0a0657e37908743f",
+   "source": "arbeitnow",
+   "title": "Mobile Engineer - React Native (100% Remote) - Worldwide",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/mobile-engineer-react-native-100-remote-worldwide-united-kindom-458084",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "react native"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, react native",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f9fca4f10f5a6101",
+   "source": "jobicy",
+   "title": "Forward Deployed Engineer",
+   "company": "Twilio",
+   "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
+   "posted_at": "2026-12-18T17:42:26Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "Japan",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "8ff63b2e66c47713",
+   "source": "jobicy",
+   "title": "Staff Machine Learning Engineer, Ads Foundational Representations",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/162990-staff-machine-learning-engineer-ads-foundational-representations-2",
+   "posted_at": "2026-12-18T02:30:34Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Netherlands, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "8eadb16ffa8d7488",
+   "source": "remoteok",
+   "title": "Senior Software Engineer AI Enablement",
+   "company": "NinjaOne",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+   "posted_at": "2026-12-18T00:00:40Z",
+   "expires_at": null,
+   "location": "",
+   "tags": [
+    "dev",
+    "design",
+    "customer support",
+    "exec",
+    "senior",
+    "ops",
+    "engineer",
+    "digital nomad"
+   ],
+   "salary": null,
+   "excerpt": "About us NinjaOne unifies IT to simplify work for nearly 40,000 customers in 140+ countries The NinjaOne Unified IT Operations Platform delivers endpoint management, autonomous patching, backup, and remote access in a single console to improve efficiency, increase resilience,…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: rag, ai agents",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -6704,6 +7166,37 @@
    ]
   },
   {
+   "id": "5b3b7bd1e6743600",
+   "source": "arbeitnow",
+   "title": "AI Research Engineer (Model Compression & Quantization)",
+   "company": "Tether Operations Limited",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-model-compression-quantization-united-kindom-159748",
+   "posted_at": "2026-12-18T21:31:36Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "6a1c4c2a180846f7",
    "source": "jobicy",
    "title": "Staff Developer Advocate, Enterprise - EMEA",
@@ -7312,6 +7805,81 @@
    ]
   },
   {
+   "id": "a5d15c18328e6e92",
+   "source": "remoteok",
+   "title": "Staff Software Engineer, Full Stack",
+   "company": "NVIDIA",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+   "posted_at": "2026-12-17T09:00:08Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": {
+    "min": 172500,
+    "max": 338000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of…",
+   "score": 9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "llm",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 921294,
+    "max": 1805202
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, ai agents, claude",
+    "Says \"US Only\"",
+    "About PHP 921,294 to 1,805,202 a month"
+   ]
+  },
+  {
+   "id": "a765ef86138193ce",
+   "source": "remoteok",
+   "title": "SDE II Frontend (Contract)",
+   "company": "Netomi",
+   "url": "https://remoteOK.com/remote-jobs/remote-sde-ii-frontend-contract-netomi-1139086",
+   "posted_at": "2026-12-17T06:40:06Z",
+   "expires_at": null,
+   "location": "Canada Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "About the Company: Netomi is the leading agentic AI platform for enterprise customer experience. We work with the largest global brands like Delta Airlines, MetLife, United, and others to enable agentic automation at scale across the entire customer journey. Our no-code platform…",
+   "score": 9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, ai agents",
+    "Contract",
+    "Only open to: Canada Only",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "71c3963307905622",
    "source": "jobicy",
    "title": "Senior Software Engineer, Backend (AI Agent Integrations)",
@@ -7457,6 +8025,80 @@
     "Matches your stack: php, llm, rag, postgresql",
     "Only open to: LATAM, Canada, USA",
     "About PHP 747,717 to 961,350 a month"
+   ]
+  },
+  {
+   "id": "3815f629c2a4bfb1",
+   "source": "jobicy",
+   "title": "Senior Engineering Manager, Data & AI",
+   "company": "Alvys",
+   "url": "https://jobicy.com/jobs/169893-senior-engineering-manager-data-ai",
+   "posted_at": "2026-12-18T13:13:23Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Senior Engineering Manager, Data & AI Lead the engineering team behind Foundry, Insights, Intel, and Voice: the agents, analytics, and data intelligence of the modern freight platform. About the Role Remote, United States. Some travel is required for team onsites, customer…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "n8n",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, llm, claude",
+    "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "bb811c9a26d73c3b",
+   "source": "jobicy",
+   "title": "Software Engineer (Contract)",
+   "company": "Civis Analytics",
+   "url": "https://jobicy.com/jobs/169772-software-engineer-contract",
+   "posted_at": "2026-12-18T12:25:39Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 90000,
+    "max": 90000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Please note that candidates must currently live in the following states: DC, Florida, Illinois, Maryland, Michigan, North Carolina, New York, Pennsylvania, Texas, Vermont. Virginia Civis is hiring a Software Engineer (Contract) to build and ship high-quality software across the…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "rag",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 480675,
+    "max": 480675
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: rag, claude",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 480,675 a month"
    ]
   },
   {
@@ -7614,6 +8256,46 @@
     "Matches your stack: php, vue, web development",
     "Says \"authorized to work in the US\"",
     "About PHP 453,971 to 534,083 a month"
+   ]
+  },
+  {
+   "id": "b24a0ca624fe155b",
+   "source": "jobicy",
+   "title": "Staff Software Engineer - OCR / Text Extraction",
+   "company": "NetDocuments",
+   "url": "https://jobicy.com/jobs/169763-staff-software-engineer-ocr-text-extraction-2",
+   "posted_at": "2026-12-18T12:24:46Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 170000,
+    "max": 190000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "NetDocuments is committed to providing an excellent candidate experience and will never ask you to engage in recruitment activity without phone, video, and in person meetings and communications from emails using the @netdocuments.com domain. If you have any concerns or questions…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ocr",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 907942,
+    "max": 1014758
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, ocr, claude",
+    "Says \"U.S. citizenship\"",
+    "About PHP 907,942 to 1,014,758 a month"
    ]
   },
   {
@@ -7872,6 +8554,38 @@
     "Matches your stack: llms, ai agent, ai agents",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,442,025 a month"
+   ]
+  },
+  {
+   "id": "e40ebc46e1fd016d",
+   "source": "jobicy",
+   "title": "Developer Relations Engineer - USA",
+   "company": "Storyblok",
+   "url": "https://jobicy.com/jobs/169904-developer-relations-engineer-usa",
+   "posted_at": "2026-12-18T16:24:20Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Storyblok is a headless CMS that enables marketers and developers to create with joy and publish with confidence. It empowers you to deliver structured and consistent content everywhere: Websites, Apps, AI search, and beyond. Legendary brands like Virgin Media O2, Oatly, and…",
+   "score": 2,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "llm",
+    "web development"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, web development",
+    "Only open to: USA",
+    "Salary not stated"
    ]
   },
   {
@@ -8326,6 +9040,46 @@
     "Matches your stack: php, llm",
     "Says \"U.S. business hours\"",
     "About PHP 125,000 a month"
+   ]
+  },
+  {
+   "id": "1a89c179b9dba39a",
+   "source": "jobicy",
+   "title": "Senior Software Engineer - Lead Platform",
+   "company": "A Place For Mom",
+   "url": "https://jobicy.com/jobs/162947-senior-software-engineer-lead-platform",
+   "posted_at": "2026-12-18T02:30:21Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 160000,
+    "max": 190000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "The Position: We are seeking a proactive and highly skilled Senior Software Engineer to join our high-impact Lead Platform engineering team. This team designs and scales the mission-critical systems responsible for lead capture, intelligent routing, and real-time tracking. These…",
+   "score": -2,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "postgresql",
+    "lead capture"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 854533,
+    "max": 1014758
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, lead capture, postgresql",
+    "Says \"authorized to work in the United States\"",
+    "About PHP 854,533 to 1,014,758 a month"
    ]
   },
   {
@@ -8803,6 +9557,38 @@
     "Matches your stack: llms, web development, postgresql",
     "Only open to: USA",
     "About PHP 749,853 to 937,316 a month"
+   ]
+  },
+  {
+   "id": "7c3525f0bd13b9d4",
+   "source": "wwr",
+   "title": "Software Product Engineer (Remote Opportunity)",
+   "company": "VetsEZ",
+   "url": "https://weworkremotely.com/remote-jobs/vetsez-software-product-engineer-remote-opportunity",
+   "posted_at": "2026-12-18T17:00:07Z",
+   "expires_at": "2027-01-17T17:00:05Z",
+   "location": "USA Only",
+   "tags": [
+    "Product"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: Atlanta, GA We are currently looking for a Software Product Enginee r for a 100% remote position on a large federal government project. This role will lead the design and development of complex systems that automate complex workflows, support data-driven…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: openai, claude, postgresql",
+    "Says \"USA Only\"",
+    "Salary not stated"
    ]
   },
   {
@@ -11108,6 +11894,47 @@
    ]
   },
   {
+   "id": "2c3cd0e7e45e681f",
+   "source": "himalayas",
+   "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+   "company": "Volga Partners",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
+   "posted_at": "2026-12-18T02:05:33Z",
+   "expires_at": "2027-02-16T02:05:33Z",
+   "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
+   "tags": [
+    "AI Evaluator",
+    "Music Producer",
+    "Audio Engineer",
+    "Sound Designer"
+   ],
+   "salary": {
+    "min": 28,
+    "max": 30,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 287123,
+    "max": 307632
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 287,123 to 307,632 a month"
+   ]
+  },
+  {
    "id": "b55b0f2a70a2cfff",
    "source": "wwr",
    "title": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
@@ -11354,6 +12181,46 @@
     "Matches your stack: n8n, llm, rag, ai agents",
     "Location: Anywhere in the World",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "96148637e9478da5",
+   "source": "himalayas",
+   "title": "Android Developer - macOS Specialist",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist",
+   "posted_at": "2026-12-18T21:38:35Z",
+   "expires_at": "2027-02-16T21:38:35Z",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "tags": [
+    "Android Developer",
+    "Mobile Software Engineer",
+    "Mobile Application Developer"
+   ],
+   "salary": {
+    "min": 55,
+    "max": 65,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Application Users -…",
+   "score": 40,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 563992,
+    "max": 666536
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 563,992 to 666,536 a month"
    ]
   },
   {
@@ -12096,6 +12963,36 @@
    ]
   },
   {
+   "id": "c94dd7a5f12012b9",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Hebrew (Israel)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155611-ads-quality-rater-hebrew-israel",
+   "posted_at": "2026-12-18T02:29:04Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Israel",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "מומחים במנועי חיפוש? מגיעים לתוצאות החיפוש הרצויות באמצעות מספר מילות מפתח בודדות? יש לכם הזדמנות להעמיד את הידע שלכם במבחן! חברת Welo Data מחפשת דוברי עברית מישראל למשרת Ads Quality Rater לאחד הפרויקטים של החברה.העבודה תתבצע בכלי מקוון וייחודי שישמש להערכת מודעות במנוע חיפוש…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f61eedaa1d711f71",
    "source": "jobicy",
    "title": "Senior GTM Engineer",
@@ -12130,6 +13027,37 @@
    "reasons": [
     "Matches your stack: llm, ai agents, claude",
     "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "206a33d7075e2bee",
+   "source": "arbeitnow",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "posted_at": "2026-12-18T21:31:34Z",
+   "expires_at": null,
+   "location": "Homeoffice",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Freelance",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -12193,6 +13121,128 @@
    "reasons": [
     "Tech role",
     "Freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "67202f68e91179b7",
+   "source": "jobicy",
+   "title": "Lithuanian Localization QA Tester / Proofreader",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/169835-lithuanian-localization-qa-tester-proofreader",
+   "posted_at": "2026-12-18T12:46:00Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "France, Germany, Greece, Romania, Spain",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300…",
+   "score": 24,
+   "tier": 3,
+   "role_type": "playtest",
+   "employment": [],
+   "stack": [
+    "mobile apps"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Play testing or game QA",
+    "Matches your stack: mobile apps",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "4521bf20dce8ee80",
+   "source": "jobicy",
+   "title": "Kazakh Localization QA Tester / Proofreader",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/169831-kazakh-localization-qa-tester-proofreader-2",
+   "posted_at": "2026-12-18T12:45:55Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "France, Germany, Greece, Ireland, Italy, Romania, Spain, UK",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300…",
+   "score": 24,
+   "tier": 3,
+   "role_type": "playtest",
+   "employment": [],
+   "stack": [
+    "mobile apps"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Play testing or game QA",
+    "Matches your stack: mobile apps",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "0c4666b7993630b4",
+   "source": "jobicy",
+   "title": "Bulgarian Localization QA Tester / Proofreader",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/169814-bulgarian-localization-qa-tester-proofreader-2",
+   "posted_at": "2026-12-18T12:43:53Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "France, Germany, Greece, Romania, Spain",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "About Welocalize Welocalize, a Welo Global brand, serves localization teams through AI-enabled multilingual content solutions that enable enterprises to operate and scale globally. Welocalize combines AI, automation, and human expertise to support enterprises in more than 300…",
+   "score": 24,
+   "tier": 3,
+   "role_type": "playtest",
+   "employment": [],
+   "stack": [
+    "mobile apps"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Play testing or game QA",
+    "Matches your stack: mobile apps",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "dd0a35cf6ea1343d",
+   "source": "arbeitnow",
+   "title": "Senior DevOps Engineer (remote, full-time)",
+   "company": "Lumiform",
+   "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
+   "posted_at": "2026-12-18T17:31:00Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ],
+   "salary": null,
+   "excerpt": "At Lumiform, we help companies with frontline teams digitise and automate their inspections, so they can meet the highest safety, quality, and efficiency standards every day. Over 1,000 paying customers rely on Lumiform, including EDEKA, AmRest, Virgin Media and Nordsee, with…",
+   "score": 22,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "mysql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: laravel, php, mysql",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -12416,6 +13466,44 @@
    ]
   },
   {
+   "id": "11e5880e55d5782c",
+   "source": "jobicy",
+   "title": "1202 - IT Technical Lead .Net",
+   "company": "GoFasti",
+   "url": "https://jobicy.com/jobs/169908-1202-it-technical-lead-net",
+   "posted_at": "2026-12-18T16:24:34Z",
+   "expires_at": "2027-01-17T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 6000,
+    "max": 6500,
+    "currency": "USD",
+    "period": "monthly"
+   },
+   "excerpt": "We Make Remote Work Remarkable • TopTalent from LatAm Hello! We are GoFasti , a Talent-as-a-Service. GoFasti bridges the gap between world-class developers and designers from LatAm and first-class companies around the globe. We need an English-fluent IT Technical Lead .Net ,…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 384540,
+    "max": 416585
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: LATAM",
+    "About PHP 384,540 to 416,585 a month"
+   ]
+  },
+  {
    "id": "9956388625a7a2d2",
    "source": "jobicy",
    "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
@@ -12598,6 +13686,46 @@
     "Contract",
     "Only open to: Americas, LATAM, Canada, USA timezones",
     "About PHP 304,428 to 357,836 a month"
+   ]
+  },
+  {
+   "id": "372e3b3601a4dbb4",
+   "source": "remoteok",
+   "title": "AI Business Architect -Global Performance Solutions",
+   "company": "Guidewire",
+   "url": "https://remoteOK.com/remote-jobs/remote-ai-business-architect-global-performance-solutions-guidewire-1139100",
+   "posted_at": "2026-12-17T11:20:08Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": {
+    "min": 132000,
+    "max": 198000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Summary We are looking for an AI Business Architect who builds agents and workflows that replace manual work in the business functions they support. You will partner with business, IT and Engineering leaders to define the business outcomes a function needs, redesign how the work…",
+   "score": -6,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 704990,
+    "max": 1057485
+   },
+   "reasons": [
+    "Matches your stack: llm, llms, rag, ai agents",
+    "Says \"US Only\"",
+    "About PHP 704,990 to 1,057,485 a month"
    ]
   },
   {
