@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:57:50Z",
+ "generated_at": "2026-12-20T00:15:39Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 139,
-   "kept": 126,
+   "kept": 131,
    "error": null
   },
   {
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 199,
+   "fetched": 197,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 140,
+   "kept": 161,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 17,
+   "kept": 19,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 99,
-   "kept": 15,
+   "kept": 16,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 32,
-   "kept": 20,
+   "fetched": 24,
+   "kept": 21,
    "error": null
   },
   {
@@ -1744,6 +1744,40 @@
    ]
   },
   {
+   "id": "3da10434ccf938d7",
+   "source": "wwr",
+   "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+   "company": "EverAI",
+   "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey",
+   "posted_at": "2026-12-19T11:40:07Z",
+   "expires_at": "2027-01-18T11:40:05Z",
+   "location": "EMEA Only",
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Location: EMEA Only",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "fad77248abb99d91",
    "source": "himalayas",
    "title": "Senior Software Engineer - Mobile Apps",
@@ -1873,6 +1907,44 @@
    ]
   },
   {
+   "id": "426a95908f400893",
+   "source": "himalayas",
+   "title": "AI Senior Forward Deployed Engineer",
+   "company": "Pandoblox",
+   "url": "https://himalayas.app/companies/pandoblox/jobs/ai-senior-forward-deployed-engineer",
+   "posted_at": "2026-12-19T17:46:43Z",
+   "expires_at": "2027-02-17T17:46:42Z",
+   "location": "Philippines",
+   "tags": [
+    "Forward Deployed Engineer",
+    "AI Engineer",
+    "Software Engineer",
+    "AI Solutions Engineer"
+   ],
+   "salary": null,
+   "excerpt": "About the Role: We are assembling a compact, builder-led AI Engineering & Enablement team and hiring one of its founding senior Forward Deployed Engineers. Instead of shipping AI features for our product, you will work directly inside internal teams—Customer Care, Customer…",
+   "score": 62,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "ai agent",
+    "ai agents",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, ai agent, ai agents, openai, claude",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "208f2366389edb20",
    "source": "himalayas",
    "title": "Flutter Developer",
@@ -1905,6 +1977,49 @@
    "reasons": [
     "Tech role",
     "Matches your stack: flutter, dart",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "04bf23cb00163219",
+   "source": "himalayas",
+   "title": "JO-202570: Full Stack Web Developer & IT Ops Specialist",
+   "company": "KonnectHub",
+   "url": "https://himalayas.app/companies/konnecthub/jobs/jo-202570-full-stack-web-developer-it-ops-specialist",
+   "posted_at": "2026-12-15T16:39:51Z",
+   "expires_at": "2027-02-13T16:39:51Z",
+   "location": "Philippines",
+   "tags": [
+    "Fullstack Development",
+    "Web Development",
+    "IT Operations Specialist",
+    "Backend Development",
+    "Frontend Development",
+    "Full Stack Web Developer",
+    "Full Stack Developer (JavaScript Python)",
+    "Full Stack JavaScript Developer"
+   ],
+   "salary": null,
+   "excerpt": "This is a remote position. Full Stack Web Developer& IT Operations Support Company: KonnectHub Position Type:Part-Time | Independent Contractor | Remote (Philippines) Schedule:Flexible Hours Role Overview KonnectHub is seeking a skilledFull Stack Web Developerto design, develop,…",
+   "score": 61,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [
+    "php",
+    "vue",
+    "mysql",
+    "web development"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php, vue, web development, mysql",
+    "Part-time",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -1968,47 +2083,6 @@
     "Developer",
     "Full Stack Dev",
     "Full Time"
-   ],
-   "salary": null,
-   "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers…",
-   "score": 61,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "php",
-    "vue",
-    "llm",
-    "ai automation",
-    "react native"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: php, vue, llm, ai automation, react native",
-    "Location: Anywhere in the World",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "ed96f256853223df",
-   "source": "wwr",
-   "title": "Senior React Full-stack Developer",
-   "company": "Lemon.io",
-   "url": "https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8",
-   "posted_at": "2026-11-19T16:12:15Z",
-   "expires_at": "2026-12-19T16:12:15Z",
-   "location": "Anywhere in the World",
-   "tags": [
-    "Full-Stack Programming",
-    "AWS",
-    "Azure",
-    "Node.js",
-    "Python",
-    "React",
-    "Ruby",
-    "Ruby on Rails"
    ],
    "salary": null,
    "excerpt": "Headquarters: New York, NY URL: https://lemon.io Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers…",
@@ -3023,6 +3097,71 @@
    ]
   },
   {
+   "id": "10d3f4665703459b",
+   "source": "jobicy",
+   "title": "Machine Learning Engineer (Governance ML Platform)",
+   "company": "EDB",
+   "url": "https://jobicy.com/jobs/155746-machine-learning-engineer-governance-ml-platform",
+   "posted_at": "2026-12-19T02:48:08Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "EMEA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agent",
+    "ai agents",
+    "postgresql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agent, ai agents, postgresql",
+    "Location: EMEA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "2f848914d1fab2c7",
+   "source": "jobicy",
+   "title": "Software Engineer - Auth",
+   "company": "Supabase",
+   "url": "https://jobicy.com/jobs/153449-software-engineer-auth",
+   "posted_at": "2026-12-19T02:46:56Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Anywhere",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "supabase",
+    "mysql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, supabase, mysql",
+    "Location: Anywhere",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "046612e0fbdb7e32",
    "source": "jobicy",
    "title": "Backend Engineer (Python),AI Engineering: Agent Foundations",
@@ -3273,6 +3412,41 @@
    "reasons": [
     "Tech role",
     "Matches your stack: laravel, php",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "41ac49c008f351ca",
+   "source": "himalayas",
+   "title": "Product Security Engineer - Junior+",
+   "company": "Banco Plata, S.A., Institución de Banca Múltiple",
+   "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
+   "posted_at": "2026-12-19T19:39:25Z",
+   "expires_at": "2027-02-17T19:39:24Z",
+   "location": "Worldwide",
+   "tags": [
+    "Product Security Engineer",
+    "Application Security Engineer",
+    "Security Engineer",
+    "Mobile Security Engineer"
+   ],
+   "salary": null,
+   "excerpt": "We are looking for a Product Security Engineer to join our Product Security team. The Product Security team serves as the single point of contact for product security matters and owns security risks across Plata’s customer-facing products, including web applications, iOS and…",
+   "score": 48,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -3727,6 +3901,42 @@
    ]
   },
   {
+   "id": "722d12f9c8e96dd7",
+   "source": "himalayas",
+   "title": "React Software Developer (12-month contract) - WFH, Dayshift",
+   "company": "Shore360",
+   "url": "https://himalayas.app/companies/shore360/jobs/react-software-developer-12-month-contract-wfh-dayshift",
+   "posted_at": "2026-12-19T19:40:08Z",
+   "expires_at": "2027-02-17T19:40:08Z",
+   "location": "Philippines",
+   "tags": [
+    "Software Developer",
+    "Mobile Application Developer",
+    "React Native Developer",
+    "Full Stack Developer"
+   ],
+   "salary": null,
+   "excerpt": "About Shore360 : Shore360 is a 100% Australian-owned BP firm based in the Philippines, providing customized staffing and administrative support for international companies, handling recruitment, HR, IT, and office facilities so clients can focus on core business, offering…",
+   "score": 43,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "react native"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: react native",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "1f0847ebc94e862c",
    "source": "himalayas",
    "title": "Senior Full Stack Developer",
@@ -3800,6 +4010,47 @@
     "Matches your stack: vue, web development, postgresql",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "48e4ba17a887373d",
+   "source": "jobicy",
+   "title": "Software Engineer II - Poland",
+   "company": "Housecall Pro",
+   "url": "https://jobicy.com/jobs/155678-software-engineer-ii-poland",
+   "posted_at": "2026-12-19T02:47:18Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 5300,
+    "max": 6600,
+    "currency": "USD",
+    "period": "monthly"
+   },
+   "excerpt": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "mysql"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 339677,
+    "max": 422994
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mysql",
+    "Contract",
+    "Says \"Philippines\"",
+    "About PHP 339,677 to 422,994 a month"
    ]
   },
   {
@@ -4361,6 +4612,39 @@
    ]
   },
   {
+   "id": "de2f6658faa12322",
+   "source": "jobicy",
+   "title": "Applied AI Engineer - AI Finance Agent",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/163127-applied-ai-engineer-ai-finance-agent",
+   "posted_at": "2026-12-19T02:49:40Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Netherlands",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in…",
+   "score": 41,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "workflow automation"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: workflow automation, llm, llms, rag",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "441d09300e8d2e6e",
    "source": "himalayas",
    "title": "Mobile Engineer (APAC)",
@@ -4571,6 +4855,40 @@
    "reasons": [
     "Tech role",
     "Matches your stack: vue, postgresql",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "28a963375f8b3dc2",
+   "source": "himalayas",
+   "title": "Growth Marketing Manager, Platform (Developer Tools)",
+   "company": "Bitrise",
+   "url": "https://himalayas.app/companies/bitrise/jobs/growth-marketing-manager-platform-developer-tools",
+   "posted_at": "2026-12-19T04:12:45Z",
+   "expires_at": "2027-02-17T04:12:45Z",
+   "location": "Worldwide",
+   "tags": [
+    "Growth Marketing Manager",
+    "Product Marketing Manager",
+    "Developer Marketing Manager",
+    "Marketing Manager"
+   ],
+   "salary": null,
+   "excerpt": "Please note: we’re a remote-first company, and this role is open to candidates globally. At Bitrise , we're transforming how mobile products are developed and deployed for thousands of customers worldwide. As we scale, we're building the growth function inside product marketing,…",
+   "score": 39,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe",
+    "mobile apps"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe, mobile apps",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -5103,6 +5421,41 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "b0abdb4af956c379",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Data Pipeline",
+   "company": "Bloomreach",
+   "url": "https://jobicy.com/jobs/155730-senior-software-engineer-data-pipeline",
+   "posted_at": "2026-12-19T02:48:04Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 1296000,
+    "max": 1620000,
+    "currency": "CZK",
+    "period": "yearly"
+   },
+   "excerpt": "Bloomreach is building the world’s premier agentic platform for personalization .We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Location: Europe",
     "Salary not stated"
    ]
   },
@@ -6062,6 +6415,36 @@
    ]
   },
   {
+   "id": "dffa26e9e035d8c6",
+   "source": "hackernews",
+   "title": "Senior Backend Engineer (Postgres & Supabase)",
+   "company": "InstaSupply",
+   "url": "https://news.ycombinator.com/item?id=50899659",
+   "posted_at": "2026-12-15T01:12:46Z",
+   "expires_at": null,
+   "location": "REMOTE (India)",
+   "tags": [],
+   "salary": null,
+   "excerpt": "InstaSupply | Senior Backend Engineer (Postgres & Supabase) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Looking…",
+   "score": 34,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe",
+    "supabase",
+    "postgresql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: supabase, stripe, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f524569cd9fe0479",
    "source": "arbeitnow",
    "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
@@ -6222,37 +6605,6 @@
    ]
   },
   {
-   "id": "dffa26e9e035d8c6",
-   "source": "hackernews",
-   "title": "Senior Full-Stack Engineer (Backend-Focused)",
-   "company": "InstaSupply",
-   "url": "https://news.ycombinator.com/item?id=50899659",
-   "posted_at": "2026-12-15T01:12:46Z",
-   "expires_at": null,
-   "location": "REMOTE (India)",
-   "tags": [],
-   "salary": null,
-   "excerpt": "InstaSupply | Senior Full-Stack Engineer (Backend-Focused) | REMOTE (India) | Full-time | ₹12–18 LPA | https://instasupply.ca We run a live marketplace platform with customer, partner and driver apps, a web app, an admin panel, card payments and real-time deliveries. Looking for…",
-   "score": 31,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "stripe",
-    "supabase",
-    "react native",
-    "postgresql"
-   ],
-   "hours_fit": "unknown",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: supabase, stripe, react native, postgresql",
-    "Work hours not stated",
-    "Salary not stated"
-   ]
-  },
-  {
    "id": "cc3fc2dba9002341",
    "source": "jobicy",
    "title": "Full Stack AI Engineer",
@@ -6398,6 +6750,38 @@
    "reasons": [
     "Tech role",
     "Matches your stack: ai agents, stripe, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "5a6b8f348f9f3865",
+   "source": "arbeitnow",
+   "title": "NLP / Generative AI Engineer (English and French)",
+   "company": "Intetics 2",
+   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
+   "posted_at": "2026-12-19T11:20:08Z",
+   "expires_at": null,
+   "location": "France",
+   "tags": [
+    "Information Technology and Services",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an NLP / Generative AI Engineer…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -7163,6 +7547,94 @@
     "Matches your stack: vue",
     "Work hours not stated",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "5cb004257c6c2795",
+   "source": "jobicy",
+   "title": "Full Stack Developer (Frontend-Focused) - Mexico",
+   "company": "Brafton",
+   "url": "https://jobicy.com/jobs/155665-full-stack-developer-frontend-focused-mexico",
+   "posted_at": "2026-12-19T02:48:19Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Mexico",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 30000,
+    "max": 35000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "laravel",
+    "php",
+    "claude",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 160225,
+    "max": 186929
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, claude, mysql",
+    "Contract",
+    "Only open to: Mexico",
+    "About PHP 160,225 to 186,929 a month"
+   ]
+  },
+  {
+   "id": "b9b899514bbe3104",
+   "source": "jobicy",
+   "title": "Full Stack Developer (Frontend-Focused) - Brazil",
+   "company": "Brafton",
+   "url": "https://jobicy.com/jobs/155661-full-stack-developer-frontend-focused-brazil",
+   "posted_at": "2026-12-19T02:47:45Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 30000,
+    "max": 35000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "laravel",
+    "php",
+    "claude",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 160225,
+    "max": 186929
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, claude, mysql",
+    "Contract",
+    "Only open to: Brazil",
+    "About PHP 160,225 to 186,929 a month"
    ]
   },
   {
@@ -8259,6 +8731,40 @@
    ]
   },
   {
+   "id": "ed067004c9a1887b",
+   "source": "jobicy",
+   "title": "Senior Backend Software Engineer | GPS",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/170027-senior-backend-software-engineer-gps",
+   "posted_at": "2026-12-19T12:21:19Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "Part-time",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "b24a0ca624fe155b",
    "source": "jobicy",
    "title": "Staff Software Engineer - OCR / Text Extraction",
@@ -8585,6 +9091,38 @@
     "Tech role",
     "Matches your stack: vue, llm, web development",
     "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "54ea40bbe2fc81c2",
+   "source": "remoteok",
+   "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+   "company": "Motorola Solutions",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+   "posted_at": "2026-12-18T13:40:09Z",
+   "expires_at": null,
+   "location": "Latin America",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places.…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, claude",
+    "Only open to: Latin America",
     "Salary not stated"
    ]
   },
@@ -9560,6 +10098,45 @@
    ]
   },
   {
+   "id": "7f962309aa11ec11",
+   "source": "jobicy",
+   "title": "Forward Deployed Engineer II (Remote, US)",
+   "company": "Sayari",
+   "url": "https://jobicy.com/jobs/163168-forward-deployed-engineer-ii-remote-us",
+   "posted_at": "2026-12-19T02:50:13Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 160000,
+    "max": 180000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Sayari : Sayari is the judgment infrastructure for trustworthy AI in economic security and commercial risk. The Sayari Commercial World Model resolves 11.7B+ primary-source records from 250+ jurisdictions forming the ground truth of global commerce. A Judgment Ontology,…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 854533,
+    "max": 961350
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude",
+    "Only open to: USA",
+    "About PHP 854,533 to 961,350 a month"
+   ]
+  },
+  {
    "id": "7c3525f0bd13b9d4",
    "source": "wwr",
    "title": "Software Product Engineer (Remote Opportunity)",
@@ -9878,6 +10455,84 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "20a96b3782b12118",
+   "source": "jobicy",
+   "title": "Senior Firmware Engineer II (AI Native)",
+   "company": "Life360",
+   "url": "https://jobicy.com/jobs/169996-senior-firmware-engineer-ii-ai-native",
+   "posted_at": "2026-12-19T11:46:40Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 144500,
+    "max": 201500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "mobile app"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 771750,
+    "max": 1076178
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, mobile app",
+    "Only open to: Canada, USA",
+    "About PHP 771,750 to 1,076,178 a month"
+   ]
+  },
+  {
+   "id": "08aa0bd90415e0e5",
+   "source": "jobicy",
+   "title": "Senior Full Stack Engineer",
+   "company": "Quilter",
+   "url": "https://jobicy.com/jobs/163077-senior-full-stack-engineer-11",
+   "posted_at": "2026-12-19T02:49:04Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 180000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Quilter At Quilter, we are helping electrical engineers save time and accomplish more by automating the tedious and time-consuming task of designing printed circuit boards (PCBs). Our small team is composed of experts in electrical engineering, electromagnetic simulation,…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 961350,
+    "max": 1068167
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, postgresql",
+    "Only open to: USA",
+    "About PHP 961,350 to 1,068,167 a month"
    ]
   },
   {
@@ -10473,6 +11128,82 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "f1f9ef1a0d257eae",
+   "source": "jobicy",
+   "title": "Senior Developer, Machine Identity",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/170009-senior-developer-machine-identity",
+   "posted_at": "2026-12-19T12:18:30Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Canada, UK, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 153000,
+    "max": 214000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 817148,
+    "max": 1142938
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada, UK, USA",
+    "About PHP 817,148 to 1,142,938 a month"
+   ]
+  },
+  {
+   "id": "8af80df364ed4c21",
+   "source": "jobicy",
+   "title": "Product Engineer, Nino",
+   "company": "CoinTracker",
+   "url": "https://jobicy.com/jobs/163092-product-engineer-nino",
+   "posted_at": "2026-12-19T02:49:22Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 140250,
+    "max": 207775,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Overview CoinTracker is on a mission to unlock everyone's financial potential so they can build the life they want. We started with crypto, building the tax and portfolio tools that millions of users trust to trade digital assets with peace of mind. Nino builds the next layer of…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 749052,
+    "max": 1109692
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada, USA",
+    "About PHP 749,052 to 1,109,692 a month"
    ]
   },
   {
@@ -11552,6 +12283,37 @@
    ]
   },
   {
+   "id": "59b314ec38c65e6d",
+   "source": "jobicy",
+   "title": "Senior Full-stack Engineer",
+   "company": "Limbic",
+   "url": "https://jobicy.com/jobs/153380-senior-full-stack-engineer-2",
+   "posted_at": "2026-12-19T02:46:50Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Description Limbic's vision is to ensure the highest quality therapy is accessible to everyone, everywhere. The way we do that is by deploying AI responsibly, using it to augment clinical care and reduce barriers to accessing therapy at scale. Limbic is already used extensively…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "react native",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: react native, postgresql",
+    "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "58182d8507d01a32",
    "source": "jobicy",
    "title": "Senior Full Stack Engineer, Premium",
@@ -11891,6 +12653,44 @@
     "Matches your stack: n8n, workflow automation, crm integration, llm",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "8b210f365168fb6e",
+   "source": "wwr",
+   "title": "Python Coding AI Trainer",
+   "company": "Code4AI",
+   "url": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+   "posted_at": "2026-12-19T19:09:12Z",
+   "expires_at": "2027-01-18T19:09:12Z",
+   "location": "Anywhere in the World",
+   "tags": [
+    "All Other Remote"
+   ],
+   "salary": {
+    "min": 55,
+    "max": 125,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Headquarters: AZ URL: https://codeforai.tech/ At Code4AI , you will directly train frontier AI models to reason, debug, and write production-grade Python like a senior engineer. This is a 100% remote, flexible contract role (part-time or full-time) open exclusively to candidates…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 563992,
+    "max": 1281800
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Location: Anywhere in the World",
+    "About PHP 563,992 to 1,281,800 a month"
    ]
   },
   {
@@ -12615,6 +13415,46 @@
    ]
   },
   {
+   "id": "f7110c4dc4a74e76",
+   "source": "wwr",
+   "title": "Part Time: Growth & Marketing Manager",
+   "company": "Grouse Software Labs Inc",
+   "url": "https://weworkremotely.com/remote-jobs/grouse-software-labs-inc-part-time-growth-marketing-manager-4",
+   "posted_at": "2026-12-19T01:17:40Z",
+   "expires_at": "2027-01-18T01:17:40Z",
+   "location": "Anywhere in the World",
+   "tags": [
+    "Sales and Marketing",
+    "AdWords",
+    "Digital Marketing",
+    "Product Marketing",
+    "Reporting",
+    "Email / Chat Support",
+    "and AI Agents"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: Vancouver, Canada URL: https://www.smsreminder.app About The Role We build simple scheduling and appointment reminder tools that help small businesses run their business smoothly and keep their schedules optimized. We’re hiring a part-time, as-needed Growth &…",
+   "score": 37,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "part-time",
+    "contract"
+   ],
+   "stack": [
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: ai agent, ai agents",
+    "Part-time, contract",
+    "Location: Anywhere in the World",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "e145853736fad538",
    "source": "himalayas",
    "title": "AI Implementation & Client Support Specialist",
@@ -12960,6 +13800,180 @@
     "Matches your stack: n8n, ai automation, claude",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "878cb06b29ada038",
+   "source": "jobicy",
+   "title": "Ads Quality Rater – Język polski (Polska)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155695-ads-quality-rater-jezyk-polski-polska",
+   "posted_at": "2026-12-19T02:47:52Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Specjalizujesz się w wyszukiwarkach internetowych? Potrafisz znaleźć to, czego szukasz, przy pomocy tylko kilku słów kluczowych? Mamy dla Ciebie wyjątkową okazję sprawdzenia swoich umiejętności w praktyce! Welo Data szuka polskojęzycznych pracowników mieszkających w Polsce do…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "b63627de938c8c87",
+   "source": "jobicy",
+   "title": "Ads Quality Rater – German (Austria)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155692-ads-quality-rater-german-austria",
+   "posted_at": "2026-12-19T02:47:50Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Austria",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Ads Quality Rater Welo Data ist ein preisgekröntes Unternehmen für Lokalisierung und Datenumwandlung. Wir betreiben eines der weltweit größten Programme zur Bewertung von Anzeigen und möchten, dass du Teil unseres Teams wirst! Als Ads Quality Rater wirst du Internetwerbanzeigen…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "9ad319eeac7d8bec",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Slovenian (Slovenia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155689-ads-quality-rater-slovenian-slovenia",
+   "posted_at": "2026-12-19T02:47:49Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Slovenia",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 9,
+    "max": 9,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 92290,
+    "max": 92290
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 92,290 a month"
+   ]
+  },
+  {
+   "id": "06550088ac37ccb4",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Slovak (Slovakia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155656-ads-quality-rater-slovak-slovakia",
+   "posted_at": "2026-12-19T02:47:31Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Slovakia",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 8,
+    "max": 8,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 82035,
+    "max": 82035
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 82,035 a month"
+   ]
+  },
+  {
+   "id": "02180a3674460cbb",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Norwegian (Norway)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/155652-ads-quality-rater-norwegian-norway",
+   "posted_at": "2026-12-19T02:47:30Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Norway",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 20,
+    "max": 20,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 205088,
+    "max": 205088
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 205,088 a month"
    ]
   },
   {
@@ -13384,6 +14398,44 @@
    ]
   },
   {
+   "id": "cd3d76d61c95117c",
+   "source": "jobicy",
+   "title": "Garment Manufacturing QC Specialist - Freelance AI Trainer Project",
+   "company": "Invisible Technologies",
+   "url": "https://jobicy.com/jobs/149301-garment-manufacturing-qc-specialist-freelance-ai-trainer-project",
+   "posted_at": "2026-12-19T02:46:23Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 12000,
+    "max": 30000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Are you experienced in garment manufacturing quality control and interested in helping train the next generation of AI systems? As AI models are increasingly applied to global manufacturing, supply chain monitoring, and production analysis, their ability to reason about quality…",
+   "score": 0,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 64090,
+    "max": 160225
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Freelance",
+    "Only open to: LATAM",
+    "About PHP 64,090 to 160,225 a month"
+   ]
+  },
+  {
    "id": "60ffa9030fdf961e",
    "source": "jobicy",
    "title": "Forward Deployed AI Solutions Architect",
@@ -13463,6 +14515,44 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "e63789a7120a0fa8",
+   "source": "jobicy",
+   "title": "Senior iOS Software Engineer - Brazil",
+   "company": "Housecall Pro",
+   "url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
+   "posted_at": "2026-12-19T06:46:06Z",
+   "expires_at": "2027-01-18T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 5880,
+    "max": 7350,
+    "currency": "USD",
+    "period": "monthly"
+   },
+   "excerpt": "Why Housecall Pro ? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 376849,
+    "max": 471062
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: Brazil",
+    "About PHP 376,849 to 471,062 a month"
    ]
   },
   {
