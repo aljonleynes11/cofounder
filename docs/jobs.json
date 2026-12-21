@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20T00:15:39Z",
+ "generated_at": "2026-12-21T00:51:04Z",
  "sources": [
   {
    "name": "himalayas",
    "label": "Himalayas",
    "homepage": "https://himalayas.app",
    "ok": true,
-   "fetched": 139,
-   "kept": 131,
+   "fetched": 138,
+   "kept": 136,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 161,
+   "kept": 174,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 99,
-   "kept": 16,
+   "kept": 17,
    "error": null
   },
   {
@@ -51,8 +51,8 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 13,
-   "kept": 4,
+   "fetched": 14,
+   "kept": 5,
    "error": null
   },
   {
@@ -60,18 +60,18 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 24,
-   "kept": 21,
+   "fetched": 16,
+   "kept": 23,
    "error": null
   },
   {
    "name": "govjobs",
    "label": "GovJobs.ph (CSC postings)",
    "homepage": "https://govjobs.ph",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 28,
    "kept": 3,
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "error": null
   },
   {
    "name": "govasti",
@@ -527,6 +527,47 @@
    ]
   },
   {
+   "id": "4357d4398adbc044",
+   "source": "jobicy",
+   "title": "Founding Staff Software Engineer • Python/FastAPI",
+   "company": "Neuroscale AI",
+   "url": "https://jobicy.com/jobs/163249-founding-staff-software-engineer-python-fastapi",
+   "posted_at": "2026-12-20T02:48:24Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 100000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Neuroscale Neuroscale is building the AI recruiting operating system , one unified platform for your entire talent organization, from first touch to hired. Arbi eliminates fragmented workflows, integrates directly with your ATS, and orchestrates AI agents for sourcing,…",
+   "score": 40,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "claude",
+    "postgresql",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 534083,
+    "max": 1068167
+   },
+   "reasons": [
+    "Founding or cofounder role",
+    "Matches your stack: workflow automation, ai agents, claude, postgresql",
+    "Only open to: USA",
+    "About PHP 534,083 to 1,068,167 a month"
+   ]
+  },
+  {
    "id": "01421b0cb2092c20",
    "source": "hackernews",
    "title": "Founding Engineer, Senior Full-Stack Engineer (AI)",
@@ -776,6 +817,50 @@
     "Founding or cofounder role",
     "On-site or hybrid: ONSITE",
     "About PHP 576,500 to 807,100 a month"
+   ]
+  },
+  {
+   "id": "6b363e24994c36fc",
+   "source": "himalayas",
+   "title": "Full Stack Developer – Agentic AI & Automation",
+   "company": "Hyre",
+   "url": "https://himalayas.app/companies/hyre/jobs/full-stack-developer-agentic-ai-automation",
+   "posted_at": "2026-12-20T02:12:28Z",
+   "expires_at": "2027-02-18T02:12:26Z",
+   "location": "Argentina, Belize, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Philippines, Venezuela",
+   "tags": [
+    "Full Stack Developer",
+    "Software Engineer",
+    "AI Developer",
+    "Automation Developer",
+    "Backend Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Full Stack Developer – Agentic AI & Automation About the Role We are looking for a Full Stack Developer with strong experience in application development, AI integration, and workflow automation. This role focuses on building scalable software solutions while leveraging Agentic…",
+   "score": 80,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llms",
+    "rag",
+    "n8n",
+    "ai agents",
+    "openai",
+    "mysql",
+    "postgresql",
+    "workflow automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, workflow automation, llms, rag, ai agents, openai",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
    ]
   },
   {
@@ -1982,6 +2067,47 @@
    ]
   },
   {
+   "id": "da6bf540a35da625",
+   "source": "remotive",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "posted_at": "2026-12-18T17:17:18Z",
+   "expires_at": null,
+   "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "tags": [
+    ".Net",
+    "android",
+    "AWS",
+    "C++",
+    "fullstack",
+    "golang",
+    "ios",
+    "java"
+   ],
+   "salary": null,
+   "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. What you get Competitive rate, based on…",
+   "score": 61,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php",
+    "vue",
+    "llm",
+    "ai automation",
+    "react native"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php, vue, llm, ai automation, react native",
+    "Location: USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "04bf23cb00163219",
    "source": "himalayas",
    "title": "JO-202570: Full Stack Web Developer & IT Ops Specialist",
@@ -2291,6 +2417,44 @@
     "Tech role",
     "Matches your stack: workflow automation, llm, rag, ai agents, postgresql",
     "Location: Europe",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "94d4732c768ee1bd",
+   "source": "himalayas",
+   "title": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd",
+   "company": "Elvoro",
+   "url": "https://himalayas.app/companies/elvoro/jobs/ai-app-developer-chatgpt-claude-grok-connectors-elvoro-ltd",
+   "posted_at": "2026-12-20T02:12:28Z",
+   "expires_at": "2027-02-18T02:12:26Z",
+   "location": "Worldwide",
+   "tags": [
+    "AI Application Developer",
+    "Software Developer",
+    "Full Stack Developer",
+    "Integration Developer"
+   ],
+   "salary": null,
+   "excerpt": "AI App Developer (ChatGPT, Claude & Grok Connectors) – Elvoro Ltd Engagement: One-time freelance / fixed project-based contract Location: Remote, Global Compensation: To be agreed About & Mission Elvoro is a founder-led AI social media marketing and advertising company. We are…",
+   "score": 57,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "stripe",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe, openai, claude",
+    "Contract",
+    "Open to UTC+8",
     "Salary not stated"
    ]
   },
@@ -4860,6 +5024,39 @@
    ]
   },
   {
+   "id": "e2b208d18ddde706",
+   "source": "jobicy",
+   "title": "Applied AI Engineer",
+   "company": "BJAK",
+   "url": "https://jobicy.com/jobs/163236-applied-ai-engineer-4",
+   "posted_at": "2026-12-20T02:47:53Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Austria",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in…",
+   "score": 39,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai agents",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "28a963375f8b3dc2",
    "source": "himalayas",
    "title": "Growth Marketing Manager, Platform (Developer Tools)",
@@ -4920,6 +5117,39 @@
     "Tech role",
     "Matches your stack: claude, react native, postgresql",
     "Location: REMOTE (Americas & Europe)",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "0986d0b2e4d57a6f",
+   "source": "himalayas",
+   "title": "Shopify Plus Developer",
+   "company": "Satellite Office",
+   "url": "https://himalayas.app/companies/satellite-office/jobs/shopify-plus-developer",
+   "posted_at": "2026-12-20T08:05:19Z",
+   "expires_at": "2027-02-18T08:05:19Z",
+   "location": "Philippines",
+   "tags": [
+    "Shopify Developer",
+    "Front End Developer",
+    "E Commerce Developer",
+    "Web Developer"
+   ],
+   "salary": null,
+   "excerpt": "Job Responsibilities The developer will take technical ownership of the Shopify Plus ecosystem. Day-to-day tasks include: Developing, testing, and deploying new features for the Shopify Plus theme, with a strong focus on Core Web Vitals and site speed optimization. Building and…",
+   "score": 38,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue",
+    "Open to UTC+8",
     "Salary not stated"
    ]
   },
@@ -5421,6 +5651,36 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e3d365d7fc410e87",
+   "source": "jobicy",
+   "title": "Principal Software Architect",
+   "company": "Testlio",
+   "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+   "posted_at": "2026-12-20T09:14:52Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "EMEA, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Location: This is a 100% remote role open to candidates based in the eastern half of the United States, the UK, or the EMEA region. About the job Testlio 's fully managed crowdsourced testing platform, powered by our proprietary intelligence technology - LeoCore™, integrates…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Location: EMEA, USA",
     "Salary not stated"
    ]
   },
@@ -6755,6 +7015,39 @@
    ]
   },
   {
+   "id": "a3bd414472467956",
+   "source": "arbeitnow",
+   "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
+   "posted_at": "2026-12-20T23:00:41Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "salary": null,
+   "excerpt": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "supabase",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: supabase, claude, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "5a6b8f348f9f3865",
    "source": "arbeitnow",
    "title": "NLP / Generative AI Engineer (English and French)",
@@ -7550,6 +7843,38 @@
    ]
   },
   {
+   "id": "bbc285a89e66c608",
+   "source": "arbeitnow",
+   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+   "company": "notara GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+   "posted_at": "2026-12-20T23:00:41Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "salary": null,
+   "excerpt": "notara baut die digitale Arbeitsumgebung für das deutsche Notariat. Mandanten erfassen ihre Daten online selbst, Termine werden online gebucht, und unsere KI-Assistenz Tara unterstützt das Kanzleiteam bei Rückfragen, Entwürfen und der Vorbereitung von Vorgängen. Dazu kommen…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "5cb004257c6c2795",
    "source": "jobicy",
    "title": "Full Stack Developer (Frontend-Focused) - Mexico",
@@ -8238,6 +8563,47 @@
    ]
   },
   {
+   "id": "c09ba3a3e53fba1b",
+   "source": "jobicy",
+   "title": "Full Stack Developer (Frontend-Focused) - Canada",
+   "company": "Brafton",
+   "url": "https://jobicy.com/jobs/155840-full-stack-developer-frontend-focused-canada",
+   "posted_at": "2026-12-20T02:46:48Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 80000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "Brafton is one of the world's leading content marketing firms, with offices in Boston, London, Toronto and Sydney. We aspire to continually raise the bar on what people consider \"marketing content.\" We create result-focused strategies and content to drive SEO, social engagement…",
+   "score": 11,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "claude",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 278750,
+    "max": 297333
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, claude, mysql",
+    "Only open to: Canada",
+    "About PHP 278,750 to 297,333 a month"
+   ]
+  },
+  {
    "id": "378a2a6336a3a8cb",
    "source": "himalayas",
    "title": "I-CPT-0002 Java Developer Associate",
@@ -8422,6 +8788,47 @@
     "Matches your stack: llm, llms, rag, ai assistant",
     "Says \"U.S. Citizenship\"",
     "About PHP 811,807 to 1,506,115 a month"
+   ]
+  },
+  {
+   "id": "7da4ceebebadc1e7",
+   "source": "jobicy",
+   "title": "Staff Software Engineer",
+   "company": "DataGrail",
+   "url": "https://jobicy.com/jobs/163221-staff-software-engineer-16",
+   "posted_at": "2026-12-20T02:47:16Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 205000,
+    "max": 240000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk…",
+   "score": 7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agent",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1094871,
+    "max": 1281800
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agent, ai agents, claude",
+    "Only open to: USA",
+    "About PHP 1,094,871 to 1,281,800 a month"
    ]
   },
   {
@@ -9385,6 +9792,46 @@
    ]
   },
   {
+   "id": "bc65dd245fbb20e9",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Full-Stack",
+   "company": "Flipturn",
+   "url": "https://jobicy.com/jobs/170174-senior-software-engineer-full-stack-4",
+   "posted_at": "2026-12-20T11:18:18Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190000,
+    "max": 230000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About us The rapid transition to electric vehicles (EVs) is the biggest change in transportation since the Model T. Flipturn is building the EV charging and energy platform for the next generation of sustainable transportation. We're already working with the largest…",
+   "score": 0,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe",
+    "ai agent",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1014758,
+    "max": 1228392
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent, stripe, claude",
+    "Only open to: USA",
+    "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
    "id": "2960795db021911f",
    "source": "jobicy",
    "title": "Senior Software Engineer",
@@ -9651,6 +10098,76 @@
     "Contract",
     "Only open to: UK",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "7b4db3fb4b6dd293",
+   "source": "jobicy",
+   "title": "AI Engineer",
+   "company": "Ent",
+   "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
+   "posted_at": "2026-12-20T14:59:13Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "AI Engineer About Ent Ent is the intent-aware workspace security platform for securing human and AI-driven work. Built to protect productivity, the new attack surface, Ent understands not just what users and agents do but why, and intervenes at the moment of risk before…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Only open to: Canada, USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "bf1908462f86478e",
+   "source": "remoteok",
+   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+   "posted_at": "2026-12-19T10:00:07Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "devops"
+   ],
+   "salary": {
+    "min": 120000,
+    "max": 185000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 640900,
+    "max": 988054
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Says \"US Only\"",
+    "About PHP 640,900 to 988,054 a month"
    ]
   },
   {
@@ -10458,6 +10975,68 @@
    ]
   },
   {
+   "id": "492437d9e72ebbc0",
+   "source": "jobicy",
+   "title": "Senior Backend Software Engineer | Identity Experience",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience",
+   "posted_at": "2026-12-20T02:49:53Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e4b0952205e1162d",
+   "source": "jobicy",
+   "title": "Tech Lead Manager, Mid Market & Celebrity - LATAM",
+   "company": "Luxury Presence",
+   "url": "https://jobicy.com/jobs/163347-tech-lead-manager-mid-market-celebrity-latam",
+   "posted_at": "2026-12-20T02:49:17Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, postgresql",
+    "Only open to: LATAM",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "20a96b3782b12118",
    "source": "jobicy",
    "title": "Senior Firmware Engineer II (AI Native)",
@@ -11128,6 +11707,112 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "b0fb403f42a12cc1",
+   "source": "jobicy",
+   "title": "Principal Software Engineer, Product",
+   "company": "Pika",
+   "url": "https://jobicy.com/jobs/170085-principal-software-engineer-product",
+   "posted_at": "2026-12-20T07:23:08Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Pika At Pika, we’re building the next generation of AI creative tools to empower human creativity. Our mission is to make video creation seamless, intuitive, and accessible to everyone, leveraging the power of advanced AI. We believe that AI should amplify creative…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "a5b0e74d63423a64",
+   "source": "jobicy",
+   "title": "Senior Backend Application Engineer",
+   "company": "Manifest Cyber",
+   "url": "https://jobicy.com/jobs/170082-senior-backend-application-engineer",
+   "posted_at": "2026-12-20T07:23:00Z",
+   "expires_at": "2027-01-19T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 210000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Manifest Manifest is on a mission to secure the global software and AI supply chain. Our platform automates the discovery and analysis of risks across internally built and third-party software and AI systems, giving security, product, and engineering teams complete…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 801125,
+    "max": 1121575
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: USA",
+    "About PHP 801,125 to 1,121,575 a month"
+   ]
+  },
+  {
+   "id": "5e0002ee27dd8755",
+   "source": "jobicy",
+   "title": "Software Engineer II - Full Stack (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/163358-software-engineer-ii-full-stack-remote-eligible",
+   "posted_at": "2026-12-20T02:49:32Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 125000,
+    "max": 175000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 667604,
+    "max": 934646
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: USA",
+    "About PHP 667,604 to 934,646 a month"
    ]
   },
   {
@@ -12392,6 +13077,55 @@
    ]
   },
   {
+   "id": "f40cc2b541cc3c78",
+   "source": "himalayas",
+   "title": "AI Implementation Specialist",
+   "company": "SMA Support Services",
+   "url": "https://himalayas.app/companies/sma-support-services/jobs/ai-implementation-specialist",
+   "posted_at": "2026-12-20T19:35:32Z",
+   "expires_at": "2027-02-18T19:35:32Z",
+   "location": "Philippines",
+   "tags": [
+    "AI Implementation Specialist",
+    "AI Automation Specialist",
+    "Automation Engineer",
+    "LLM Engineer",
+    "AI Solutions Specialist"
+   ],
+   "salary": {
+    "min": 60000,
+    "max": 60000,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "Build your career with SMA Support Services ! We are a dynamic Business Process Outsourcing (BPO) company connecting talent with top-tier U.S. clients in construction and roofing. We invest in your success: Every new team member receives comprehensive, paid training to ensure…",
+   "score": 55,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "supabase",
+    "llm",
+    "rag",
+    "n8n",
+    "ai agents",
+    "ai automation",
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 60000,
+    "max": 60000
+   },
+   "reasons": [
+    "Matches your stack: n8n, supabase, llm, rag, ai agents, ai automation",
+    "Open to UTC+8",
+    "About PHP 60,000 a month"
+   ]
+  },
+  {
    "id": "6638ef8db994e0c9",
    "source": "himalayas",
    "title": "IT Engineer Generalist",
@@ -12980,6 +13714,40 @@
    "reasons": [
     "Matches your stack: n8n, llm, rag, ai agents",
     "Location: Anywhere in the World",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "3560dd56963a98dc",
+   "source": "himalayas",
+   "title": "Full Cycle Recruiter (LATAM)",
+   "company": "We Assist.io",
+   "url": "https://himalayas.app/companies/we-assist-io/jobs/full-cycle-recruiter-latam",
+   "posted_at": "2026-12-20T09:31:53Z",
+   "expires_at": "2027-02-18T09:31:52Z",
+   "location": "Philippines, United States",
+   "tags": [
+    "Recruiter",
+    "Technical Recruiter",
+    "Talent Acquisition Specialist"
+   ],
+   "salary": null,
+   "excerpt": "Hiring: Full-time - Full Cycle Recruiter - Remote 🌟 About us, WeAssist, the hiring team 💡 🌍 Led by a Founder Who Cares – Reef Colman built WeAssist to empower individuals and create meaningful opportunities that support families. ⚡ Fast & Purposeful Recruiting – We move quickly…",
+   "score": 41,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "n8n",
+    "openai",
+    "claude",
+    "workflow automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: n8n, workflow automation, openai, claude",
+    "Open to UTC+8",
     "Salary not stated"
    ]
   },
@@ -14433,6 +15201,48 @@
     "Freelance",
     "Only open to: LATAM",
     "About PHP 64,090 to 160,225 a month"
+   ]
+  },
+  {
+   "id": "997c15d17c6882b4",
+   "source": "jobicy",
+   "title": "Go-To-Market Engineer",
+   "company": "Automox",
+   "url": "https://jobicy.com/jobs/163223-go-to-market-engineer",
+   "posted_at": "2026-12-20T02:47:18Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 160000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Are you ready to own something big? Automox is turning IT admins into IT heroes by replacing traditional tools with our award winning cloud-native endpoint management platform. Our product works autonomously and so do our teams. We value a ‘one team’ mentality where everyone’s…",
+   "score": -2,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 801125,
+    "max": 854533
+   },
+   "reasons": [
+    "Matches your stack: llm, llms, ai agents, openai, claude, postgresql",
+    "Only open to: USA",
+    "About PHP 801,125 to 854,533 a month"
    ]
   },
   {
