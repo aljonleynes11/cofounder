@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T00:51:04Z",
+ "generated_at": "2026-12-22T02:56:56Z",
  "sources": [
   {
    "name": "himalayas",
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 197,
+   "fetched": 196,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 174,
+   "kept": 200,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 19,
+   "kept": 20,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 99,
-   "kept": 17,
+   "kept": 18,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "kept": 5,
    "error": null
   },
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 16,
-   "kept": 23,
+   "fetched": 21,
+   "kept": 24,
    "error": null
   },
   {
@@ -1106,6 +1106,141 @@
    ]
   },
   {
+   "id": "1a3bc913b235ab14",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Czech Republic)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170266-llm-engineer-post-training-remote-czech-republic",
+   "posted_at": "2026-12-21T10:42:40Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Czechia",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 75,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Contract",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "5c14e809d808aa97",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Romania)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170263-llm-engineer-post-training-remote-romania",
+   "posted_at": "2026-12-21T10:42:33Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Romania",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 75,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Contract",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "fd5ae3ce7a4de18b",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Ukraine)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170250-llm-engineer-post-training-remote-ukraine",
+   "posted_at": "2026-12-21T10:40:35Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Ukraine",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 75,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Contract",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
    "id": "bf5f1a7dfc7769d5",
    "source": "himalayas",
    "title": "PHP Engineer",
@@ -1829,19 +1964,24 @@
    ]
   },
   {
-   "id": "3da10434ccf938d7",
-   "source": "wwr",
+   "id": "6c029cc4508be906",
+   "source": "jobicy",
    "title": "LLM Engineer — Post-Training (Remote - Turkey)",
    "company": "EverAI",
-   "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey",
-   "posted_at": "2026-12-19T11:40:07Z",
-   "expires_at": "2027-01-18T11:40:05Z",
-   "location": "EMEA Only",
+   "url": "https://jobicy.com/jobs/170273-llm-engineer-post-training-remote-turkey",
+   "posted_at": "2026-12-21T10:44:03Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Türkiye",
    "tags": [
-    "DevOps and Sysadmin"
+    "Software Engineering"
    ],
-   "salary": null,
-   "excerpt": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect…",
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
    "score": 65,
    "tier": 2,
    "role_type": "tech",
@@ -1854,12 +1994,141 @@
     "chatbot"
    ],
    "hours_fit": "good",
-   "salary_php": null,
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
    "reasons": [
     "Tech role",
     "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
-    "Location: EMEA Only",
-    "Salary not stated"
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "78b22964eb209131",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Serbia)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170271-llm-engineer-post-training-remote-serbia",
+   "posted_at": "2026-12-21T10:43:26Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Serbia",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "d3351ca2ff6f9e89",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Ireland)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170269-llm-engineer-post-training-remote-ireland",
+   "posted_at": "2026-12-21T10:43:21Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Ireland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "543837ffe05b5d68",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Greece)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/170258-llm-engineer-post-training-remote-greece",
+   "posted_at": "2026-12-21T10:41:34Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Greece",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
    ]
   },
   {
@@ -2911,6 +3180,206 @@
    ]
   },
   {
+   "id": "e887a2643445522d",
+   "source": "himalayas",
+   "title": "Back End Symfony Developer",
+   "company": "Brixio",
+   "url": "https://himalayas.app/companies/brixio/jobs/back-end-symfony-developer",
+   "posted_at": "2026-12-21T19:32:19Z",
+   "expires_at": "2027-01-20T07:17:10Z",
+   "location": "Philippines",
+   "tags": [
+    "Backend Engineer",
+    "PHP Developer",
+    "Symfony Developer",
+    "Web Developer",
+    "Software Engineer",
+    "Backend PHP Developer",
+    "PHP Symfony Developer",
+    "Symfony Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Join Our Team as a WFH Back End Symfony Developer! Location: Remote (MUST BE RESIDING IN THE PHILIPPINES) Job Overview: Are you a skilled Back End Symfony Developer with a passion for crafting clean and efficient code? We are seeking a talented individual with at least 5 years…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "mysql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, mysql",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "533e1a045a7a50cc",
+   "source": "jobicy",
+   "title": "Staff AI Engineer, Grafana AI/ML | Sweden | Remote",
+   "company": "Grafana Labs",
+   "url": "https://jobicy.com/jobs/170276-staff-ai-engineer-grafana-ai-ml-sweden-remote-2",
+   "posted_at": "2026-12-21T10:44:10Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Sweden",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 922507,
+    "max": 1153133,
+    "currency": "SEK",
+    "period": "yearly"
+   },
+   "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai",
+    "Says \"Remote, Global\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "29f25dcc9ca789d3",
+   "source": "jobicy",
+   "title": "Staff AI Engineer, Grafana AI/ML | Spain | Remote",
+   "company": "Grafana Labs",
+   "url": "https://jobicy.com/jobs/170274-staff-ai-engineer-grafana-ai-ml-spain-remote-2",
+   "posted_at": "2026-12-21T10:44:05Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Spain",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 96846,
+    "max": 121058,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 558317,
+    "max": 697899
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai",
+    "Says \"Remote, Global\"",
+    "About PHP 558,317 to 697,899 a month"
+   ]
+  },
+  {
+   "id": "37c99a79a3aae0c3",
+   "source": "jobicy",
+   "title": "Staff AI Engineer, Grafana AI/ML | Ireland | Remote",
+   "company": "Grafana Labs",
+   "url": "https://jobicy.com/jobs/170272-staff-ai-engineer-grafana-ai-ml-ireland-remote-2",
+   "posted_at": "2026-12-21T10:43:28Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Ireland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 121128,
+    "max": 151410,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 698303,
+    "max": 872879
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai",
+    "Says \"Remote, Global\"",
+    "About PHP 698,303 to 872,879 a month"
+   ]
+  },
+  {
+   "id": "2739229f558ca242",
+   "source": "jobicy",
+   "title": "Staff AI Engineer, Grafana AI/ML | Germany | Remote",
+   "company": "Grafana Labs",
+   "url": "https://jobicy.com/jobs/170270-staff-ai-engineer-grafana-ai-ml-germany-remote-2",
+   "posted_at": "2026-12-21T10:43:23Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "Germany",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 113000,
+    "max": 141251,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 651445,
+    "max": 814312
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai",
+    "Says \"Remote, Global\"",
+    "About PHP 651,445 to 814,312 a month"
+   ]
+  },
+  {
    "id": "48150cecc15eef9b",
    "source": "himalayas",
    "title": "AI Engineer | LangGraph and RAG",
@@ -3182,45 +3651,6 @@
    "reasons": [
     "Tech role",
     "Matches your stack: n8n, ai agents, openai, postgresql",
-    "Open to UTC+8",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "e887a2643445522d",
-   "source": "himalayas",
-   "title": "Back End Symfony Developer",
-   "company": "Brixio",
-   "url": "https://himalayas.app/companies/brixio/jobs/back-end-symfony-developer",
-   "posted_at": "2026-10-22T14:54:03Z",
-   "expires_at": "2026-12-21T14:54:02Z",
-   "location": "Philippines",
-   "tags": [
-    "Backend Engineer",
-    "PHP Developer",
-    "Symfony Developer",
-    "Web Developer",
-    "Software Engineer",
-    "Backend PHP Developer",
-    "PHP Symfony Developer",
-    "Symfony Engineer"
-   ],
-   "salary": null,
-   "excerpt": "Join Our Team as a WFH Back End Symfony Developer! Location: Remote (MUST BE RESIDING IN THE PHILIPPINES) Job Overview: Are you a skilled Back End Symfony Developer with a passion for crafting clean and efficient code? We are seeking a talented individual with at least 5 years…",
-   "score": 52,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "laravel",
-    "php",
-    "mysql"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: laravel, php, mysql",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -3586,8 +4016,8 @@
    "title": "Product Security Engineer - Junior+",
    "company": "Banco Plata, S.A., Institución de Banca Múltiple",
    "url": "https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/product-security-engineer-junior",
-   "posted_at": "2026-12-19T19:39:25Z",
-   "expires_at": "2027-02-17T19:39:24Z",
+   "posted_at": "2026-12-21T14:47:06Z",
+   "expires_at": "2027-02-19T14:47:06Z",
    "location": "Worldwide",
    "tags": [
     "Product Security Engineer",
@@ -8791,6 +9221,47 @@
    ]
   },
   {
+   "id": "112be0a1fd740d51",
+   "source": "jobicy",
+   "title": "Staff AI Engineer, Grafana AI/ML | United Kingdom | Remote",
+   "company": "Grafana Labs",
+   "url": "https://jobicy.com/jobs/170277-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-2",
+   "posted_at": "2026-12-21T10:44:38Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 107077,
+    "max": 133847,
+    "currency": "GBP",
+    "period": "yearly"
+   },
+   "excerpt": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for…",
+   "score": 7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 739099,
+    "max": 923879
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, openai",
+    "Only open to: UK",
+    "About PHP 739,099 to 923,879 a month"
+   ]
+  },
+  {
    "id": "7da4ceebebadc1e7",
    "source": "jobicy",
    "title": "Staff Software Engineer",
@@ -9502,6 +9973,38 @@
    ]
   },
   {
+   "id": "8f057486ad9c8c45",
+   "source": "jobicy",
+   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
+   "company": "GitLab",
+   "url": "https://jobicy.com/jobs/163519-backend-engineer-ruby-ai-engineering-ai-catalog",
+   "posted_at": "2026-12-21T01:10:51Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "ai agents",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, ai agents, postgresql",
+    "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "54ea40bbe2fc81c2",
    "source": "remoteok",
    "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
@@ -10129,6 +10632,46 @@
     "Matches your stack: llm, ai agents",
     "Only open to: Canada, USA",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "72ac40fa5c04c67d",
+   "source": "remoteok",
+   "title": "Staff Engineer / Tech Lead- HazardHub",
+   "company": "Guidewire",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+   "posted_at": "2026-12-20T14:00:08Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "devops"
+   ],
+   "salary": {
+    "min": 160000,
+    "max": 277000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Summary Guidewire is seeking a Staff Engineer / Tech Lead to own agency in the engineering behind HazardHub, the P&C insurance industry’s most comprehensive API for property risk data, casualty risk data, and hazard risk scoring. You’ll bring deep expertise in designing,…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 854533,
+    "max": 1479411
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, claude, postgresql",
+    "Says \"US Only\"",
+    "About PHP 854,533 to 1,479,411 a month"
    ]
   },
   {
@@ -11710,6 +12253,150 @@
    ]
   },
   {
+   "id": "8628b1ca45a96964",
+   "source": "wwr",
+   "title": "Curriculum Developer",
+   "company": "Tailscale",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-curriculum-developer",
+   "posted_at": "2026-12-22T01:20:07Z",
+   "expires_at": "2027-01-21T01:20:05Z",
+   "location": "USA Only",
+   "tags": [
+    "Product"
+   ],
+   "salary": {
+    "min": 176000,
+    "max": 198000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100%…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 939987,
+    "max": 1057485
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Says \"USA Only\"",
+    "About PHP 939,987 to 1,057,485 a month"
+   ]
+  },
+  {
+   "id": "b28b89e6d4508245",
+   "source": "wwr",
+   "title": "Staff Product Security Engineer",
+   "company": "Zoom",
+   "url": "https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer",
+   "posted_at": "2026-12-21T11:58:15Z",
+   "expires_at": "2027-01-20T11:58:15Z",
+   "location": "USA Only",
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: Remote (US) What You Can Expect At Zoom, the Staff Product Security Engineer role is a rare opportunity to operate as both a technical architect and an organizational force multiplier. Our Engineering Security team works at the frontier of AI and product security,…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Says \"USA Only\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "c847089dd5e9a165",
+   "source": "jobicy",
+   "title": "Senior/Staff Software Engineer, Frontier Research",
+   "company": "Deepgram",
+   "url": "https://jobicy.com/jobs/170283-senior-staff-software-engineer-frontier-research",
+   "posted_at": "2026-12-21T10:46:53Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 216000,
+    "max": 270000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Company Overview Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1153620,
+    "max": 1442025
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: USA",
+    "About PHP 1,153,620 to 1,442,025 a month"
+   ]
+  },
+  {
+   "id": "882d9841946d3c8c",
+   "source": "jobicy",
+   "title": "Software Engineer - Wallets",
+   "company": "Rain",
+   "url": "https://jobicy.com/jobs/170281-software-engineer-wallets",
+   "posted_at": "2026-12-21T10:46:48Z",
+   "expires_at": "2027-01-20T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 220000,
+    "max": 270000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About the Company Rain is the global stablecoin payments platform for enterprises, neobanks, platforms, developers, and AI agents. Our technology allows partners to move, store, and use stablecoins instantly and compliantly through global payment cards, rewards, on/offramps,…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1174983,
+    "max": 1442025
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: USA",
+    "About PHP 1,174,983 to 1,442,025 a month"
+   ]
+  },
+  {
    "id": "b0fb403f42a12cc1",
    "source": "jobicy",
    "title": "Principal Software Engineer, Product",
@@ -12965,6 +13652,45 @@
     "Matches your stack: llm",
     "On-site or hybrid: NYC - hybrid",
     "About PHP 961,350 to 1,201,688 a month"
+   ]
+  },
+  {
+   "id": "2ca85c0ad60217f0",
+   "source": "jobicy",
+   "title": "Staff Software Engineer (Full-stack/Backend)",
+   "company": "hims & hers",
+   "url": "https://jobicy.com/jobs/155988-staff-software-engineer-full-stack-backend",
+   "posted_at": "2026-12-21T01:08:09Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190000,
+    "max": 230000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Hims & Hers is the leading health and wellness platform, on a mission to help the world feel great through the power of better health. We are redefining healthcare by putting the customer first and delivering access to care that is affordable, accessible, and personal, from…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "react native",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1014758,
+    "max": 1228392
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: react native, postgresql",
+    "Only open to: USA",
+    "About PHP 1,014,758 to 1,228,392 a month"
    ]
   },
   {
@@ -14419,6 +15145,41 @@
    ]
   },
   {
+   "id": "f6bfc219f0a92a81",
+   "source": "arbeitnow",
+   "title": "Senior Community Marketing Manager (with Tech Background) | Remote",
+   "company": "360Dialog Gmbh",
+   "url": "https://www.arbeitnow.nl/jobs/companies/360dialog-gmbh/senior-community-marketing-manager-with-tech-background-remote-netherlands-262055",
+   "posted_at": "2026-12-22T01:20:16Z",
+   "expires_at": null,
+   "location": "Netherlands",
+   "tags": [
+    "Information Technology and Services",
+    "Messaging Platform",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "About Us 360Dialog is the leading Whatsapp platform for Independent Software Providers. We are hosting the Whatsapp channels for more than 800 software solutions and 45000+ B2B clients. As a bootstrapped and profitable company with no investors in the cap table, we are free to…",
+   "score": 35,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llms",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: llms, claude",
+    "Contract",
+    "Says \"Work from anywhere\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "2bd5a149ff9892a5",
    "source": "wwr",
    "title": "DeFi Trader",
@@ -14568,6 +15329,370 @@
     "Matches your stack: n8n, ai automation, claude",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "4a313b4d21172133",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Lithuanian (Lithuania)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/163588-ads-quality-rater-lithuanian-lithuania-2",
+   "posted_at": "2026-12-21T01:11:52Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Lithuania",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 8,
+    "max": 8,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 82035,
+    "max": 82035
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 82,035 a month"
+   ]
+  },
+  {
+   "id": "146ed5d0cee23a9a",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Italian (Germany)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153577-ads-quality-rater-italian-germany",
+   "posted_at": "2026-12-21T01:07:42Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Germany",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 16,
+    "max": 16,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 164070,
+    "max": 164070
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 164,070 a month"
+   ]
+  },
+  {
+   "id": "88cbb98b06ea8e2d",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Hungarian (Hungary)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153575-ads-quality-rater-hungarian-hungary",
+   "posted_at": "2026-12-21T01:07:40Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Hungary",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 8,
+    "max": 8,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 82035,
+    "max": 82035
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 82,035 a month"
+   ]
+  },
+  {
+   "id": "acf2a2b2753fd9ff",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - German (Germany)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153573-ads-quality-rater-german-germany",
+   "posted_at": "2026-12-21T01:07:39Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Germany",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Ads Quality Rater Welo Data is an award-winning localization and data transformation company. We run one of the world's largest ad evaluation programs and want you to join our team! As an Ads Quality Rater, you will review and rate internet ads to improve which ads are presented…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "d3ffc45d2a96f308",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Dutch (Netherlands)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153570-ads-quality-rater-dutch-netherlands",
+   "posted_at": "2026-12-21T01:07:37Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Netherlands",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 17,
+    "max": 17,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Overzicht Kom de toekomst van het internet vormgeven met je dagelijkse internetvaardigheden! Als Ads Quality Rater beoordeel en evalueer je internetadvertenties om ze beter en relevanter te maken voor eindgebruikers zoals jijzelf. Met andere woorden, je vertelt het systeem hoe…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 174325,
+    "max": 174325
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 174,325 a month"
+   ]
+  },
+  {
+   "id": "9a3b3f84e25a7839",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Dutch (France)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153568-ads-quality-rater-dutch-france",
+   "posted_at": "2026-12-21T01:07:36Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "France",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 14,
+    "max": 14,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 143562,
+    "max": 143562
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 143,562 a month"
+   ]
+  },
+  {
+   "id": "e016aa3ca86fff6e",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Dutch (Belgium)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153565-ads-quality-rater-dutch-belgium",
+   "posted_at": "2026-12-21T01:07:34Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Belgium",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "6faff75354b54a61",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Czech (Slovakia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153563-ads-quality-rater-czech-slovakia",
+   "posted_at": "2026-12-21T01:07:32Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Slovakia",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 8,
+    "max": 8,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world's largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 82035,
+    "max": 82035
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 82,035 a month"
+   ]
+  },
+  {
+   "id": "c0fe7d251a4b705a",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Croatian (Croatia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153557-ads-quality-rater-croatian-croatia",
+   "posted_at": "2026-12-21T01:07:30Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Croatia",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 9,
+    "max": 9,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 92290,
+    "max": 92290
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 92,290 a month"
+   ]
+  },
+  {
+   "id": "89e4d0a83624e3a3",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Italian (Italy)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/153579-ads-quality-rater-italian-italy",
+   "posted_at": "2026-12-21T01:07:07Z",
+   "expires_at": "2027-01-21T23:59:59Z",
+   "location": "Italy",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 12,
+    "max": 12,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 123053,
+    "max": 123053
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 123,053 a month"
    ]
   },
   {
