@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:51:43Z",
+ "generated_at": "2026-12-24T02:02:23Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 137,
-   "kept": 136,
+   "kept": 139,
    "error": null
   },
   {
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 196,
+   "fetched": 194,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 210,
+   "kept": 222,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 25,
+   "kept": 27,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 19,
+   "kept": 21,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "kept": 4,
    "error": null
   },
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 19,
-   "kept": 28,
+   "fetched": 23,
+   "kept": 34,
    "error": null
   },
   {
@@ -2175,8 +2175,8 @@
    "title": "AI Automation Specialist",
    "company": "FreeUp",
    "url": "https://himalayas.app/companies/freeup/jobs/ai-automation-specialist-4887026010",
-   "posted_at": "2026-11-19T17:07:11Z",
-   "expires_at": "2026-12-23T03:34:58Z",
+   "posted_at": "2026-12-23T19:31:07Z",
+   "expires_at": "2027-01-21T11:44:28Z",
    "location": "Philippines",
    "tags": [
     "AI Automation Specialist",
@@ -3730,6 +3730,44 @@
    ]
   },
   {
+   "id": "0389b247e685f956",
+   "source": "himalayas",
+   "title": "Shopify + WordPress Developer (Urgent)",
+   "company": "C9 Staff",
+   "url": "https://himalayas.app/companies/c9-staff/jobs/shopify-wordpress-developer-urgent",
+   "posted_at": "2026-12-23T19:33:35Z",
+   "expires_at": "2027-01-22T07:43:45Z",
+   "location": "Philippines",
+   "tags": [
+    "Shopify Developer",
+    "WordPress Developer",
+    "Web Developer",
+    "Front End Developer",
+    "PHP Developer",
+    "WordPress Shopify Developer",
+    "WooCommerce Developer",
+    "Shopify Development"
+   ],
+   "salary": null,
+   "excerpt": "⚠️ We Prioritize Candidates from the Republic of the Philippines 🇵🇭 ⚠️ And those who actually read the full job description 🧠 Job Title: Shopify _WordPress Developer Job Category: Full-time, remote setup Work Schedule: 9:00 AM - 6:00 PM Pacific Time; 12:00 AM - 9:00 AM…",
+   "score": 50,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "10d3f4665703459b",
    "source": "jobicy",
    "title": "Machine Learning Engineer (Governance ML Platform)",
@@ -4012,41 +4050,85 @@
    ]
   },
   {
-   "id": "0389b247e685f956",
-   "source": "himalayas",
-   "title": "Shopify + WordPress Developer (Urgent)",
-   "company": "C9 Staff",
-   "url": "https://himalayas.app/companies/c9-staff/jobs/shopify-wordpress-developer-urgent",
-   "posted_at": "2026-11-19T17:05:01Z",
-   "expires_at": "2026-12-23T14:34:24Z",
-   "location": "Philippines",
+   "id": "aedd6ffbc1ea55a2",
+   "source": "arbeitnow",
+   "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+   "company": "MAIA",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
+   "posted_at": "2026-12-23T20:00:45Z",
+   "expires_at": null,
+   "location": "Berlin",
    "tags": [
-    "Shopify Developer",
-    "WordPress Developer",
-    "Web Developer",
-    "Front End Developer",
-    "PHP Developer",
-    "WordPress Shopify Developer",
-    "WooCommerce Developer",
-    "Shopify Development"
+    "Remote",
+    "Software Development"
    ],
-   "salary": null,
-   "excerpt": "⚠️ We Prioritize Candidates from the Republic of the Philippines 🇵🇭 ⚠️ And those who actually read the full job description 🧠 Job Title: Shopify _WordPress Developer Job Category: Full-time, remote setup Work Schedule: 9:00 AM - 6:00 PM Pacific Time; 12:00 AM - 9:00 AM…",
-   "score": 50,
+   "salary": {
+    "min": 75000,
+    "max": 95000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this means: we build a…",
+   "score": 48,
    "tier": 2,
    "role_type": "tech",
    "employment": [],
    "stack": [
-    "laravel",
-    "php"
+    "llm",
+    "llms",
+    "rag"
    ],
    "hours_fit": "good",
-   "salary_php": null,
+   "salary_php": {
+    "min": 432375,
+    "max": 547675
+   },
    "reasons": [
     "Tech role",
-    "Matches your stack: laravel, php",
-    "Open to UTC+8",
-    "Salary not stated"
+    "Matches your stack: llm, llms, rag",
+    "Says \"asynchronous\"",
+    "About PHP 432,375 to 547,675 a month"
+   ]
+  },
+  {
+   "id": "29ec40995c9eb4d4",
+   "source": "arbeitnow",
+   "title": "(Senior) AI Engineer (m/f/d) – Remote",
+   "company": "MAIA",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+   "posted_at": "2026-12-23T20:00:45Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Data Scientist"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 95000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this means: we build a…",
+   "score": 48,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 547675
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag",
+    "Says \"asynchronous\"",
+    "About PHP 432,375 to 547,675 a month"
    ]
   },
   {
@@ -4329,6 +4411,50 @@
    ]
   },
   {
+   "id": "cb0cc50f256b59cc",
+   "source": "himalayas",
+   "title": "Backend Developer - Fully Remote | Upto $85/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr-8929037697",
+   "posted_at": "2026-12-18T23:38:06Z",
+   "expires_at": "2027-02-16T23:38:05Z",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "tags": [
+    "Backend Engineer",
+    "Software Engineer",
+    "API Developer",
+    "Microservices Engineer"
+   ],
+   "salary": {
+    "min": 85,
+    "max": 85,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Backend Engineer…",
+   "score": 44,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 871624,
+    "max": 871624
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 871,624 a month"
+   ]
+  },
+  {
    "id": "f774cbd3de92cb8b",
    "source": "himalayas",
    "title": "Full Stack Engineer",
@@ -4362,51 +4488,6 @@
     "Matches your stack: supabase, ai agents, postgresql",
     "Open to UTC+8",
     "Salary not stated"
-   ]
-  },
-  {
-   "id": "29911b6d5a941040",
-   "source": "himalayas",
-   "title": "Backend Developer - Fully Remote | Upto $85/hr",
-   "company": "Mercor",
-   "url": "https://himalayas.app/companies/mercor/jobs/backend-developer-fully-remote-upto-85-hr",
-   "posted_at": "2026-12-10T12:03:06Z",
-   "expires_at": "2027-02-08T12:03:05Z",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "tags": [
-    "Backend Engineering",
-    "Software Engineer",
-    "AI ML Engineer",
-    "Contract Software Engineering",
-    "Technical Evaluation"
-   ],
-   "salary": {
-    "min": 85,
-    "max": 85,
-    "currency": "USD",
-    "period": "hourly"
-   },
-   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Backend Engineer…",
-   "score": 44,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "claude"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 871624,
-    "max": 871624
-   },
-   "reasons": [
-    "Tech role",
-    "Matches your stack: claude",
-    "Contract",
-    "Open to UTC+8",
-    "About PHP 871,624 a month"
    ]
   },
   {
@@ -4742,6 +4823,51 @@
     "Matches your stack: flutter",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "6e027569f3584617",
+   "source": "himalayas",
+   "title": "Engineering Manager, AI Platforms",
+   "company": "micro1",
+   "url": "https://himalayas.app/companies/micro1/jobs/engineering-manager-ai-platforms",
+   "posted_at": "2026-12-18T16:34:37Z",
+   "expires_at": "2027-02-16T16:34:36Z",
+   "location": "Worldwide",
+   "tags": [
+    "AI Engineering Manager",
+    "Platform Engineering Manager",
+    "AI ML Engineering Manager",
+    "AI ML Infrastructure Engineering Manager",
+    "Engineering Manager",
+    "Software Engineering Manager",
+    "Platform Engineer"
+   ],
+   "salary": {
+    "min": 300000,
+    "max": 450000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Job Title: Engineering Manager, AI Platforms Job Type: Full-time Location: Remote The Role Join our team as an Engineering Manager, AI Platforms and play a pivotal role in shaping the future of distributed AI expertise. In this newly created, high-impact position, you'll be the…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "rag"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 1602250,
+    "max": 2403375
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, rag",
+    "Open to UTC+8",
+    "About PHP 1,602,250 to 2,403,375 a month"
    ]
   },
   {
@@ -5337,6 +5463,37 @@
    ]
   },
   {
+   "id": "2500ffe1934668e6",
+   "source": "arbeitnow",
+   "title": "Staff Product Designer, AI Automations and Events",
+   "company": "gitlab",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-product-designer-ai-automations-and-events-190417",
+   "posted_at": "2026-12-24T00:55:26Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Product Design"
+   ],
+   "salary": null,
+   "excerpt": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and…",
+   "score": 40,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, claude",
+    "Says \"async\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "35361573a95ddaef",
    "source": "himalayas",
    "title": "FullStack Developer (Django -Python)",
@@ -5508,6 +5665,52 @@
     "Matches your stack: stripe, mobile apps",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "72b72e52806d8600",
+   "source": "himalayas",
+   "title": "Senior Software Engineer (Backend)",
+   "company": "vCluster Labs",
+   "url": "https://himalayas.app/companies/vcluster-labs/jobs/senior-software-engineer-backend-7744902482",
+   "posted_at": "2026-12-16T03:32:16Z",
+   "expires_at": "2027-02-14T03:32:16Z",
+   "location": "Worldwide",
+   "tags": [
+    "Backend Engineering",
+    "Backend Development",
+    "Backend Engineer (Java Kotlin)",
+    "Java Backend Engineer",
+    "Java Backend Developer",
+    "Ruby Backend Engineer",
+    "Backend Developer (Java Spring AWS)",
+    "Backend Engineer (Fintech)"
+   ],
+   "salary": {
+    "min": 60000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "As vCluster Labs ’ Senior Software Engineer (Backend) , you aren’t just writing code; you are defining the future of tenant isolation. In this role, you will serve as a core architect of the vCluster Platform, tasked with navigating complex Kubernetes internals to build tools…",
+   "score": 39,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe",
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 345900,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe, openai",
+    "Open to UTC+8",
+    "About PHP 345,900 to 720,625 a month"
    ]
   },
   {
@@ -6071,6 +6274,43 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "a34f5c11f5461ce1",
+   "source": "himalayas",
+   "title": "Lead Engineer - AI Payments App",
+   "company": "Bjak",
+   "url": "https://himalayas.app/companies/bjak/jobs/lead-engineer-ai-payments-app-940324369",
+   "posted_at": "2026-12-23T02:39:33Z",
+   "expires_at": "2027-02-21T02:39:32Z",
+   "location": "Philippines",
+   "tags": [
+    "Payments Engineer",
+    "Payments Software Engineer",
+    "AI Engineer",
+    "Payments Engineering Manager",
+    "Artificial Intelligence Engineer",
+    "AI Engineering Lead",
+    "Payment Platform Engineer",
+    "Payments Team Lead"
+   ],
+   "salary": null,
+   "excerpt": "About BJAK The original mission of BJAK is we believe people deserve smarter ways to plan, save and grow their money. This is the origin of our name. Started in 2019, we built the first mobile-first, insurance platform, enabling insurance to be accessible online by millions in…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai automation",
+    "Open to UTC+8",
     "Salary not stated"
    ]
   },
@@ -7156,6 +7396,47 @@
    ]
   },
   {
+   "id": "437ef76ed9a76af6",
+   "source": "arbeitnow",
+   "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+   "company": "MAIA",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
+   "posted_at": "2026-12-23T20:00:45Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 95000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "What we do MAIA is an AI platform for companies. With MAIA, teams search their internal data and embed agents deep into their processes. We help companies use AI not just in individual departments, but across the entire organisation. On a technical level, this means: we build a…",
+   "score": 33,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 432375,
+    "max": 547675
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag",
+    "Work hours not stated",
+    "About PHP 432,375 to 547,675 a month"
+   ]
+  },
+  {
    "id": "f524569cd9fe0479",
    "source": "arbeitnow",
    "title": "AI Research Engineer (Pre-training - LLM & Multi-Modal)",
@@ -7501,6 +7782,38 @@
    "reasons": [
     "Tech role",
     "Matches your stack: ai agents, stripe, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "84627c94b70d31f5",
+   "source": "arbeitnow",
+   "title": "AI Engineer (m/w/d)",
+   "company": "Natuvion GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
+   "posted_at": "2026-12-23T21:31:49Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Product Development",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Wir suchen eine Persönlichkeit, die KI-Systeme entwickelt, die im Produktivbetrieb echten Mehrwert schaffen (nicht nur in Demos), und die bereits mit Retrieval- oder agentenbasierten Ansätzen auf Unternehmensdaten gearbeitet hat. Bei Natuvion übertragen wir geschäftskritische…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "rag"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, rag",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -8704,6 +9017,48 @@
    ]
   },
   {
+   "id": "da30e7798542048f",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, GTM Engineering",
+   "company": "Mattermost",
+   "url": "https://jobicy.com/jobs/170556-senior-software-engineer-gtm-engineering",
+   "posted_at": "2026-12-23T02:48:35Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 153672,
+    "max": 228482,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Trusted by the U.S. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing,…",
+   "score": 19,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "n8n",
+    "ai agents",
+    "claude",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 571148,
+    "max": 849191
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, workflow automation, llm, ai agents, claude",
+    "Only open to: Canada",
+    "About PHP 571,148 to 849,191 a month"
+   ]
+  },
+  {
    "id": "8730d4a8da6f7353",
    "source": "hackernews",
    "title": "AI Engineer (Forward Deployed)",
@@ -8820,6 +9175,39 @@
     "Tech role",
     "Matches your stack: n8n, llm, rag, ai agents, claude",
     "Only open to: UK Only",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "fddefa7ca319c208",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Backend (AI Agent Runtime)",
+   "company": "Cresta",
+   "url": "https://jobicy.com/jobs/170538-senior-software-engineer-backend-ai-agent-runtime",
+   "posted_at": "2026-12-23T02:45:58Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue…",
+   "score": 15,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agent, ai agents",
+    "Only open to: Canada, USA",
     "Salary not stated"
    ]
   },
@@ -9054,6 +9442,40 @@
    ]
   },
   {
+   "id": "52f97ca6dfb20be4",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, Backend",
+   "company": "Cresta",
+   "url": "https://jobicy.com/jobs/170554-staff-software-engineer-backend-4",
+   "posted_at": "2026-12-23T02:48:30Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue…",
+   "score": 11,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "ai agents",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, ai agents, openai, claude",
+    "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "c09ba3a3e53fba1b",
    "source": "jobicy",
    "title": "Full Stack Developer (Frontend-Focused) - Canada",
@@ -9237,6 +9659,39 @@
     "Tech role",
     "Matches your stack: llm, ai agent, ai agents",
     "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "08f4caf275231542",
+   "source": "remoteok",
+   "title": "Staff Software Engineer - Backend",
+   "company": "agiloft",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+   "posted_at": "2026-12-23T00:40:20Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "product"
+   ],
+   "salary": null,
+   "excerpt": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With…",
+   "score": 8,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "ai agent",
+    "ai assistant"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, ai agent, ai assistant",
+    "Says \"US Only\"",
     "Salary not stated"
    ]
   },
@@ -9436,6 +9891,88 @@
     "Matches your stack: php, llm, rag, postgresql",
     "Only open to: LATAM, Canada, USA",
     "About PHP 747,717 to 961,350 a month"
+   ]
+  },
+  {
+   "id": "f0b46c0edda73a2b",
+   "source": "jobicy",
+   "title": "Senior Software Engineer II, Mobile - On App Ads (AI Native)",
+   "company": "Life360",
+   "url": "https://jobicy.com/jobs/170728-senior-software-engineer-ii-mobile-on-app-ads-ai-native",
+   "posted_at": "2026-12-23T03:05:39Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 156500,
+    "max": 218500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "ai agents",
+    "claude",
+    "mobile app"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 835840,
+    "max": 1166972
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, ai agents, claude, mobile app",
+    "Only open to: Canada, USA",
+    "About PHP 835,840 to 1,166,972 a month"
+   ]
+  },
+  {
+   "id": "04adbd6e6fa2a03a",
+   "source": "jobicy",
+   "title": "Senior AI Applications Engineer, Finance",
+   "company": "Instacart",
+   "url": "https://jobicy.com/jobs/170608-senior-ai-applications-engineer-finance",
+   "posted_at": "2026-12-23T02:54:32Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 144000,
+    "max": 152000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "We're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 535200,
+    "max": 564933
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag, openai, claude",
+    "Only open to: Canada",
+    "About PHP 535,200 to 564,933 a month"
    ]
   },
   {
@@ -9700,6 +10237,87 @@
     "Matches your stack: php, vue, web development",
     "Says \"authorized to work in the US\"",
     "About PHP 453,971 to 534,083 a month"
+   ]
+  },
+  {
+   "id": "178ef19db280b73a",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, Builder Platform",
+   "company": "Temporal Technologies",
+   "url": "https://jobicy.com/jobs/170884-staff-software-engineer-builder-platform",
+   "posted_at": "2026-12-23T13:09:24Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 212000,
+    "max": 278250,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Role Summary Join our Builder Platform Team as a Staff Software Engineer. Our mission is to empower a company of builders by delivering a frictionless, standardized, and governed platform for agents, workflows, and core engineering tools. We operate Temporal as customer zero: we…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1132257,
+    "max": 1486087
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: workflow automation, llm, claude",
+    "Only open to: Canada, USA",
+    "About PHP 1,132,257 to 1,486,087 a month"
+   ]
+  },
+  {
+   "id": "2232f6084ad26674",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Kong Identity",
+   "company": "Kong Inc.",
+   "url": "https://jobicy.com/jobs/170519-senior-software-engineer-kong-identity",
+   "posted_at": "2026-12-23T02:44:15Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 175000,
+    "max": 200000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "Help the world move AI. At Kong, we're building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently. We're looking for people who think boldly, lead with purpose, and want to…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "ai agents",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 650417,
+    "max": 743333
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, ai agents, claude, postgresql",
+    "Only open to: Canada",
+    "About PHP 650,417 to 743,333 a month"
    ]
   },
   {
@@ -10786,6 +11404,45 @@
    ]
   },
   {
+   "id": "749c0f294a793aca",
+   "source": "jobicy",
+   "title": "Senior Salesforce Developer",
+   "company": "ANGI",
+   "url": "https://jobicy.com/jobs/170955-senior-salesforce-developer-2",
+   "posted_at": "2026-12-23T21:41:42Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 110000,
+    "max": 180000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 30 years, Angi has powered the future of the home services industry, creating an environment where homeowners and pros benefit from more jobs done well. For homeowners, our platform is a reliable way to find skilled pros. For pros, we're a reliable business partner who…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 587492,
+    "max": 961350
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php, claude",
+    "Only open to: USA",
+    "About PHP 587,492 to 961,350 a month"
+   ]
+  },
+  {
    "id": "f7252e3cd2efbdb9",
    "source": "jobicy",
    "title": "Senior AI Engineer - Talent",
@@ -11441,6 +12098,45 @@
    ]
   },
   {
+   "id": "77d9631150c6275e",
+   "source": "jobicy",
+   "title": "Senior Staff Software Engineer, Builder Platform",
+   "company": "Temporal Technologies",
+   "url": "https://jobicy.com/jobs/170880-senior-staff-software-engineer-builder-platform",
+   "posted_at": "2026-12-23T13:08:54Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 260000,
+    "max": 341250,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Role Summary Join our Builder Platform Team as a Senior Staff Software Engineer. Our mission is to empower a company of builders by delivering a frictionless, standardized, and governed platform for agents, workflows, and core engineering tools. We operate Temporal as customer…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1388617,
+    "max": 1822559
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude",
+    "Only open to: Canada, USA",
+    "About PHP 1,388,617 to 1,822,559 a month"
+   ]
+  },
+  {
    "id": "3be8f401c2d0aa16",
    "source": "wwr",
    "title": "Senior Security Software Engineer, Vulnerability Operations",
@@ -11876,6 +12572,44 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "ba457ac230aa3615",
+   "source": "wwr",
+   "title": "Junior Java Software Engineer",
+   "company": "GliaCell Technologies",
+   "url": "https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer",
+   "posted_at": "2026-12-23T13:05:23Z",
+   "expires_at": "2027-01-22T13:05:23Z",
+   "location": "USA Only",
+   "tags": [
+    "Full-Stack Programming"
+   ],
+   "salary": {
+    "min": 50000,
+    "max": 120000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Headquarters: Annapolis Junction, Maryland Job Description Job Description ***An active or rein-statable TS/SCI with Polygraph security clearance is REQUIRED. Please do not apply if you currently do not possess this level of clearance.*** Are you a Junior Java Software Engineer…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 267042,
+    "max": 640900
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue",
+    "Says \"USA Only\"",
+    "About PHP 267,042 to 640,900 a month"
    ]
   },
   {
@@ -12687,6 +13421,120 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "d3cdebd0a0c1e523",
+   "source": "jobicy",
+   "title": "Senior Developer, Trust Platforms",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/170952-senior-developer-trust-platforms",
+   "posted_at": "2026-12-23T20:41:57Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 153000,
+    "max": 214000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 817148,
+    "max": 1142938
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada, USA",
+    "About PHP 817,148 to 1,142,938 a month"
+   ]
+  },
+  {
+   "id": "b482c3e6861cbfa0",
+   "source": "jobicy",
+   "title": "Sr. AI Engineer",
+   "company": "6sense",
+   "url": "https://jobicy.com/jobs/170950-sr-ai-engineer",
+   "posted_at": "2026-12-23T20:41:37Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 179400,
+    "max": 248120,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Our Mission: 6sense 's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 958146,
+    "max": 1325168
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: USA",
+    "About PHP 958,146 to 1,325,168 a month"
+   ]
+  },
+  {
+   "id": "5df2a6444d4c1081",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, Developer Experience",
+   "company": "Instacart",
+   "url": "https://jobicy.com/jobs/170652-staff-software-engineer-developer-experience",
+   "posted_at": "2026-12-23T02:58:20Z",
+   "expires_at": "2027-01-22T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 229000,
+    "max": 241500,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "We're transforming the grocery industry At Instacart , we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 851117,
+    "max": 897575
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada",
+    "About PHP 851,117 to 897,575 a month"
    ]
   },
   {
@@ -14629,6 +15477,39 @@
    ]
   },
   {
+   "id": "5249e70b135faf4a",
+   "source": "arbeitnow",
+   "title": "Data Annotation Contributor - EEA Based",
+   "company": "Lightly AG",
+   "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
+   "posted_at": "2026-12-23T16:30:44Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "Data Processing",
+    "Data Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Lightly AG is a Zurich-based AI company and ETH/HSG spin-off, backed by Y Combinator and top-tier investors. Our machine learning and computer vision technology is trusted by global leaders in autonomous driving, medical imaging, and visual inspection. We are looking for…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract",
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract, freelance",
+    "Says \"flexible hours\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "8b210f365168fb6e",
    "source": "wwr",
    "title": "Python Coding AI Trainer",
@@ -14991,18 +15872,18 @@
    ]
   },
   {
-   "id": "96148637e9478da5",
+   "id": "43e98d44e14f4ad7",
    "source": "himalayas",
    "title": "Android Developer - macOS Specialist",
    "company": "Mercor",
-   "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist",
-   "posted_at": "2026-12-18T21:38:35Z",
-   "expires_at": "2027-02-16T21:38:35Z",
+   "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102",
+   "posted_at": "2026-12-23T23:13:20Z",
+   "expires_at": "2027-02-21T23:13:20Z",
    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
    "tags": [
     "Android Developer",
-    "Mobile Software Engineer",
-    "Mobile Application Developer"
+    "Mobile Application Developer",
+    "Android Engineer"
    ],
    "salary": {
     "min": 55,
@@ -17384,6 +18265,46 @@
    ]
   },
   {
+   "id": "7ee30210e6f1fe5a",
+   "source": "remoteok",
+   "title": "Senior Data Scientist, Marketing Analytics (copy)",
+   "company": "TTEC Digital",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+   "posted_at": "2026-12-23T00:00:22Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 170000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. The Senior Data Scientist, Marketing Analytics…",
+   "score": -6,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llms",
+    "rag",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 801125,
+    "max": 907942
+   },
+   "reasons": [
+    "Matches your stack: llms, rag, ai agent, ai agents",
+    "Says \"US Only\"",
+    "About PHP 801,125 to 907,942 a month"
+   ]
+  },
+  {
    "id": "372e3b3601a4dbb4",
    "source": "remoteok",
    "title": "AI Business Architect -Global Performance Solutions",
@@ -17463,6 +18384,46 @@
     "Matches your stack: n8n, llm, claude, mobile app",
     "Says \"CST Working Hours\"",
     "About PHP 70,499 a month"
+   ]
+  },
+  {
+   "id": "56c5395285c8b6a5",
+   "source": "wwr",
+   "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
+   "company": "Veeva Systems",
+   "url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content",
+   "posted_at": "2026-12-23T19:40:26Z",
+   "expires_at": "2027-01-22T19:40:19Z",
+   "location": "USA Only",
+   "tags": [
+    "Product"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 165000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Headquarters: Massachusetts - Boston Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last…",
+   "score": -8,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llms",
+    "rag",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 400562,
+    "max": 881238
+   },
+   "reasons": [
+    "Matches your stack: llms, rag, ai agents, claude",
+    "Says \"USA Only\"",
+    "About PHP 400,562 to 881,238 a month"
    ]
   },
   {
