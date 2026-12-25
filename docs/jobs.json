@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T02:02:23Z",
+ "generated_at": "2026-12-25T01:58:36Z",
  "sources": [
   {
    "name": "himalayas",
    "label": "Himalayas",
    "homepage": "https://himalayas.app",
    "ok": true,
-   "fetched": 137,
-   "kept": 139,
+   "fetched": 139,
+   "kept": 141,
    "error": null
   },
   {
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 194,
+   "fetched": 195,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 222,
+   "kept": 236,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 27,
+   "kept": 28,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 20,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 23,
+   "fetched": 11,
    "kept": 34,
    "error": null
   },
@@ -1318,6 +1318,46 @@
     "Tech role",
     "Matches your stack: supabase, llm, stripe, ai assistant, openai, claude",
     "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f30b8e1b70f5c465",
+   "source": "himalayas",
+   "title": "Senior Backend Engineer (Laravel) - Bilingual English/Spanish",
+   "company": "Leads Icon",
+   "url": "https://himalayas.app/companies/leads-icon/jobs/senior-backend-engineer-laravel",
+   "posted_at": "2026-12-24T21:38:09Z",
+   "expires_at": "2027-01-22T14:43:45Z",
+   "location": "Worldwide",
+   "tags": [
+    "Laravel Developer",
+    "Backend Engineering",
+    "Backend Development",
+    "PHP Engineer",
+    "Backend Engineer",
+    "Developer",
+    "PHP Developer",
+    "Software Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Must be bilingual: fluent English and Spanish are required. Full-time, with the option to start part-time. Remote, open worldwide. Leads Icon is hiring for a sister company's sales platform, built for insurance agencies. Agencies use it to work a live call queue, dial through a…",
+   "score": 70,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "vue",
+    "mysql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, vue, mysql",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -4678,6 +4718,36 @@
    ]
   },
   {
+   "id": "a7f8f29cef95f237",
+   "source": "jobicy",
+   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+   "posted_at": "2026-12-24T19:12:06Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "APAC, EMEA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "flutter"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: flutter",
+    "Location: APAC, EMEA",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "48e4ba17a887373d",
    "source": "jobicy",
    "title": "Software Engineer II - Poland",
@@ -5285,43 +5355,6 @@
    ]
   },
   {
-   "id": "23037b25f4cf39c1",
-   "source": "himalayas",
-   "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-   "company": "Canonical",
-   "url": "https://himalayas.app/companies/canonical/jobs/c-rust-graphics-and-windowing-system-software-engineer-mir",
-   "posted_at": "2026-11-19T18:05:35Z",
-   "expires_at": "2027-01-17T17:04:46Z",
-   "location": "Afghanistan, Albania, Algeria, American Samoa, Andorra, Angola, Antarctica, Armenia, Australia, Austria, Azerbaijan, Bahrain, Bangladesh, Belarus, Belgium, Benin, Bhutan, Bosnia and Herzegovina, Botswana, Bouvet Island, British Indian Ocean Territory, Brunei Darussalam, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cambodia, Cameroon, Central African Republic, Chad, China, Christmas Island, Cocos (Keeling) Islands, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Fiji, Finland, France, French Guiana, French Polynesia, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guam, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Japan, Jersey, Jordan, Kazakhstan, Kenya, Kiribati, Kosovo, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macao, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Islands, Martinique, Mauritania, Mauritius, Mayotte, Micronesia, Federated States of, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nauru, Nepal, Netherlands, New Caledonia, New Zealand, Niger, Nigeria, Niue, Norfolk Island, North Macedonia, Northern Mariana Islands, Norway, Oman, Pakistan, Palau, Palestine, State of, Papua New Guinea, Philippines, Pitcairn, Poland, Portugal, Qatar, Romania, Russian Federation, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, Samoa, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Singapore, Sint Maarten (Dutch part), Slovakia, Slovenia, Solomon Islands, Somalia, South Africa, South Korea, South Sudan, Spain, Sri Lanka, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Taiwan, Tajikistan, Tanzania, Thailand, Timor-Leste, Togo, Tokelau, Tonga, Tunisia, Turkey, Turkmenistan, Tuvalu, Uganda, Ukraine, United Arab Emirates, United Kingdom, United States Minor Outlying Islands, Uzbekistan, Vanuatu, Vietnam, Wallis and Futuna, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-   "tags": [
-    "Software Engineer",
-    "Graphics Programming",
-    "Systems Programming",
-    "Linux Development",
-    "C++ Programming",
-    "Rust Software Engineer",
-    "Linux Graphics Engineer",
-    "Graphics Software Engineer"
-   ],
-   "salary": null,
-   "excerpt": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and…",
-   "score": 42,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "flutter"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: flutter",
-    "Open to UTC+8",
-    "Salary not stated"
-   ]
-  },
-  {
    "id": "de2f6658faa12322",
    "source": "jobicy",
    "title": "Applied AI Engineer - AI Finance Agent",
@@ -5744,6 +5777,69 @@
    ]
   },
   {
+   "id": "50b48e488202461f",
+   "source": "himalayas",
+   "title": "Sr. \"Rock Star\" Web Developer For U.S. Digital Marketing Agency",
+   "company": "Gloss",
+   "url": "https://himalayas.app/companies/gloss/jobs/sr-rock-star-web-developer-for-u-s-digital-marketing-agency",
+   "posted_at": "2026-12-24T12:37:16Z",
+   "expires_at": "2027-02-22T12:37:16Z",
+   "location": "Philippines",
+   "tags": [
+    "Web Developer",
+    "WordPress Developer",
+    "PHP Developer",
+    "Full Stack Developer"
+   ],
+   "salary": null,
+   "excerpt": "Gloss is a U.S. based digital marketing agency founded in 2007, and we've had a full-time Filipino staff since 2008. We are seeking a full-time, senior level \"Rock Star\" Web Developer with at least 5 years experience who can work from home in the Philippines. This is a dynamic…",
+   "score": 38,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "php"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: php",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f08d5b16aa833554",
+   "source": "jobicy",
+   "title": "Full Stack Developer - Java & React (f/m/d)",
+   "company": "ecosio",
+   "url": "https://jobicy.com/jobs/170993-full-stack-developer-java-react-f-m-d-5",
+   "posted_at": "2026-12-24T00:51:05Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions…",
+   "score": 38,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue",
+    "Says \"Flexible working hours\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "0986d0b2e4d57a6f",
    "source": "himalayas",
    "title": "Shopify Plus Developer",
@@ -5772,39 +5868,6 @@
    "reasons": [
     "Tech role",
     "Matches your stack: vue",
-    "Open to UTC+8",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "50b48e488202461f",
-   "source": "himalayas",
-   "title": "Sr. \"Rock Star\" Web Developer For U.S. Digital Marketing Agency",
-   "company": "Gloss",
-   "url": "https://himalayas.app/companies/gloss/jobs/sr-rock-star-web-developer-for-u-s-digital-marketing-agency",
-   "posted_at": "2026-12-16T17:27:17Z",
-   "expires_at": "2027-02-14T17:27:17Z",
-   "location": "Philippines",
-   "tags": [
-    "Web Developer",
-    "WordPress Developer",
-    "PHP Developer",
-    "Full Stack Developer"
-   ],
-   "salary": null,
-   "excerpt": "Gloss is a U.S. based digital marketing agency founded in 2007, and we've had a full-time Filipino staff since 2008. We are seeking a full-time, senior level \"Rock Star\" Web Developer with at least 5 years experience who can work from home in the Philippines. This is a dynamic…",
-   "score": 38,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "php"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: php",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -5909,36 +5972,6 @@
     "Tech role",
     "Matches your stack: ai agents, postgresql",
     "Location: Europe",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "4bf5375d71fbe52f",
-   "source": "jobicy",
-   "title": "Full Stack Developer - Java & React (f/m/d)",
-   "company": "ecosio",
-   "url": "https://jobicy.com/jobs/168632-full-stack-developer-java-react-f-m-d-4",
-   "posted_at": "2026-12-12T09:28:27Z",
-   "expires_at": "2027-01-11T23:59:59Z",
-   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
-   "tags": [
-    "Software Engineering"
-   ],
-   "salary": null,
-   "excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions…",
-   "score": 38,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "vue"
-   ],
-   "hours_fit": "good",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: vue",
-    "Says \"Flexible working hours\"",
     "Salary not stated"
    ]
   },
@@ -7597,6 +7630,46 @@
    ]
   },
   {
+   "id": "a57d6ecc33a326b8",
+   "source": "jobicy",
+   "title": "Software Engineer",
+   "company": "HighlightTA",
+   "url": "https://jobicy.com/jobs/171274-software-engineer-21",
+   "posted_at": "2026-12-24T20:11:26Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "New Zealand",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 55000,
+    "max": 70000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About the Role We're partnering with a growing software company to hire a Software Engineer to join one of their cross-functional product teams: a small group of a Product Manager, a Designer and Engineers who own an area of the product from idea to release. This is a remote…",
+   "score": 31,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "rag",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 293746,
+    "max": 373858
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: rag, ai agents, claude",
+    "Work hours not stated",
+    "About PHP 293,746 to 373,858 a month"
+   ]
+  },
+  {
    "id": "88804a4cb66c396a",
    "source": "jobicy",
    "title": "Senior Software Engineer",
@@ -9059,48 +9132,6 @@
    ]
   },
   {
-   "id": "8730d4a8da6f7353",
-   "source": "hackernews",
-   "title": "AI Engineer (Forward Deployed)",
-   "company": "Via Agentic",
-   "url": "https://news.ycombinator.com/item?id=50740373",
-   "posted_at": "2026-12-03T03:31:04Z",
-   "expires_at": null,
-   "location": "Hybrid, client sites",
-   "tags": [],
-   "salary": {
-    "min": 120000,
-    "max": 190000,
-    "currency": "USD",
-    "period": "yearly"
-   },
-   "excerpt": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA | Hybrid, client sites | Full-time or contract | $120k–$190k + health, 401(k) | https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real estate segment. You'd…",
-   "score": 19,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "llm",
-    "n8n",
-    "openai",
-    "claude"
-   ],
-   "hours_fit": "bad",
-   "salary_php": {
-    "min": 640900,
-    "max": 1014758
-   },
-   "reasons": [
-    "Tech role",
-    "Matches your stack: n8n, llm, openai, claude",
-    "Contract",
-    "Says \"US work authorization\"",
-    "About PHP 640,900 to 1,014,758 a month"
-   ]
-  },
-  {
    "id": "825b0a432a655ae6",
    "source": "jobicy",
    "title": "Fuse - AI Engineer, People Operations",
@@ -9663,6 +9694,45 @@
    ]
   },
   {
+   "id": "8730d4a8da6f7353",
+   "source": "hackernews",
+   "title": "AI Engineer (Forward Deployed)",
+   "company": "Via Agentic",
+   "url": "https://news.ycombinator.com/item?id=50740373",
+   "posted_at": "2026-12-03T03:31:04Z",
+   "expires_at": null,
+   "location": "Hybrid, client sites",
+   "tags": [],
+   "salary": {
+    "min": 120000,
+    "max": 160000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Via Agentic | AI Engineer (Forward Deployed) | Los Angeles, CA (MUST BE BASED IN LA OR WILL NOT BE CONSIDERED AT THIS TIME | Hybrid, client sites | $120k–$160k| https://via-agentic.io We're a small AI consultancy building agents and automations, currently focused on the real…",
+   "score": 9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "n8n",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 640900,
+    "max": 854533
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, llm, openai, claude",
+    "Says \"US work authorization\"",
+    "About PHP 640,900 to 854,533 a month"
+   ]
+  },
+  {
    "id": "08f4caf275231542",
    "source": "remoteok",
    "title": "Staff Software Engineer - Backend",
@@ -9891,6 +9961,38 @@
     "Matches your stack: php, llm, rag, postgresql",
     "Only open to: LATAM, Canada, USA",
     "About PHP 747,717 to 961,350 a month"
+   ]
+  },
+  {
+   "id": "a68e7ece718a76f6",
+   "source": "wwr",
+   "title": "Software Engineer, Marketing AI & Automation",
+   "company": "TRM Labs",
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation",
+   "posted_at": "2026-12-24T12:40:20Z",
+   "expires_at": "2027-01-23T12:40:19Z",
+   "location": "USA Only",
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "salary": null,
+   "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "n8n",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, llm, claude",
+    "Says \"USA Only\"",
+    "Salary not stated"
    ]
   },
   {
@@ -10200,43 +10302,36 @@
    ]
   },
   {
-   "id": "dfa6f3bd6b67e758",
-   "source": "wwr",
-   "title": "Front-End Developer",
-   "company": "Cambridge Information Group Inc",
-   "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
-   "posted_at": "2026-10-28T21:42:43Z",
-   "expires_at": "2026-12-24T06:27:00Z",
-   "location": "Anywhere in the World",
+   "id": "40c78ddfa6d23b39",
+   "source": "jobicy",
+   "title": "Senior Software Enginner (Full-stack Node + React)",
+   "company": "Airtm",
+   "url": "https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2",
+   "posted_at": "2026-12-24T13:11:17Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "LATAM",
    "tags": [
-    "Front-End Programming"
+    "Software Engineering"
    ],
-   "salary": {
-    "min": 85000,
-    "max": 100000,
-    "currency": "USD",
-    "period": "yearly"
-   },
-   "excerpt": "Headquarters: New York, NY URL: https://edconic.com/ Job Title: Front-End Developer Location: Fully Remote (US) Department: Global Enrollment Marketing and Sales Reports to: Director of Web Development Classification: Regular, Full-time FLSA Status: Exempt Prepared by: Global…",
-   "score": 4,
+   "salary": null,
+   "excerpt": "About us: Airtm is a financial-infrastructure company building the future of the online-work economy. We are on a mission to empower the world's growing number of Digital Entrepreneurs in the Global South, giving them the financial freedom to thrive. The problem is clear: in…",
+   "score": 3,
    "tier": 2,
    "role_type": "tech",
    "employment": [],
    "stack": [
-    "php",
-    "vue",
-    "web development"
+    "llm",
+    "rag",
+    "claude",
+    "postgresql"
    ],
    "hours_fit": "bad",
-   "salary_php": {
-    "min": 453971,
-    "max": 534083
-   },
+   "salary_php": null,
    "reasons": [
     "Tech role",
-    "Matches your stack: php, vue, web development",
-    "Says \"authorized to work in the US\"",
-    "About PHP 453,971 to 534,083 a month"
+    "Matches your stack: llm, rag, claude, postgresql",
+    "Only open to: LATAM",
+    "Salary not stated"
    ]
   },
   {
@@ -11404,6 +11499,154 @@
    ]
   },
   {
+   "id": "4ad364e784742a9f",
+   "source": "jobicy",
+   "title": "Senior Software Engineer (Platform Engineer), Cloud Governance",
+   "company": "VTEX",
+   "url": "https://jobicy.com/jobs/171236-senior-software-engineer-platform-engineer-cloud-governance-2",
+   "posted_at": "2026-12-24T17:11:27Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ABOUT THE ROLE As a Software Engineer on the Governance team, you will help build the platform that gives VTEX visibility and control over cost, compliance, and reliability. You will build APIs, dashboards, and automations on the Backstage platform so that product teams can see…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, ai agents",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e6476eca9285ef39",
+   "source": "wwr",
+   "title": "Senior Systems Engineer -- Agentic AI",
+   "company": "NVIDIA",
+   "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai",
+   "posted_at": "2026-12-24T16:40:22Z",
+   "expires_at": "2027-01-23T16:40:19Z",
+   "location": "USA Only",
+   "tags": [
+    "DevOps and Sysadmin"
+   ],
+   "salary": {
+    "min": 232500,
+    "max": 442000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Headquarters: US, TX, Austin Today, NVIDIA is tapping into the unlimited potential of AI to define the next era of computing. An era in which GPUs serve as the brains of computers, robots, and self-driving cars that can understand and interact with the world. Doing what’s never…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1241744,
+    "max": 2360648
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Says \"USA Only\"",
+    "About PHP 1,241,744 to 2,360,648 a month"
+   ]
+  },
+  {
+   "id": "309c5d046d0bae87",
+   "source": "jobicy",
+   "title": "Staff Software Engineer (Developer Experience)",
+   "company": "Amplitude",
+   "url": "https://jobicy.com/jobs/171227-staff-software-engineer-developer-experience-2",
+   "posted_at": "2026-12-24T16:11:14Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 198000,
+    "max": 331000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1057485,
+    "max": 1767816
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, ai agents",
+    "Only open to: Canada, USA",
+    "About PHP 1,057,485 to 1,767,816 a month"
+   ]
+  },
+  {
+   "id": "06c43178acbe14a0",
+   "source": "jobicy",
+   "title": "Senior AI Platform Developer",
+   "company": "MaintainX",
+   "url": "https://jobicy.com/jobs/171017-senior-ai-platform-developer",
+   "posted_at": "2026-12-24T02:56:22Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 123000,
+    "max": 180000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers , including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 457150,
+    "max": 669000
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Only open to: Canada",
+    "About PHP 457,150 to 669,000 a month"
+   ]
+  },
+  {
    "id": "749c0f294a793aca",
    "source": "jobicy",
    "title": "Senior Salesforce Developer",
@@ -12098,6 +12341,45 @@
    ]
   },
   {
+   "id": "531fe9d2a11c7928",
+   "source": "jobicy",
+   "title": "Staff Backend Engineer, Hierarchy",
+   "company": "ClickUp",
+   "url": "https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2",
+   "posted_at": "2026-12-24T15:10:46Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 200000,
+    "max": 250000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "At ClickUp , we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1068167,
+    "max": 1335208
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, postgresql",
+    "Only open to: USA",
+    "About PHP 1,068,167 to 1,335,208 a month"
+   ]
+  },
+  {
    "id": "77d9631150c6275e",
    "source": "jobicy",
    "title": "Senior Staff Software Engineer, Builder Platform",
@@ -12572,6 +12854,45 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "90ab83badcff5379",
+   "source": "jobicy",
+   "title": "Principal Agentic Engineer, AI Ecosystem",
+   "company": "Life360",
+   "url": "https://jobicy.com/jobs/171144-principal-agentic-engineer-ai-ecosystem-2",
+   "posted_at": "2026-12-24T11:10:55Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 242500,
+    "max": 361000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "mobile app"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1295152,
+    "max": 1928041
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, mobile app",
+    "Only open to: USA",
+    "About PHP 1,295,152 to 1,928,041 a month"
    ]
   },
   {
@@ -13421,6 +13742,112 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "484b81414ef34ad0",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Backend",
+   "company": "VTEX",
+   "url": "https://jobicy.com/jobs/171233-senior-software-engineer-backend-7",
+   "posted_at": "2026-12-24T17:11:23Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ABOUT THE ROLE We are proactively seeking a highly skilled Senior Backend Engineer to join our team. The ideal candidate will have experience in developing multi-tenant SaaS solutions and a proven track record in backend development. As a Senior Backend Engineer, you will serve…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "064adfcdfc5aaa62",
+   "source": "jobicy",
+   "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+   "company": "6sense",
+   "url": "https://jobicy.com/jobs/171167-staff-software-engineer-data-platform-entity-resolution",
+   "posted_at": "2026-12-24T13:10:50Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 209496,
+    "max": 276838,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Our Mission: 6sense 's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1118883,
+    "max": 1478546
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Says \"US business hours\"",
+    "About PHP 1,118,883 to 1,478,546 a month"
+   ]
+  },
+  {
+   "id": "229eca71f2bf4fb6",
+   "source": "jobicy",
+   "title": "Director of Engineering (Law Firm Software)",
+   "company": "Litify",
+   "url": "https://jobicy.com/jobs/171107-director-of-engineering-law-firm-software",
+   "posted_at": "2026-12-24T09:11:29Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190000,
+    "max": 210000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Us At Litify , we're powering a new era for the legal industry. Since its founding in 2016, Litify has helped law firms and corporate legal departments turn operations into impact through its leading AI-native Platform of Action. Over 55K legal professionals and 450+…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1014758,
+    "max": 1121575
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: USA",
+    "About PHP 1,014,758 to 1,121,575 a month"
    ]
   },
   {
@@ -14687,36 +15114,6 @@
    ]
   },
   {
-   "id": "4ff4f2768fa7b3d4",
-   "source": "remoteok",
-   "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-   "company": "6sense",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-   "posted_at": "2026-12-10T03:20:21Z",
-   "expires_at": null,
-   "location": "US Only",
-   "tags": [
-    "programming"
-   ],
-   "salary": null,
-   "excerpt": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our…",
-   "score": -9,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "llm"
-   ],
-   "hours_fit": "bad",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: llm",
-    "Says \"US Only\"",
-    "Salary not stated"
-   ]
-  },
-  {
    "id": "3dcfff4c752b25fe",
    "source": "remoteok",
    "title": "Product Solutions Engineer",
@@ -15124,6 +15521,48 @@
    ]
   },
   {
+   "id": "e27ecd21d657bc04",
+   "source": "himalayas",
+   "title": "AI Builder in Residence | rthmc | Contractor",
+   "company": "Birg",
+   "url": "https://himalayas.app/companies/birg/jobs/ai-builder-in-residence-rthmc-contractor",
+   "posted_at": "2026-12-24T20:44:59Z",
+   "expires_at": "2027-02-22T20:44:58Z",
+   "location": "Bangladesh, India, Indonesia, Pakistan, Philippines, Vietnam",
+   "tags": [
+    "AI Engineer",
+    "Machine Learning Engineer",
+    "Software Engineer",
+    "AI Automation Engineer",
+    "Full Stack Developer"
+   ],
+   "salary": null,
+   "excerpt": "You know that thing you built at 2 AM because you were curious? We want to pay you to do that. We're looking for someone who is a little too obsessed with AI, spends an unreasonable amount of time experimenting with new tools, and has probably automated something that absolutely…",
+   "score": 65,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "supabase",
+    "llms",
+    "n8n",
+    "ai agent",
+    "ai agents",
+    "ai automation",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: n8n, supabase, llms, ai agent, ai agents, ai automation",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "b595d043acddee4a",
    "source": "himalayas",
    "title": "Technical Web Project Coordinator",
@@ -15477,6 +15916,89 @@
    ]
   },
   {
+   "id": "297c81d4a13bd842",
+   "source": "himalayas",
+   "title": "Audio Engineer - Fully Remote - AI Trainer",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/audio-engineer-fully-remote-ai-trainer",
+   "posted_at": "2026-12-24T16:29:27Z",
+   "expires_at": "2027-02-22T16:29:26Z",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "tags": [
+    "Audio Engineer",
+    "Music Producer",
+    "Mixing Engineer",
+    "AI Training"
+   ],
+   "salary": {
+    "min": 13,
+    "max": 54,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Music Production Expert…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 133307,
+    "max": 553738
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 133,307 to 553,738 a month"
+   ]
+  },
+  {
+   "id": "93e36282368ac33e",
+   "source": "himalayas",
+   "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
+   "company": "Volga Partners",
+   "url": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia-49532324",
+   "posted_at": "2026-12-24T10:46:06Z",
+   "expires_at": "2027-02-22T10:46:05Z",
+   "location": "American Samoa, Australia, Bangladesh, Bhutan, British Indian Ocean Territory, Brunei Darussalam, Cambodia, China, Christmas Island, Cocos (Keeling) Islands, Fiji, French Polynesia, Guam, Hong Kong, India, Indonesia, Japan, Kiribati, Lao People's Democratic Republic, Macao, Malaysia, Maldives, Marshall Islands, Micronesia, Federated States of, Mongolia, Myanmar, Nauru, Nepal, New Caledonia, New Zealand, Niue, Norfolk Island, Northern Mariana Islands, Pakistan, Palau, Papua New Guinea, Philippines, Pitcairn, Russian Federation, Samoa, Singapore, Solomon Islands, South Korea, Sri Lanka, Taiwan, Thailand, Timor-Leste, Tokelau, Tonga, Tuvalu, United States Minor Outlying Islands, Vanuatu, Vietnam, Wallis and Futuna",
+   "tags": [
+    "AI Evaluator",
+    "Music Producer",
+    "Audio Engineer",
+    "Sound Engineer",
+    "Audio Quality Assurance Specialist"
+   ],
+   "salary": {
+    "min": 26,
+    "max": 30,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 266614,
+    "max": 307632
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 266,614 to 307,632 a month"
+   ]
+  },
+  {
    "id": "5249e70b135faf4a",
    "source": "arbeitnow",
    "title": "Data Annotation Contributor - EEA Based",
@@ -15545,47 +16067,6 @@
     "Contract",
     "Location: Anywhere in the World",
     "About PHP 563,992 to 1,281,800 a month"
-   ]
-  },
-  {
-   "id": "2c3cd0e7e45e681f",
-   "source": "himalayas",
-   "title": "AI Evaluator - Senior Music Producers & Audio Engineers (7+ Yrs) | Asia",
-   "company": "Volga Partners",
-   "url": "https://himalayas.app/companies/volga-partners/jobs/ai-evaluator-senior-music-producers-audio-engineers-7-yrs-asia",
-   "posted_at": "2026-12-18T02:05:33Z",
-   "expires_at": "2027-02-16T02:05:33Z",
-   "location": "Afghanistan, Armenia, Azerbaijan, Bahrain, Bangladesh, Bhutan, Brunei Darussalam, Cambodia, China, Georgia, Hong Kong, India, Indonesia, Iran, Iraq, Israel, Japan, Jordan, Kazakhstan, Kuwait, Kyrgyzstan, Lao People's Democratic Republic, Lebanon, Macao, Malaysia, Maldives, Mongolia, Myanmar, Nepal, Oman, Pakistan, Palestine, State of, Philippines, Qatar, Russian Federation, Saudi Arabia, Singapore, South Korea, Sri Lanka, Syrian Arab Republic, Taiwan, Tajikistan, Thailand, Timor-Leste, Turkey, Turkmenistan, United Arab Emirates, Uzbekistan, Vietnam, Yemen",
-   "tags": [
-    "AI Evaluator",
-    "Music Producer",
-    "Audio Engineer",
-    "Sound Designer"
-   ],
-   "salary": {
-    "min": 28,
-    "max": 30,
-    "currency": "USD",
-    "period": "hourly"
-   },
-   "excerpt": "About Volga Partners Volga Partners is a global technology services company supporting artificial intelligence (AI) and machine learning initiatives. We connect talented individuals from diverse professional and educational backgrounds with opportunities to contribute to the…",
-   "score": 45,
-   "tier": 3,
-   "role_type": "annotation",
-   "employment": [
-    "contract"
-   ],
-   "stack": [],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 287123,
-    "max": 307632
-   },
-   "reasons": [
-    "Data annotation or AI training",
-    "Contract",
-    "Open to UTC+8",
-    "About PHP 287,123 to 307,632 a month"
    ]
   },
   {
@@ -17809,6 +18290,49 @@
    ]
   },
   {
+   "id": "77c49f14a1d5c2ad",
+   "source": "jobicy",
+   "title": "Director of Engineering",
+   "company": "Newsweek",
+   "url": "https://jobicy.com/jobs/171287-director-of-engineering",
+   "posted_at": "2026-12-24T21:11:06Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 180000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Newsweek is the global media organization that has earned audience time and trust for more than 90 years. Newsweek reaches 100 million people each month with thought-provoking news, opinion, images, graphics, and video delivered across a dozen print and digital platforms.…",
+   "score": 1,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "php",
+    "llm",
+    "rag",
+    "claude",
+    "mysql",
+    "postgresql",
+    "web development"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 961350,
+    "max": 1068167
+   },
+   "reasons": [
+    "Matches your stack: php, llm, rag, claude, web development, mysql",
+    "Only open to: USA",
+    "About PHP 961,350 to 1,068,167 a month"
+   ]
+  },
+  {
    "id": "cd3d76d61c95117c",
    "source": "jobicy",
    "title": "Garment Manufacturing QC Specialist - Freelance AI Trainer Project",
@@ -18001,6 +18525,82 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "bcbf2c525d7f62f8",
+   "source": "jobicy",
+   "title": "Full-Stack Software Engineer, Signals",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/171054-full-stack-software-engineer-signals",
+   "posted_at": "2026-12-24T05:01:44Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190800,
+    "max": 267100,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1019031,
+    "max": 1426537
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 1,019,031 to 1,426,537 a month"
+   ]
+  },
+  {
+   "id": "2647a73450c7e134",
+   "source": "jobicy",
+   "title": "Backend Engineer III, User Safety",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/171049-backend-engineer-iii-user-safety",
+   "posted_at": "2026-12-24T05:00:57Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 164200,
+    "max": 229900,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 876965,
+    "max": 1227858
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 876,965 to 1,227,858 a month"
    ]
   },
   {
