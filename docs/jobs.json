@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:58:36Z",
+ "generated_at": "2026-12-26T01:54:48Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 139,
-   "kept": 141,
+   "kept": 157,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 236,
+   "kept": 250,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 20,
+   "kept": 21,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 11,
-   "kept": 34,
+   "fetched": 16,
+   "kept": 35,
    "error": null
   },
   {
@@ -70,7 +70,7 @@
    "homepage": "https://govjobs.ph",
    "ok": true,
    "fetched": 28,
-   "kept": 3,
+   "kept": 2,
    "error": null
   },
   {
@@ -727,6 +727,33 @@
    ]
   },
   {
+   "id": "8447df5cf12dee30",
+   "source": "jobicy",
+   "title": "Founding Engineer",
+   "company": "Atomic",
+   "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
+   "posted_at": "2026-12-25T19:21:01Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Atomic is building the clinical AI layer for specialists. Specialty care represents one of the most consequential and expensive decisions a patient makes, yet the infrastructure supporting specialist decisions remains fragmented, manual, and reactive. We’re changing that by…",
+   "score": 20,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Founding or cofounder role",
+    "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "93abcb8b7c5a0d25",
    "source": "jobicy",
    "title": "Chief Technology Officer",
@@ -817,6 +844,61 @@
     "Founding or cofounder role",
     "On-site or hybrid: ONSITE",
     "About PHP 576,500 to 807,100 a month"
+   ]
+  },
+  {
+   "id": "ed01b9a6eb3f893d",
+   "source": "himalayas",
+   "title": "Senior AI Automation Engineer (n8n, Make, Python/JavaScript)",
+   "company": "Bamboo Works",
+   "url": "https://himalayas.app/companies/bambooworks/jobs/senior-ai-automation-engineer-n8n-make-python-javascript-3674596564",
+   "posted_at": "2026-12-25T19:30:55Z",
+   "expires_at": "2027-01-23T23:29:07Z",
+   "location": "Philippines",
+   "tags": [
+    "AI Automation Engineer",
+    "Automation Engineer",
+    "Software Engineer",
+    "AI Engineer",
+    "Integration Engineer",
+    "AI Automations Engineer",
+    "Automation Developer"
+   ],
+   "salary": {
+    "min": 1800,
+    "max": 2400,
+    "currency": "USD",
+    "period": "monthly"
+   },
+   "excerpt": "About the Client We're helping a growing AI and process automation consultancy based in Munich, Germany find a Senior AI Automation Engineer to design and deliver sophisticated automation and AI-powered business solutions. The company works with small and medium-sized businesses…",
+   "score": 80,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "n8n",
+    "make.com",
+    "ai agents",
+    "ai automation",
+    "claude",
+    "crm integration"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 115362,
+    "max": 153816
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, make.com, crm integration, llm, llms, rag",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 115,362 to 153,816 a month"
    ]
   },
   {
@@ -1006,61 +1088,6 @@
     "Contract",
     "Open to UTC+8",
     "About PHP 120,000 a month"
-   ]
-  },
-  {
-   "id": "ed01b9a6eb3f893d",
-   "source": "himalayas",
-   "title": "Senior AI Automation Engineer (n8n, Make, Python/JavaScript)",
-   "company": "Bamboo Works",
-   "url": "https://himalayas.app/companies/bambooworks/jobs/senior-ai-automation-engineer-n8n-make-python-javascript-3674596564",
-   "posted_at": "2026-10-26T07:27:26Z",
-   "expires_at": "2026-12-25T07:27:25Z",
-   "location": "Philippines",
-   "tags": [
-    "AI Automation Engineer",
-    "Automation Engineer",
-    "Software Engineer",
-    "AI Engineer",
-    "Integration Engineer",
-    "AI Automations Engineer",
-    "Automation Developer"
-   ],
-   "salary": {
-    "min": 1800,
-    "max": 2400,
-    "currency": "USD",
-    "period": "monthly"
-   },
-   "excerpt": "About the Client We're helping a growing AI and process automation consultancy based in Munich, Germany find a Senior AI Automation Engineer to design and deliver sophisticated automation and AI-powered business solutions. The company works with small and medium-sized businesses…",
-   "score": 80,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "llm",
-    "llms",
-    "rag",
-    "n8n",
-    "make.com",
-    "ai agents",
-    "ai automation",
-    "claude",
-    "crm integration"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 115362,
-    "max": 153816
-   },
-   "reasons": [
-    "Tech role",
-    "Matches your stack: n8n, make.com, crm integration, llm, llms, rag",
-    "Contract",
-    "Open to UTC+8",
-    "About PHP 115,362 to 153,816 a month"
    ]
   },
   {
@@ -3259,6 +3286,85 @@
    ]
   },
   {
+   "id": "73cbab4b75775387",
+   "source": "himalayas",
+   "title": "Software Engineer, Networks, Product and Enterprise Systems (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-networks-product-and-enterprise-systems-ai-task-creation",
+   "posted_at": "2026-12-25T02:46:36Z",
+   "expires_at": "2027-02-23T02:46:36Z",
+   "location": "Worldwide",
+   "tags": [
+    "Network Software Engineer",
+    "Software Engineer",
+    "Developer",
+    "Distributed Systems Developer",
+    "AI Automation Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in networks, product and enterprise systems. That includes network engineers, security engineers, cloud and platform engineers, and backend…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent",
+    "ai automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent, ai automation",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "663643242332aeb5",
+   "source": "himalayas",
+   "title": "Software Engineer, Electronic Design Automation (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-electronic-design-automation-ai-task-creation",
+   "posted_at": "2026-12-25T01:30:43Z",
+   "expires_at": "2027-02-23T01:30:43Z",
+   "location": "Worldwide",
+   "tags": [
+    "Design Automation Engineer",
+    "Software AI Engineer",
+    "AI Design Engineer",
+    "AI Development Engineer",
+    "Software Design Engineer",
+    "Software Engineer",
+    "AI Automation Engineer",
+    "AI Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in electronic design automation. That includes EDA engineers and chip design tool developers. You'll build very hard, long-running coding…",
+   "score": 52,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent",
+    "ai automation"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent, ai automation",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "028651ec05743f42",
    "source": "himalayas",
    "title": "Frontend Engineer",
@@ -4241,6 +4347,557 @@
    ]
   },
   {
+   "id": "fd126f9932df2021",
+   "source": "himalayas",
+   "title": "Software Engineer, Medical Devices (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-medical-devices-ai-task-creation",
+   "posted_at": "2026-12-25T03:17:32Z",
+   "expires_at": "2027-02-23T03:17:31Z",
+   "location": "Worldwide",
+   "tags": [
+    "Medical Device Software Engineer",
+    "Medical Software Engineer",
+    "Software AI Engineer",
+    "Software Engineer Healthcare Applications",
+    "Healthcare AI Engineer",
+    "AI ML Software Engineer",
+    "Software Engineer",
+    "AI Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in medical devices. That includes medical device engineers. You'll build very hard, long-running coding tasks in your own field for a frontier…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "dd50fdc9197ccd40",
+   "source": "himalayas",
+   "title": "Software Engineer, Data, Databases and Storage (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-data-databases-and-storage-ai-task-creation",
+   "posted_at": "2026-12-25T03:12:55Z",
+   "expires_at": "2027-02-23T03:12:54Z",
+   "location": "Worldwide",
+   "tags": [
+    "Data Engineering Software Engineer",
+    "AI Data Platform Engineer",
+    "AI Data Engineer",
+    "AI Data Infrastructure Engineer",
+    "Software Engineer",
+    "Data Platform Engineer",
+    "Data Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in data, databases and storage. That includes database engineers, storage engineers and data platform engineers. You'll build very hard,…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "b5727bcc2fb7478d",
+   "source": "himalayas",
+   "title": "Software Engineer, Bioinformatics (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-bioinformatics-ai-task-creation",
+   "posted_at": "2026-12-25T03:10:05Z",
+   "expires_at": "2027-02-23T03:10:04Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software Developer Bioinformatics",
+    "Bioinformatics Engineer",
+    "Bioinformatics Software Developer",
+    "Bioinformatics Developer",
+    "Computational Genomics Engineer",
+    "Bioinformatician",
+    "Software Engineer",
+    "Software Developer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in bioinformatics. That includes bioinformaticians and computational biologists. You'll build very hard, long-running coding tasks in your own…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "0052d8cb66bf9ce7",
+   "source": "himalayas",
+   "title": "Software Engineer, Navigation and Positioning (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-navigation-and-positioning-ai-task-creation",
+   "posted_at": "2026-12-25T03:02:47Z",
+   "expires_at": "2027-02-23T03:02:46Z",
+   "location": "Worldwide",
+   "tags": [
+    "Navigation Software Engineer",
+    "Software Engineer (Robotics)",
+    "Positioning Systems Engineer",
+    "Autonomous Vehicle Software Engineer",
+    "Software Engineer",
+    "Applied AI Engineer",
+    "Machine Learning Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in navigation and positioning. That includes navigation and GNSS engineers. You'll build very hard, long-running coding tasks in your own…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "97fb826c0006823c",
+   "source": "himalayas",
+   "title": "Software Engineer, Quantum Computing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-quantum-computing-ai-task-creation",
+   "posted_at": "2026-12-25T03:01:18Z",
+   "expires_at": "2027-02-23T03:01:17Z",
+   "location": "Worldwide",
+   "tags": [
+    "Quantum Computing Software Engineer",
+    "Quantum Computing Engineer",
+    "Quantum Algorithm Developer",
+    "Quantum Systems Engineer",
+    "Quantum Research Engineer",
+    "Software Engineer",
+    "Developer",
+    "AI Research Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in quantum computing. That includes quantum computing researchers and engineers. You'll build very hard, long-running coding tasks in your own…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "70a477b11b19988e",
+   "source": "himalayas",
+   "title": "Software Engineer, Physics (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-physics-ai-task-creation",
+   "posted_at": "2026-12-25T02:53:50Z",
+   "expires_at": "2027-02-23T02:53:50Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software AI Engineer",
+    "AI Development Engineer",
+    "AI ML Software Engineer",
+    "Computational Physics Developer",
+    "Software Engineer",
+    "Developer",
+    "AI Engineer",
+    "Applied AI Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in physics. That includes computational physicists. You'll build very hard, long-running coding tasks in your own field for a frontier AI…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "650163deaf93ac7e",
+   "source": "himalayas",
+   "title": "Software Engineer, Machine Learning and Accelerators (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-machine-learning-and-accelerators-ai-task-creation",
+   "posted_at": "2026-12-25T02:51:32Z",
+   "expires_at": "2027-02-23T02:51:32Z",
+   "location": "Worldwide",
+   "tags": [
+    "AI ML Software Engineer",
+    "AI Accelerator Engineer",
+    "Accelerator Software Engineer",
+    "Software AI Engineer",
+    "Software Engineer",
+    "AI Development Engineer",
+    "AI ML Engineer",
+    "Machine Learning Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in machine learning and accelerators. That includes ML engineers, GPU programmers and ML infrastructure engineers. You'll build very hard,…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "b31cb95ebd6e9cfa",
+   "source": "himalayas",
+   "title": "Software Engineer, Robotics and Manufacturing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-robotics-and-manufacturing-ai-task-creation",
+   "posted_at": "2026-12-25T02:04:23Z",
+   "expires_at": "2027-02-23T02:04:22Z",
+   "location": "Worldwide",
+   "tags": [
+    "Robotics Machine Learning Engineer",
+    "Software Engineer (Robotics)",
+    "Robotics Software Engineer",
+    "Robotics AI Engineer",
+    "Software AI Engineer",
+    "Software Engineer",
+    "AI Engineer",
+    "Robotics Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in robotics and manufacturing. That includes robotics engineers and manufacturing automation engineers. You'll build very hard, long-running…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "692c6866adfb04b2",
+   "source": "himalayas",
+   "title": "Software Engineer, Aerospace (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-aerospace-ai-task-creation",
+   "posted_at": "2026-12-25T01:51:21Z",
+   "expires_at": "2027-02-23T01:51:20Z",
+   "location": "Worldwide",
+   "tags": [
+    "Aerospace Software Engineer",
+    "Avionics Software Engineer",
+    "Aerospace Software Engineering",
+    "Software Engineer",
+    "AI Engineer",
+    "AI Developer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in aerospace. That includes aerospace engineers and flight software engineers. You'll build very hard, long-running coding tasks in your own…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "496d6debbcb9d8a5",
+   "source": "himalayas",
+   "title": "Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-systems-compilers-and-runtimes-ai-task-creation",
+   "posted_at": "2026-12-25T01:31:06Z",
+   "expires_at": "2027-02-23T01:31:06Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software Engineer",
+    "AI Developer Technology Engineer",
+    "Software AI Engineer",
+    "Artificial Intelligence Engineer",
+    "AI Developer",
+    "AI Research Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in systems, compilers and runtimes. That includes operating system and kernel engineers, compiler engineers, language runtime engineers and…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "ff3be652d9219f29",
+   "source": "himalayas",
+   "title": "Software Engineer, Weather and Climate (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-weather-and-climate-ai-task-creation",
+   "posted_at": "2026-12-25T01:00:39Z",
+   "expires_at": "2027-02-23T01:00:39Z",
+   "location": "Worldwide",
+   "tags": [
+    "Meteorological Software Engineering",
+    "Software AI Engineer",
+    "AI ML Software Engineer",
+    "Software Engineer",
+    "Developer",
+    "AI Engineer",
+    "Generative AI Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in weather and climate modelling. That includes weather and climate modelling scientists. You'll build very hard, long-running coding tasks in…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "041be2bd0bc8f087",
+   "source": "himalayas",
+   "title": "Software Engineer, Graphics, Media and Signal Processing (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-graphics-media-and-signal-processing-ai-task-creation",
+   "posted_at": "2026-12-25T00:45:41Z",
+   "expires_at": "2027-02-23T00:45:41Z",
+   "location": "Worldwide",
+   "tags": [
+    "AI Graphics Engineer",
+    "AI and Creative Technology Engineer",
+    "Graphics AI Engineer",
+    "Graphics Software Engineer",
+    "Software Engineer",
+    "Computer Vision Developer",
+    "AI Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in graphics, media and signal processing. That includes graphics and rendering engineers, game engine developers, audio and video engineers,…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "1b7abfc308df0099",
+   "source": "himalayas",
+   "title": "Software Engineer, Chemistry and Materials Science (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-chemistry-and-materials-science-ai-task-creation",
+   "posted_at": "2026-12-25T00:41:02Z",
+   "expires_at": "2027-02-23T00:41:02Z",
+   "location": "Worldwide",
+   "tags": [
+    "Software AI Engineer",
+    "Cheminformatics Engineer",
+    "Chemistry AI Researcher",
+    "AI ML Software Engineer",
+    "Scientific Software Engineer",
+    "Computational Chemistry Data Scientist",
+    "Cheminformatics Scientist",
+    "Software Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in chemistry and materials science. That includes computational chemists and materials scientists. You'll build very hard, long-running coding…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "89316dd8eae0baf2",
+   "source": "himalayas",
+   "title": "Software Engineer, Embedded Systems (AI Task Creation)",
+   "company": "G2i Inc.",
+   "url": "https://himalayas.app/companies/g2i-inc/jobs/software-engineer-embedded-systems-ai-task-creation",
+   "posted_at": "2026-12-25T00:23:56Z",
+   "expires_at": "2027-02-23T00:23:56Z",
+   "location": "Worldwide",
+   "tags": [
+    "Embedded AI Engineer",
+    "Embedded Software Engineer",
+    "Embedded Systems Engineer",
+    "Embedded Software Developer",
+    "Embedded Firmware Engineer",
+    "Embedded Developer",
+    "Software Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Remote | Independent contractor | Competitive pay per accepted task About the work G2i is looking for software engineers with real depth in embedded systems. That includes embedded and firmware engineers. You'll build very hard, long-running coding tasks in your own field for a…",
+   "score": 46,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Contract",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "5910f5226f6e8480",
    "source": "himalayas",
    "title": "Android Reverse Engineer",
@@ -4744,6 +5401,37 @@
     "Tech role",
     "Matches your stack: flutter",
     "Location: APAC, EMEA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "c69f3716dc762b2c",
+   "source": "remoteok",
+   "title": "AI/ML Engineer",
+   "company": "Solvative",
+   "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+   "posted_at": "2026-12-24T08:20:20Z",
+   "expires_at": null,
+   "location": "Asia",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "AI/ML Engineer Company: Solvative Experience: 2–3 Years Employment Type: Full-Time Location: India-Remote About Solvative Solvative is looking for a hands-on AI/ML Engineer with 2–3 years of experience in developing and implementing production-grade AI/ML solutions. The ideal…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "rag"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, rag",
+    "Location: Asia",
     "Salary not stated"
    ]
   },
@@ -5496,6 +6184,36 @@
    ]
   },
   {
+   "id": "2a69d2e6dfb74dd7",
+   "source": "jobicy",
+   "title": "Senior AI Engineer",
+   "company": "Paddle",
+   "url": "https://jobicy.com/jobs/171632-senior-ai-engineer-12",
+   "posted_at": "2026-12-25T20:21:42Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Ireland, Portugal, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "What do we do? Paddle is the Merchant of Record for digital product businesses, from apps and SaaS to AI. More than 10,000 companies, including Codeway, GeoGuessr, HubX, MacPaw, n8n, and Runna, trust Paddle to sell globally, scale faster, and operate with confidence. As Merchant…",
+   "score": 40,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "n8n"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n",
+    "Says \"APAC\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "2500ffe1934668e6",
    "source": "arbeitnow",
    "title": "Staff Product Designer, AI Automations and Events",
@@ -6239,6 +6957,37 @@
    ]
   },
   {
+   "id": "f651696a74fe37ee",
+   "source": "jobicy",
+   "title": "Full-Stack Engineer",
+   "company": "saas.group",
+   "url": "https://jobicy.com/jobs/171520-full-stack-engineer-14",
+   "posted_at": "2026-12-25T13:17:12Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "This role is part of our Aplano team, one of our growing brands at saas.group . Aplano is shift planning and time tracking software for businesses where no two weeks look alike: pharmacies, care services, retail, restaurants and cleaning companies. Teams of 10 to 500 people use…",
+   "score": 37,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "mobile app",
+    "web development"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mobile app, web development",
+    "Location: Europe",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "ffe75cf2098575fd",
    "source": "jobicy",
    "title": "Senior Product Engineer",
@@ -6307,6 +7056,74 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "16794ea9106bae64",
+   "source": "jobicy",
+   "title": "AI Engineer",
+   "company": "ShopFully",
+   "url": "https://jobicy.com/jobs/171566-ai-engineer-9",
+   "posted_at": "2026-12-25T15:23:08Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Italy, Spain",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 60000,
+    "max": 80000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "We are the platform turning browsing into shopping . We connect 200 million shoppers with deals they love while boosting local sales for hundreds of top retailers and brands. We help consumers save time and money while making smart shopping decisions, and we support retailers…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 345900,
+    "max": 461200
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Says \"asynchronous\"",
+    "About PHP 345,900 to 461,200 a month"
+   ]
+  },
+  {
+   "id": "283c6c20579cbd79",
+   "source": "jobicy",
+   "title": "Senior Software Engineer",
+   "company": "saas.group",
+   "url": "https://jobicy.com/jobs/171526-senior-software-engineer-44",
+   "posted_at": "2026-12-25T13:17:34Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "This role is part of our Ayrshare, one of our growing brands at saas.group . Ayrshare offers a unified social media API to post, schedule, analyze, comment, and message across 13+ networks — letting developers integrate social media features in minutes while removing the burden…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "firebase"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: firebase",
+    "Location: Europe",
     "Salary not stated"
    ]
   },
@@ -7130,6 +7947,45 @@
    ]
   },
   {
+   "id": "c79d1ea1537f8581",
+   "source": "jobicy",
+   "title": "Senior Full Stack Engineer - Nest.JS/Vue.JS (Remote Brazil)",
+   "company": "Loadsmart",
+   "url": "https://jobicy.com/jobs/171480-senior-full-stack-engineer-nest-js-vue-js-remote-brazil",
+   "posted_at": "2026-12-25T10:16:25Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to…",
+   "score": 35,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "llm",
+    "llms",
+    "ai agents",
+    "openai",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, llms, ai agents, openai, claude",
+    "Contract",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "cb1fb2ce15ee46aa",
    "source": "jobicy",
    "title": "Full-Stack Engineer (Mid-Level): Product Application Team",
@@ -7363,39 +8219,6 @@
     "Government job",
     "Philippine office hours",
     "About PHP 45,694 a month"
-   ]
-  },
-  {
-   "id": "331ee5e51c770cbd",
-   "source": "govjobs",
-   "title": "Information Systems Analyst I",
-   "company": "PHILIPPINE STATISTICS AUTHORITY",
-   "url": "https://govjobs.ph/job-opening/information-systems-analyst-i-8/",
-   "posted_at": "2026-10-26T12:44:50Z",
-   "expires_at": null,
-   "location": "RSSO NCR-NCR I",
-   "tags": [],
-   "salary": {
-    "min": 33947,
-    "max": 33947,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "Salary/Job/Pay Grade: 12. Education: Bachelor’s degree relevant to the job. Training: None required. Work Experience: None required. Eligibility: Preferably Career Service Professional/ Second Level Eligibility",
-   "score": 35,
-   "tier": 2,
-   "role_type": "gov",
-   "employment": [],
-   "stack": [],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 33947,
-    "max": 33947
-   },
-   "reasons": [
-    "Government job",
-    "Philippine office hours",
-    "About PHP 33,947 a month"
    ]
   },
   {
@@ -8615,6 +9438,42 @@
    ]
   },
   {
+   "id": "8d50398e3c5b1e81",
+   "source": "jobicy",
+   "title": "Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)",
+   "company": "Loadsmart",
+   "url": "https://jobicy.com/jobs/171478-senior-front-end-engineer-vue-js-typescript-remote-brazil",
+   "posted_at": "2026-12-25T10:16:04Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! We are a collection of industry veterans and user-centered engineers using innovative technology to…",
+   "score": 23,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "llm",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, claude, postgresql",
+    "Contract",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "d3b7d2149dd14da5",
    "source": "arbeitnow",
    "title": "Senior Product Engineer",
@@ -8715,6 +9574,36 @@
    "reasons": [
     "Tech role",
     "Matches your stack: vue",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e66bcdeb82e83a28",
+   "source": "arbeitnow",
+   "title": "Sr Data Platform Engineer",
+   "company": "dataiku",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "posted_at": "2026-12-26T00:55:25Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Enterprise Data & Analytics"
+   ],
+   "salary": null,
+   "excerpt": "Dataiku is the Platform for AI Success, the enterprise orchestration layer for building, deploying, and governing AI. In a single environment, teams design and operate analytics, machine learning, and AI agents with the transparency, collaboration, and control enterprises…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -10302,6 +11191,46 @@
    ]
   },
   {
+   "id": "8b4dc070b40f4106",
+   "source": "jobicy",
+   "title": "AI Applied Engineer",
+   "company": "Harness",
+   "url": "https://jobicy.com/jobs/171590-ai-applied-engineer",
+   "posted_at": "2026-12-25T17:21:01Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 170000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Harness is the AI Software Delivery Platform company, led by technologist and entrepreneur Jyoti Bansal (founder of AppDynamics, acquired by Cisco for $3.7B). Harness has raised approximately $570M in funding and is valued at $5.5B, backed by leading investors including Goldman…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 907942,
+    "max": 1068167
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents",
+    "Only open to: USA",
+    "About PHP 907,942 to 1,068,167 a month"
+   ]
+  },
+  {
    "id": "40c78ddfa6d23b39",
    "source": "jobicy",
    "title": "Senior Software Enginner (Full-stack Node + React)",
@@ -11496,6 +12425,46 @@
     "Contract",
     "Only open to: UK",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "fb0cf6e20cb0a86e",
+   "source": "jobicy",
+   "title": "Senior AI Software Engineer, Product",
+   "company": "brightwheel",
+   "url": "https://jobicy.com/jobs/171318-senior-ai-software-engineer-product",
+   "posted_at": "2026-12-24T23:15:17Z",
+   "expires_at": "2027-01-23T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 133000,
+    "max": 189000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Our Mission and Opportunity Early education is one of the most important determinants of childhood outcomes, a critical support for working families, and a $175B market that remains underserved by modern technology. Brightwheel is the largest, fastest growing, and most loved…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 710331,
+    "max": 1009418
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, claude, postgresql",
+    "Only open to: USA",
+    "About PHP 710,331 to 1,009,418 a month"
    ]
   },
   {
@@ -13745,6 +14714,44 @@
    ]
   },
   {
+   "id": "88e95ad7ceb8d11d",
+   "source": "jobicy",
+   "title": "Staff Backend Engineer - Infrastructure Access - US",
+   "company": "Teleport",
+   "url": "https://jobicy.com/jobs/171649-staff-backend-engineer-infrastructure-access-us",
+   "posted_at": "2026-12-25T22:20:42Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 222000,
+    "max": 342000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Teleport Don't wait for the future of infrastructure. Be part of it. Teleport is the AI Infrastructure Identity Company. We're solving one of the hardest problems in security: giving every human, machine, workload, and AI agent a cryptographically secured identity,…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agent"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1185665,
+    "max": 1826565
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent",
+    "Only open to: USA",
+    "About PHP 1,185,665 to 1,826,565 a month"
+   ]
+  },
+  {
    "id": "484b81414ef34ad0",
    "source": "jobicy",
    "title": "Senior Software Engineer, Backend",
@@ -15410,6 +16417,67 @@
     "Matches your stack: llm",
     "On-site or hybrid: NYC - hybrid",
     "About PHP 961,350 to 1,201,688 a month"
+   ]
+  },
+  {
+   "id": "f903b35155be13b7",
+   "source": "jobicy",
+   "title": "Tech Lead / Manager - Merchant & API",
+   "company": "Truemed",
+   "url": "https://jobicy.com/jobs/171593-tech-lead-manager-merchant-api",
+   "posted_at": "2026-12-25T17:21:05Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truemed Truemed lets health and wellness brands accept HSA/FSA funds at checkout. We sit directly in the merchant's payment flow — across Shopify, BigCommerce, and custom integrations — handle the Letter of Medical Necessity (LMN) and compliance workflow behind the scenes,…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe",
+    "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "1d0551b2ff9118de",
+   "source": "jobicy",
+   "title": "Fullstack Engineer",
+   "company": "Dispatch",
+   "url": "https://jobicy.com/jobs/171500-fullstack-engineer-3",
+   "posted_at": "2026-12-25T12:15:35Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Us The financial advisory industry is a $80T market in the US, but has seen little technological innovation compared to the self-service market (Robinhood, Betterment, Wealthfront, SoFi). Client data management is a universally painful and expensive problem for financial…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "postgresql",
+    "web development"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: web development, postgresql",
+    "Only open to: USA",
+    "Salary not stated"
    ]
   },
   {
@@ -17846,6 +18914,36 @@
    ]
   },
   {
+   "id": "9c424afa3b60f116",
+   "source": "jobicy",
+   "title": "Software Engineer (Remote - Contractor)",
+   "company": "Masabi",
+   "url": "https://jobicy.com/jobs/171493-software-engineer-remote-contractor-3",
+   "posted_at": "2026-12-25T11:15:43Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "Romania",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Us_ // At Masabi , we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "6e79737119f83cbf",
    "source": "arbeitnow",
    "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
@@ -18984,6 +20082,45 @@
     "Matches your stack: n8n, llm, claude, mobile app",
     "Says \"CST Working Hours\"",
     "About PHP 70,499 a month"
+   ]
+  },
+  {
+   "id": "5732a27c31f74411",
+   "source": "jobicy",
+   "title": "VP of Engineering",
+   "company": "Atomic",
+   "url": "https://jobicy.com/jobs/171622-vp-of-engineering-4",
+   "posted_at": "2026-12-25T19:21:29Z",
+   "expires_at": "2027-01-24T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 200000,
+    "max": 280000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Atomic Atomic is a venture studio and venture capital firm that builds and scales companies from the ground up. We partner with exceptional founders to launch transformative businesses across industries including AI, fintech, healthcare, consumer, enterprise software, and…",
+   "score": -8,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1068167,
+    "max": 1495433
+   },
+   "reasons": [
+    "Matches your stack: laravel, php, mysql",
+    "Only open to: USA",
+    "About PHP 1,068,167 to 1,495,433 a month"
    ]
   },
   {
