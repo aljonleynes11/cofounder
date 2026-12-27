@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-26T01:54:48Z",
+ "generated_at": "2026-12-27T01:05:45Z",
  "sources": [
   {
    "name": "himalayas",
    "label": "Himalayas",
    "homepage": "https://himalayas.app",
    "ok": true,
-   "fetched": 139,
-   "kept": 157,
+   "fetched": 142,
+   "kept": 158,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 250,
+   "kept": 264,
    "error": null
   },
   {
@@ -34,7 +34,7 @@
    "homepage": "https://weworkremotely.com",
    "ok": true,
    "fetched": 100,
-   "kept": 28,
+   "kept": 27,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 21,
+   "kept": 23,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "kept": 4,
    "error": null
   },
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 16,
-   "kept": 35,
+   "fetched": 20,
+   "kept": 37,
    "error": null
   },
   {
@@ -84,6 +84,52 @@
   }
  ],
  "jobs": [
+  {
+   "id": "4a1d8f8fd7c20efe",
+   "source": "himalayas",
+   "title": "Founding Harness Engineer",
+   "company": "Clera",
+   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819",
+   "posted_at": "2026-12-26T02:51:47Z",
+   "expires_at": "2027-02-24T02:51:47Z",
+   "location": "Worldwide",
+   "tags": [
+    "Harness Engineer",
+    "Harness Engineering",
+    "AI Harness Engineer",
+    "Founding Engineer",
+    "Technical Founding Engineer",
+    "Technical Cofounder",
+    "Founder",
+    "Product Engineer"
+   ],
+   "salary": {
+    "min": 60000,
+    "max": 60000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About the Role Join an early-stage AI company as a founding engineer building the runtime and testing systems that help tool-using agents act as dependable teammates. You will shape how agents use context, decide when to act, and handle sensitive or approval-required tasks. What…",
+   "score": 77,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 320450,
+    "max": 320450
+   },
+   "reasons": [
+    "Founding or cofounder role",
+    "Matches your stack: llm, ai agents",
+    "Open to UTC+8",
+    "About PHP 320,450 a month"
+   ]
+  },
   {
    "id": "8ec0a67569d36628",
    "source": "hackernews",
@@ -148,51 +194,6 @@
    ]
   },
   {
-   "id": "d640904054ec8e76",
-   "source": "himalayas",
-   "title": "Founding Harness Engineer",
-   "company": "Clera",
-   "url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-2870614690",
-   "posted_at": "2026-12-17T02:49:39Z",
-   "expires_at": "2027-02-15T02:49:39Z",
-   "location": "Worldwide",
-   "tags": [
-    "Harness Engineer",
-    "Harness Engineering",
-    "Founding Engineer",
-    "Harness Design Release Engineer",
-    "Wiring Harness Engineer",
-    "Hardware Engineer",
-    "Electrical Hardware Engineer",
-    "Principal Engineer"
-   ],
-   "salary": {
-    "min": 60000,
-    "max": 60000,
-    "currency": "USD",
-    "period": "yearly"
-   },
-   "excerpt": "About the Role Join an early-stage AI company building an AI coworker for teams. As Founding Harness Engineer, you will create the runtime and safeguards that help tool-using agents take useful initiative and reliably complete real work. What You'll Do Design and build the agent…",
-   "score": 71,
-   "tier": 1,
-   "role_type": "founding",
-   "employment": [],
-   "stack": [
-    "llm"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 320450,
-    "max": 320450
-   },
-   "reasons": [
-    "Founding or cofounder role",
-    "Matches your stack: llm",
-    "Open to UTC+8",
-    "About PHP 320,450 a month"
-   ]
-  },
-  {
    "id": "8fab12e8644d2517",
    "source": "himalayas",
    "title": "Industry CTO - Financial Services",
@@ -252,6 +253,51 @@
     "Matches your stack: stripe",
     "Location: REMOTE (worldwide)",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "4362e7725d905157",
+   "source": "himalayas",
+   "title": "Chief Technology Officer (CTO)",
+   "company": "Birdfeed AI",
+   "url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto",
+   "posted_at": "2026-12-26T20:40:45Z",
+   "expires_at": "2027-01-25T17:03:10Z",
+   "location": "Worldwide",
+   "tags": [
+    "Chief Technology Officer (CTO)",
+    "CTO Chief Technology Officer",
+    "Chief Technology Officer",
+    "CTO",
+    "Chief Product and Technology Officer (CPTO)",
+    "CTO Leadership",
+    "Chief Information and Technology Officer",
+    "Chief AI Technology Officer"
+   ],
+   "salary": {
+    "min": 120000,
+    "max": 120000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Birdfeed Birdfeed is a Shopify app that shows store owners whether ChatGPT names their shop when shoppers ask it what to buy. It asks ChatGPT the questions shoppers might ask, then shows how often the store comes up, who gets named instead and what the answers get wrong.…",
+   "score": 69,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [
+    "openai"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 640900,
+    "max": 640900
+   },
+   "reasons": [
+    "Founding or cofounder role",
+    "Matches your stack: openai",
+    "Open to UTC+8",
+    "About PHP 640,900 a month"
    ]
   },
   {
@@ -5375,6 +5421,68 @@
    ]
   },
   {
+   "id": "97da94a60a39b06f",
+   "source": "jobicy",
+   "title": "Senior Software Engineer (AI Tooling Platform)",
+   "company": "Nebius",
+   "url": "https://jobicy.com/jobs/171824-senior-software-engineer-ai-tooling-platform",
+   "posted_at": "2026-12-26T11:31:29Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Location: Europe",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "c0f59d45a3d004f8",
+   "source": "jobicy",
+   "title": "Senior Software Developer: Inference Infrastructure (Token Factory)",
+   "company": "Nebius",
+   "url": "https://jobicy.com/jobs/171823-senior-software-developer-inference-infrastructure-token-factory",
+   "posted_at": "2026-12-26T11:31:14Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Location: Europe",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "a7f8f29cef95f237",
    "source": "jobicy",
    "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
@@ -6500,8 +6608,8 @@
    "title": "Sr. \"Rock Star\" Web Developer For U.S. Digital Marketing Agency",
    "company": "Gloss",
    "url": "https://himalayas.app/companies/gloss/jobs/sr-rock-star-web-developer-for-u-s-digital-marketing-agency",
-   "posted_at": "2026-12-24T12:37:16Z",
-   "expires_at": "2027-02-22T12:37:16Z",
+   "posted_at": "2026-12-26T11:37:32Z",
+   "expires_at": "2027-02-24T11:37:32Z",
    "location": "Philippines",
    "tags": [
     "Web Developer",
@@ -6524,6 +6632,44 @@
     "Tech role",
     "Matches your stack: php",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "305898d1bdd8f75e",
+   "source": "remoteok",
+   "title": "Full Stack Software Engineer",
+   "company": "SkyCell AG",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+   "posted_at": "2026-12-26T00:00:04Z",
+   "expires_at": null,
+   "location": "",
+   "tags": [
+    "full stack",
+    "dev",
+    "design",
+    "react",
+    "front end",
+    "infosec",
+    "docker",
+    "technical"
+   ],
+   "salary": null,
+   "excerpt": "Software is not just vital but a strategic cornerstone of our operations. We're looking for a Full-Stack Software Engineer (Java/TypeScript) to build the software our customers rely on - from pharma cold-chain visibility that helps temperature-sensitive medicines move safely…",
+   "score": 38,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "postgresql"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, postgresql",
+    "Says \"Flexible working hours\"",
     "Salary not stated"
    ]
   },
@@ -7057,6 +7203,83 @@
     "Contract",
     "Work hours not stated",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "4f7c1a46d2468c46",
+   "source": "arbeitnow",
+   "title": "Software Engineer, Operations Research",
+   "company": "Circuithub",
+   "url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+   "posted_at": "2026-12-26T21:40:12Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 80000,
+    "max": 125000,
+    "currency": "GBP",
+    "period": "yearly"
+   },
+   "excerpt": "About CircuitHub CircuitHub is reshaping electronics manufacturing with The Grid, a factory-scale robotics platform that makes small-batch, high-mix electronics assembly radically more efficient. Think semiconductor-fab precision applied to the chaotic world of prototyping and…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 552200,
+    "max": 862812
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, postgresql",
+    "Says \"Remote anywhere\"",
+    "About PHP 552,200 to 862,812 a month"
+   ]
+  },
+  {
+   "id": "c3ef949d0b33a56e",
+   "source": "arbeitnow",
+   "title": "AI Process Forward Deployed Engineer",
+   "company": "Camunda",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
+   "posted_at": "2026-12-26T03:40:20Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Sales"
+   ],
+   "salary": {
+    "min": 131100,
+    "max": 211400,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 700183,
+    "max": 1129052
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Says \"Work from anywhere\"",
+    "About PHP 700,183 to 1,129,052 a month"
    ]
   },
   {
@@ -7943,6 +8166,37 @@
     "Tech role",
     "Matches your stack: ai agent",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "8cf1beb2f491d175",
+   "source": "jobicy",
+   "title": "Senior Fullstack Engineer",
+   "company": "Nebius",
+   "url": "https://jobicy.com/jobs/171819-senior-fullstack-engineer-7",
+   "posted_at": "2026-12-26T11:31:08Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Europe, Israel",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of…",
+   "score": 35,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "postgresql",
+    "web development"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: web development, postgresql",
+    "Location: Europe, Israel",
     "Salary not stated"
    ]
   },
@@ -9579,11 +9833,11 @@
    ]
   },
   {
-   "id": "e66bcdeb82e83a28",
+   "id": "0d8959a519cb4738",
    "source": "arbeitnow",
    "title": "Sr Data Platform Engineer",
    "company": "dataiku",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
    "posted_at": "2026-12-26T00:55:25Z",
    "expires_at": null,
    "location": "Remote",
@@ -9976,6 +10230,48 @@
     "Matches your stack: stripe",
     "Work hours not stated",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "936666593afc1724",
+   "source": "jobicy",
+   "title": "AI Agent Engineer - US Remote",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote",
+   "posted_at": "2026-12-26T08:21:22Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 200000,
+    "max": 275000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks.…",
+   "score": 19,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agent",
+    "openai"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1068167,
+    "max": 1468729
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai agent, openai",
+    "Only open to: USA",
+    "About PHP 1,068,167 to 1,468,729 a month"
    ]
   },
   {
@@ -10853,19 +11149,24 @@
    ]
   },
   {
-   "id": "a68e7ece718a76f6",
-   "source": "wwr",
+   "id": "f6cbe26331187375",
+   "source": "jobicy",
    "title": "Software Engineer, Marketing AI & Automation",
    "company": "TRM Labs",
-   "url": "https://weworkremotely.com/remote-jobs/trm-labs-software-engineer-marketing-ai-automation",
-   "posted_at": "2026-12-24T12:40:20Z",
-   "expires_at": "2027-01-23T12:40:19Z",
-   "location": "USA Only",
+   "url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
+   "posted_at": "2026-12-26T06:21:32Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Brazil, USA",
    "tags": [
-    "DevOps and Sysadmin"
+    "Software Engineering"
    ],
-   "salary": null,
-   "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating…",
+   "salary": {
+    "min": 220000,
+    "max": null,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks.…",
    "score": 5,
    "tier": 2,
    "role_type": "tech",
@@ -10876,12 +11177,15 @@
     "claude"
    ],
    "hours_fit": "bad",
-   "salary_php": null,
+   "salary_php": {
+    "min": 1174983,
+    "max": null
+   },
    "reasons": [
     "Tech role",
     "Matches your stack: n8n, llm, claude",
-    "Says \"USA Only\"",
-    "Salary not stated"
+    "Only open to: Brazil, USA",
+    "From about PHP 1,174,983 a month"
    ]
   },
   {
@@ -11188,6 +11492,80 @@
     "Contract",
     "Says \"EST Work Hours\"",
     "About PHP 854,533 to 939,987 a month"
+   ]
+  },
+  {
+   "id": "4cf1f744bcd5c212",
+   "source": "jobicy",
+   "title": "Senior Backend Software Engineer | Identity Foundations",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/171767-senior-backend-software-engineer-identity-foundations-2",
+   "posted_at": "2026-12-26T07:20:59Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [
+    "llms",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, postgresql",
+    "Part-time",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "22a5aeded265954d",
+   "source": "remoteok",
+   "title": "Professional Services Technical Operations Engineer- Agentic AI (Remote)",
+   "company": "CrowdStrike",
+   "url": "https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534",
+   "posted_at": "2026-12-26T01:00:22Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "devops"
+   ],
+   "salary": {
+    "min": 100000,
+    "max": 150000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 534083,
+    "max": 801125
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents",
+    "Says \"US Only\"",
+    "About PHP 534,083 to 801,125 a month"
    ]
   },
   {
@@ -11749,6 +12127,78 @@
    ]
   },
   {
+   "id": "67db635da0d02d96",
+   "source": "jobicy",
+   "title": "Engineering Manager, Product Engineering",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/171783-engineering-manager-product-engineering-2",
+   "posted_at": "2026-12-26T08:21:01Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 230000,
+    "max": 260000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks.…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1228392,
+    "max": 1388617
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, claude",
+    "Says \"U.S. Citizenship\"",
+    "About PHP 1,228,392 to 1,388,617 a month"
+   ]
+  },
+  {
+   "id": "6d31cd800e94fb7f",
+   "source": "jobicy",
+   "title": "Software Engineer Intern",
+   "company": "ShopBack",
+   "url": "https://jobicy.com/jobs/171777-software-engineer-intern",
+   "posted_at": "2026-12-26T08:20:53Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Our Journey The ShopBack Group is Asia-Pacific's leading shopping and rewards platform, trusted by over 20 million active members across 13 markets, including Germany and the United States. Driven by the vision to make every day more rewarding, ShopBack saves members money and…",
+   "score": 1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents, claude",
+    "Only open to: USA",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "8f057486ad9c8c45",
    "source": "jobicy",
    "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
@@ -12191,6 +12641,40 @@
    ]
   },
   {
+   "id": "3ecae44b77a77d2b",
+   "source": "jobicy",
+   "title": "Mid-level Backend Software Engineer | Professional Services",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/171766-mid-level-backend-software-engineer-professional-services",
+   "posted_at": "2026-12-26T07:20:58Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple…",
+   "score": -1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [
+    "mysql",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mysql, postgresql",
+    "Part-time",
+    "Only open to: Brazil",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "69512aee430f4bc9",
    "source": "himalayas",
    "title": "Full Stack Engineer",
@@ -12424,6 +12908,37 @@
     "Matches your stack: web development",
     "Contract",
     "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "8739143b49852ac3",
+   "source": "jobicy",
+   "title": "Engineering Intern – Gen AI for FP&A Platform",
+   "company": "Drivetrain",
+   "url": "https://jobicy.com/jobs/171813-engineering-intern-gen-ai-for-fp-a-platform",
+   "posted_at": "2026-12-26T10:26:30Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Drivetrain is on a mission to empower businesses to make better decisions. Our financial planning & decision-making platform helps companies scale and achieve their targets predictably. Drivetrain is a remote-first company headquartered in the San Francisco Bay Area. Founded in…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "rag"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, rag",
+    "Only open to: USA",
     "Salary not stated"
    ]
   },
@@ -16984,6 +17499,44 @@
    ]
   },
   {
+   "id": "5735b1ec50026f9f",
+   "source": "jobicy",
+   "title": "Project Beid - Korean E-commerce Product Matching Annotation Reviewer",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/171737-project-beid-korean-e-commerce-product-matching-annotation-reviewer-2",
+   "posted_at": "2026-12-26T04:23:03Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Australia, Canada, China, USA",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 27,
+    "max": 27,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Responsibilities - Review annotators’ ACCEPT/REJECT decisions and reject reason codes, with a focus on preventing false matches and false rejects. - Sample-check or fully review high-risk rows (multiple codes, OTHERS, rows with uncertainty notes). - Correct errors, give feedback…",
+   "score": 45,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 276869,
+    "max": 276869
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Location: Australia, Canada, China, USA",
+    "About PHP 276,869 a month"
+   ]
+  },
+  {
    "id": "297c81d4a13bd842",
    "source": "himalayas",
    "title": "Audio Engineer - Fully Remote - AI Trainer",
@@ -18307,6 +18860,74 @@
    ]
   },
   {
+   "id": "5574d0554ce082e9",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Farsi (Turkey)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/171693-ads-quality-rater-farsi-turkey-2",
+   "posted_at": "2026-12-26T01:21:59Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Türkiye",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 5,
+    "max": 5,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 51272,
+    "max": 51272
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 51,272 a month"
+   ]
+  },
+  {
+   "id": "a6b4d7e27c0264b6",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Cantonese (Hong Kong)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/171692-ads-quality-rater-cantonese-hong-kong-2",
+   "posted_at": "2026-12-26T01:21:43Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "Hong Kong",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "4a313b4d21172133",
    "source": "jobicy",
    "title": "Ads Quality Rater - Lithuanian (Lithuania)",
@@ -18908,6 +19529,36 @@
    "salary_php": null,
    "reasons": [
     "Matches your stack: llm, ai agents, claude",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "14a61f81122d6bea",
+   "source": "jobicy",
+   "title": "Contract Senior Software Engineer, Firefox",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/171749-contract-senior-software-engineer-firefox-2",
+   "posted_at": "2026-12-26T05:21:15Z",
+   "expires_at": "2027-01-25T23:59:59Z",
+   "location": "France",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "The role You will help the Firefox DOM Core team improve the health of the Session History area. You will write tests to improve the coverage; you will fix tests and/or problems to improve the Gecko correctness. Responsibilities Write Web-Platform tests to improve the coverage,…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
     "Contract",
     "Work hours not stated",
     "Salary not stated"
