@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:05:45Z",
+ "generated_at": "2026-12-28T01:47:08Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 142,
-   "kept": 158,
+   "kept": 160,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 264,
+   "kept": 275,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
+   "kept": 22,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 20,
-   "kept": 37,
+   "fetched": 21,
+   "kept": 38,
    "error": null
   },
   {
@@ -5154,6 +5154,49 @@
    ]
   },
   {
+   "id": "4df916c19a1ddb84",
+   "source": "himalayas",
+   "title": "Backend Engineer - AI Coding Agent",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/backend-engineer-ai-coding-agent",
+   "posted_at": "2026-12-27T02:07:09Z",
+   "expires_at": "2027-02-25T02:07:09Z",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "tags": [
+    "Backend Engineer",
+    "Software Engineer",
+    "Python Engineer"
+   ],
+   "salary": {
+    "min": 85,
+    "max": 85,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Backend Engineer…",
+   "score": 44,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 871624,
+    "max": 871624
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 871,624 a month"
+   ]
+  },
+  {
    "id": "cb0cc50f256b59cc",
    "source": "himalayas",
    "title": "Backend Developer - Fully Remote | Upto $85/hr",
@@ -7206,6 +7249,36 @@
    ]
   },
   {
+   "id": "4fefe59e6993d126",
+   "source": "arbeitnow",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Camunda",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
+   "posted_at": "2026-12-27T21:40:27Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Sales"
+   ],
+   "salary": null,
+   "excerpt": "Camunda is the enterprise platform for agentic orchestration , enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Says \"Work from anywhere\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "4f7c1a46d2468c46",
    "source": "arbeitnow",
    "title": "Software Engineer, Operations Research",
@@ -8937,6 +9010,37 @@
    ]
   },
   {
+   "id": "c30cb61ba689c1ec",
+   "source": "jobicy",
+   "title": "Safety Engineer (Backend Leaning)",
+   "company": "Elevenlabs",
+   "url": "https://jobicy.com/jobs/172060-safety-engineer-backend-leaning-2",
+   "posted_at": "2026-12-27T02:42:18Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "Hungary, Ireland, Poland, Spain, Switzerland, UK, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "84627c94b70d31f5",
    "source": "arbeitnow",
    "title": "AI Engineer (m/w/d)",
@@ -9400,6 +9504,42 @@
     "Tech role",
     "Matches your stack: ai agents",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "eebd5b5102cefd8b",
+   "source": "jobicy",
+   "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+   "company": "Oowlish Technology",
+   "url": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2",
+   "posted_at": "2026-12-27T00:38:13Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "Argentina, Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United…",
+   "score": 25,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "n8n",
+    "ai agents",
+    "openai",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, workflow automation, llm, llms, rag, ai agents",
+    "Only open to: Argentina, Brazil",
     "Salary not stated"
    ]
   },
@@ -10576,6 +10716,49 @@
    ]
   },
   {
+   "id": "240e257294171a9a",
+   "source": "jobicy",
+   "title": "AI Engineer",
+   "company": "Makai Labs",
+   "url": "https://jobicy.com/jobs/172190-ai-engineer-10",
+   "posted_at": "2026-12-27T14:35:57Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 115000,
+    "max": 130000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "AI Engineer Who we are Makai Labs builds software that automates entire companies. We work across a diversified portfolio, which means our systems touch a wide range of domains, processes, and operational constraints. Our engineering team is small, senior, and high-output. We…",
+   "score": 13,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llms",
+    "ocr",
+    "workflow automation"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 614196,
+    "max": 694308
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: workflow automation, llms, ocr",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 614,196 to 694,308 a month"
+   ]
+  },
+  {
    "id": "0f594be4717cdad1",
    "source": "jobicy",
    "title": "Sr. Software Engineer",
@@ -10989,6 +11172,47 @@
     "Matches your stack: llm, llms, rag, ai assistant",
     "Says \"U.S. Citizenship\"",
     "About PHP 811,807 to 1,506,115 a month"
+   ]
+  },
+  {
+   "id": "dc7204d64435492f",
+   "source": "jobicy",
+   "title": "AI Engineer, Customer Experience",
+   "company": "Boulevard",
+   "url": "https://jobicy.com/jobs/172150-ai-engineer-customer-experience",
+   "posted_at": "2026-12-27T11:30:51Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 112700,
+    "max": 175000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who is Boulevard ? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months…",
+   "score": 7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 601912,
+    "max": 934646
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, ai agents, claude",
+    "Only open to: USA",
+    "About PHP 601,912 to 934,646 a month"
    ]
   },
   {
@@ -12839,6 +13063,39 @@
    ]
   },
   {
+   "id": "91cf946f6af132e6",
+   "source": "jobicy",
+   "title": "Contract Staff Software Engineer – Bug Burndown, Firefox",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/172237-contract-staff-software-engineer-bug-burndown-firefox-2",
+   "posted_at": "2026-12-27T18:11:28Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "You will help reduce Firefox’s WebCompat bug backlog by finishing or verifying the diagnosis of the long tail of site-breakage bugs, and by writing interventions or simple fixes (often with AI assistance). You turn a large queue of reported breakages into diagnosed, actionable,…",
+   "score": -2,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "web development"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: web development",
+    "Contract",
+    "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "1a89c179b9dba39a",
    "source": "jobicy",
    "title": "Senior Software Engineer - Lead Platform",
@@ -12909,6 +13166,45 @@
     "Contract",
     "Only open to: UK",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "46743c47350f29da",
+   "source": "jobicy",
+   "title": "Software Engineer",
+   "company": "PolicyMe",
+   "url": "https://jobicy.com/jobs/172036-software-engineer-22",
+   "posted_at": "2026-12-27T01:31:06Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 110000,
+    "max": 150000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "Overview of the role We’re on a mission to modernize insurance, making it simpler, more accessible, and customer-first. The insurance industry is a $1T market that’s remained largely untouched by the digital revolution, and PolicyMe is here to change that. As a remote-first,…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "n8n",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 408833,
+    "max": 557500
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n, postgresql",
+    "Only open to: Canada",
+    "About PHP 408,833 to 557,500 a month"
    ]
   },
   {
@@ -13451,37 +13747,6 @@
    ]
   },
   {
-   "id": "dc2369da079b214b",
-   "source": "remoteok",
-   "title": "Safety Engineer (Backend Leaning)",
-   "company": "ElevenLabs",
-   "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-   "posted_at": "2026-12-15T02:40:21Z",
-   "expires_at": null,
-   "location": "UK Only",
-   "tags": [
-    "programming"
-   ],
-   "salary": null,
-   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
-   "score": -3,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "llm",
-    "ai agents"
-   ],
-   "hours_fit": "bad",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Matches your stack: llm, ai agents",
-    "Only open to: UK Only",
-    "Salary not stated"
-   ]
-  },
-  {
    "id": "82a54d13a17a4f0a",
    "source": "jobicy",
    "title": "AI/ML Engineer — Generative AI Mission Systems",
@@ -13822,6 +14087,45 @@
     "Matches your stack: llms, web development, postgresql",
     "Only open to: USA",
     "About PHP 749,853 to 937,316 a month"
+   ]
+  },
+  {
+   "id": "84bedb0b9722cd9d",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, Performance- Weights & Biases",
+   "company": "CoreWeave",
+   "url": "https://jobicy.com/jobs/172040-staff-software-engineer-performance-weights-biases-2",
+   "posted_at": "2026-12-27T01:31:35Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 188000,
+    "max": 275000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "openai"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1004077,
+    "max": 1468729
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, openai",
+    "Only open to: USA",
+    "About PHP 1,004,077 to 1,468,729 a month"
    ]
   },
   {
@@ -15226,6 +15530,150 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "c9c317cf8ad3eda6",
+   "source": "jobicy",
+   "title": "Compiler Engineer - Machine Learning Compiler",
+   "company": "Mythic",
+   "url": "https://jobicy.com/jobs/172283-compiler-engineer-machine-learning-compiler-2",
+   "posted_at": "2026-12-27T21:45:40Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About us Mythic is building the future of AI computing with breakthrough analog technology that delivers 100× the performance of traditional digital systems at the same power and cost. This unlocks bigger, more capable models and faster, more responsive applications—whether in…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: Canada, USA",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "897e708199dfa69e",
+   "source": "jobicy",
+   "title": "Principal Technical Lead Manager - AI Data Applications",
+   "company": "Motional",
+   "url": "https://jobicy.com/jobs/172240-principal-technical-lead-manager-ai-data-applications",
+   "posted_at": "2026-12-27T18:11:33Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 200000,
+    "max": 275000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Mission Summary: We are seeking an experienced and visionary Principal Technical Lead Manager to build and lead our new AI Data Application team. This pivotal role will drive the strategy, development, and execution of initiatives aimed at significantly accelerating our ML…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1068167,
+    "max": 1468729
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: USA",
+    "About PHP 1,068,167 to 1,468,729 a month"
+   ]
+  },
+  {
+   "id": "6f1bd2fcc27843d5",
+   "source": "jobicy",
+   "title": "Principal Software Engineer, Team Lead - Perception Platforms",
+   "company": "Motional",
+   "url": "https://jobicy.com/jobs/172235-principal-software-engineer-team-lead-perception-platforms",
+   "posted_at": "2026-12-27T18:11:25Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 240000,
+    "max": 330000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Mission Summary: On our Perception team, you have the opportunity to work with world-class ML engineers and research scientists to make self-driving vehicles a reality. The Perception Platform team is central to this mission, operating at the intersection of ML Infrastructure…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1281800,
+    "max": 1762475
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: USA",
+    "About PHP 1,281,800 to 1,762,475 a month"
+   ]
+  },
+  {
+   "id": "d6e17cecba602f8c",
+   "source": "jobicy",
+   "title": "Backend Engineer - senior hire",
+   "company": "Kovo",
+   "url": "https://jobicy.com/jobs/172077-backend-engineer-senior-hire-2",
+   "posted_at": "2026-12-27T04:31:32Z",
+   "expires_at": "2027-01-26T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 250000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Join an early-stage startup. Accelerate economic opportunity. Join us as a Backend Engineer to build and scale the infrastructure that powers financial access for millions of underserved Americans. This role is for you if you want to own critical systems end-to-end and care…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 801125,
+    "max": 1335208
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: USA",
+    "About PHP 801,125 to 1,335,208 a month"
    ]
   },
   {
@@ -17463,6 +17911,43 @@
    ]
   },
   {
+   "id": "b7beb721e42660f5",
+   "source": "himalayas",
+   "title": "Sales Engineer",
+   "company": "RapidDev",
+   "url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
+   "posted_at": "2026-12-27T21:57:18Z",
+   "expires_at": "2027-02-25T21:57:18Z",
+   "location": "Worldwide",
+   "tags": [
+    "Sales Engineer",
+    "Solutions Engineer",
+    "Solutions Architect",
+    "Technical Sales Engineer",
+    "Pre Sales Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Sales Engineer (Senior Systems & AI Architecture) We are hiring a Sales Engineer to partner directly with our sales team during the pre-sales process and lead technical discovery for complex software projects. This role is focused on guiding clients through architecture…",
+   "score": 48,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "flutter",
+    "supabase",
+    "firebase",
+    "rag",
+    "react native"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: flutter, supabase, firebase, rag, react native",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "d330bbe4d4903797",
    "source": "himalayas",
    "title": "AI Implementation Specialist - Marketing Automation & CRM Integrations",
@@ -19535,6 +20020,37 @@
    ]
   },
   {
+   "id": "82d419c5609ac062",
+   "source": "arbeitnow",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+   "posted_at": "2026-12-27T18:51:59Z",
+   "expires_at": null,
+   "location": "Homeoffice",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "14a61f81122d6bea",
    "source": "jobicy",
    "title": "Contract Senior Software Engineer, Firefox",
@@ -19682,37 +20198,6 @@
    "reasons": [
     "Tech role",
     "Contract",
-    "Work hours not stated",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "206a33d7075e2bee",
-   "source": "arbeitnow",
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
-   "posted_at": "2026-12-18T21:31:34Z",
-   "expires_at": null,
-   "location": "Homeoffice",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ],
-   "salary": null,
-   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für…",
-   "score": 25,
-   "tier": 3,
-   "role_type": "tech",
-   "employment": [
-    "freelance"
-   ],
-   "stack": [],
-   "hours_fit": "unknown",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Freelance",
     "Work hours not stated",
     "Salary not stated"
    ]
