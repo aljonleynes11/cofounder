@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T01:47:08Z",
+ "generated_at": "2026-12-29T04:04:08Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 142,
-   "kept": 160,
+   "kept": 161,
    "error": null
   },
   {
@@ -15,7 +15,7 @@
    "label": "Hacker News: Who is hiring",
    "homepage": "https://news.ycombinator.com",
    "ok": true,
-   "fetched": 195,
+   "fetched": 194,
    "kept": 58,
    "error": null
   },
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 275,
+   "kept": 289,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "kept": 4,
    "error": null
   },
@@ -61,7 +61,7 @@
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
    "fetched": 21,
-   "kept": 38,
+   "kept": 39,
    "error": null
   },
   {
@@ -2999,6 +2999,48 @@
    "reasons": [
     "Tech role",
     "Matches your stack: flutter, dart, firebase",
+    "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "b98ad427c91c124f",
+   "source": "himalayas",
+   "title": "Mobile App Developer",
+   "company": "Yestonite LTD",
+   "url": "https://himalayas.app/companies/yestonite-ltd/jobs/mobile-app-developer",
+   "posted_at": "2026-12-28T22:55:53Z",
+   "expires_at": "2027-01-27T05:33:28Z",
+   "location": "Worldwide",
+   "tags": [
+    "Mobile Application Developer",
+    "Mobile Application Developer (IOS Android)",
+    "Mobile Software Developer",
+    "Mobile Apps Development",
+    "App Developer",
+    "Mobile IOS Developer",
+    "Mobile Web App Developer",
+    "Mobile Developer (Android)"
+   ],
+   "salary": null,
+   "excerpt": "You build the YesTonite mobile app with React Native, Expo and TypeScript. The Android app is live on Google Play, and the iPhone version is the next big step. About YesTonite YesTonite is a dating app for people who want to meet the same evening. On most dating apps you swipe,…",
+   "score": 55,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "mobile app",
+    "mobile apps",
+    "react native"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mobile app, mobile apps, react native",
+    "Contract",
     "Open to UTC+8",
     "Salary not stated"
    ]
@@ -6651,8 +6693,8 @@
    "title": "Sr. \"Rock Star\" Web Developer For U.S. Digital Marketing Agency",
    "company": "Gloss",
    "url": "https://himalayas.app/companies/gloss/jobs/sr-rock-star-web-developer-for-u-s-digital-marketing-agency",
-   "posted_at": "2026-12-26T11:37:32Z",
-   "expires_at": "2027-02-24T11:37:32Z",
+   "posted_at": "2026-12-28T03:27:12Z",
+   "expires_at": "2027-02-26T03:27:12Z",
    "location": "Philippines",
    "tags": [
     "Web Developer",
@@ -9010,6 +9052,45 @@
    ]
   },
   {
+   "id": "a0d68a7d8733d023",
+   "source": "jobicy",
+   "title": "Staff Machine Learning Engineer, Recommendation Systems - Quora",
+   "company": "Quora",
+   "url": "https://jobicy.com/jobs/172376-staff-machine-learning-engineer-recommendation-systems-quora-2",
+   "posted_at": "2026-12-28T04:57:28Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "Canada, Ireland, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 211200,
+    "max": 303500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "[ Quora is a privately held, \"remote-first\" company . This position can be performed remotely from multiple countries around the world. Please visit careers.quora.com/eligible-countries for details regarding employment eligibility by country.] About Quora: Quora’s mission is to…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 1127984,
+    "max": 1620943
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, ai agents",
+    "Work hours not stated",
+    "About PHP 1,127,984 to 1,620,943 a month"
+   ]
+  },
+  {
    "id": "c30cb61ba689c1ec",
    "source": "jobicy",
    "title": "Safety Engineer (Backend Leaning)",
@@ -9968,6 +10049,36 @@
    "reasons": [
     "Tech role",
     "Matches your stack: vue",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "f6b88031f6590b58",
+   "source": "arbeitnow",
+   "title": "Full-Stack Engineer - Ads Engine",
+   "company": "ElevenLabs",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-ads-engine-267944",
+   "posted_at": "2026-12-28T18:40:14Z",
+   "expires_at": null,
+   "location": "Remote",
+   "tags": [
+    "Engineering & Product"
+   ],
+   "salary": null,
+   "excerpt": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -10955,6 +11066,48 @@
    ]
   },
   {
+   "id": "cffbe8f5ee2e525f",
+   "source": "jobicy",
+   "title": "Machine Learning Engineer L3",
+   "company": "Twilio",
+   "url": "https://jobicy.com/jobs/172492-machine-learning-engineer-l3",
+   "posted_at": "2026-12-28T13:21:47Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 159120,
+    "max": 234000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to…",
+   "score": 9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 849833,
+    "max": 1249755
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, claude, postgresql",
+    "Only open to: USA",
+    "About PHP 849,833 to 1,249,755 a month"
+   ]
+  },
+  {
    "id": "a5d15c18328e6e92",
    "source": "remoteok",
    "title": "Staff Software Engineer, Full Stack",
@@ -11172,6 +11325,38 @@
     "Matches your stack: llm, llms, rag, ai assistant",
     "Says \"U.S. Citizenship\"",
     "About PHP 811,807 to 1,506,115 a month"
+   ]
+  },
+  {
+   "id": "5c1deb15193d6c41",
+   "source": "jobicy",
+   "title": "Staff Software Engineer - Web",
+   "company": "Renewed Vision",
+   "url": "https://jobicy.com/jobs/172479-staff-software-engineer-web",
+   "posted_at": "2026-12-28T13:17:14Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Renewed Vision For more than 25 years, Renewed Vision has built software that powers live experiences around the world. Our products, including ProPresenter, are used in worship services, broadcasts, corporate events, and sports venues. We're a mostly remote company with…",
+   "score": 7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, mysql",
+    "Only open to: USA",
+    "Salary not stated"
    ]
   },
   {
@@ -12865,6 +13050,46 @@
    ]
   },
   {
+   "id": "43088cfbb67feb1b",
+   "source": "jobicy",
+   "title": "Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)",
+   "company": "Life360",
+   "url": "https://jobicy.com/jobs/172506-senior-software-engineer-ii-mobile-revenue-experiences-ai-native",
+   "posted_at": "2026-12-28T15:32:57Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 118500,
+    "max": 216500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location…",
+   "score": -1,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude",
+    "mobile app"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 632889,
+    "max": 1156290
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude, mobile app",
+    "Only open to: Canada, USA",
+    "About PHP 632,889 to 1,156,290 a month"
+   ]
+  },
+  {
    "id": "3ecae44b77a77d2b",
    "source": "jobicy",
    "title": "Mid-level Backend Software Engineer | Professional Services",
@@ -13063,6 +13288,47 @@
    ]
   },
   {
+   "id": "50a25372bcb57eec",
+   "source": "jobicy",
+   "title": "Senior Software Engineer II",
+   "company": "Boulevard",
+   "url": "https://jobicy.com/jobs/172434-senior-software-engineer-ii",
+   "posted_at": "2026-12-28T08:52:31Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 163600,
+    "max": 230000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who is Boulevard ? Boulevard provides the first and only client experience platform for appointment-based, self-care businesses. We empower our customers to give their clients more of the magical moments that matter most. Before launching in 2016, our founders spent months…",
+   "score": -2,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "mobile app",
+    "react native",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 873760,
+    "max": 1228392
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, mobile app, react native, postgresql",
+    "Only open to: USA",
+    "About PHP 873,760 to 1,228,392 a month"
+   ]
+  },
+  {
    "id": "91cf946f6af132e6",
    "source": "jobicy",
    "title": "Contract Staff Software Engineer – Bug Burndown, Firefox",
@@ -13166,6 +13432,85 @@
     "Contract",
     "Only open to: UK",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "42cb991a8e1ef207",
+   "source": "jobicy",
+   "title": "Architect, Software Engineering",
+   "company": "Twilio",
+   "url": "https://jobicy.com/jobs/172427-architect-software-engineering",
+   "posted_at": "2026-12-28T08:51:56Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 233120,
+    "max": 308520,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1245055,
+    "max": 1647754
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agents",
+    "Only open to: USA",
+    "About PHP 1,245,055 to 1,647,754 a month"
+   ]
+  },
+  {
+   "id": "21c7c3996fd03666",
+   "source": "jobicy",
+   "title": "Principal Software Engineer I",
+   "company": "Model N",
+   "url": "https://jobicy.com/jobs/172400-principal-software-engineer-i",
+   "posted_at": "2026-12-28T06:51:25Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 135000,
+    "max": 177000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Build What Matters at Model N At Model N, we help life sciences companies solve complex revenue challenges so they can operate smarter and bring important innovations to market faster. We are looking for people who value practical problem-solving, cross-functional collaboration,…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 721012,
+    "max": 945328
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude, postgresql",
+    "Only open to: USA",
+    "About PHP 721,012 to 945,328 a month"
    ]
   },
   {
@@ -14087,6 +14432,123 @@
     "Matches your stack: llms, web development, postgresql",
     "Only open to: USA",
     "About PHP 749,853 to 937,316 a month"
+   ]
+  },
+  {
+   "id": "68bdbf6377cc5bdb",
+   "source": "jobicy",
+   "title": "Email Developer & QA Specialist",
+   "company": "Imprint",
+   "url": "https://jobicy.com/jobs/172920-email-developer-qa-specialist",
+   "posted_at": "2026-12-29T00:17:13Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 180000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who We Are Imprint is on a mission to make every customer a regular. You know how it feels when you walk into your favorite coffee shop and they know your name and start prepping your usual? Imprint makes it possible for the largest brands to create that experience at scale. We…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 801125,
+    "max": 961350
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, claude",
+    "Only open to: USA",
+    "About PHP 801,125 to 961,350 a month"
+   ]
+  },
+  {
+   "id": "9cc706378b7ebe23",
+   "source": "jobicy",
+   "title": "Staff Software Engineer – Web",
+   "company": "A Place For Mom",
+   "url": "https://jobicy.com/jobs/172909-staff-software-engineer-web-2",
+   "posted_at": "2026-12-29T00:16:20Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 170000,
+    "max": 210000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "The Position We're looking for a talented Staff Software Engineer to lead the technical direction of our public web experiences—the front door of our business. Millions of families start their senior care search on our site, most of them arriving through organic search (SEO) and…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 907942,
+    "max": 1121575
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, claude",
+    "Only open to: USA",
+    "About PHP 907,942 to 1,121,575 a month"
+   ]
+  },
+  {
+   "id": "61db2f71f02cd23c",
+   "source": "jobicy",
+   "title": "Senior Software Engineer",
+   "company": "DataGrail",
+   "url": "https://jobicy.com/jobs/172315-senior-software-engineer-46",
+   "posted_at": "2026-12-28T00:02:35Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 175000,
+    "max": 205000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "The Opportunity: Data privacy has become one of the most strategic challenges facing modern enterprises — sitting at the intersection of AI governance, data operations, and customer trust. As companies adopt AI at scale, they need new ways to automate privacy and manage risk…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agent",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 934646,
+    "max": 1094871
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agent, claude",
+    "Only open to: USA",
+    "About PHP 934,646 to 1,094,871 a month"
    ]
   },
   {
@@ -15530,6 +15992,44 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "e778f15aea42250f",
+   "source": "jobicy",
+   "title": "Manager, Software Engineering",
+   "company": "Twilio",
+   "url": "https://jobicy.com/jobs/172493-manager-software-engineering-3",
+   "posted_at": "2026-12-28T13:21:48Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 192569,
+    "max": 229410,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who we are At Twilio , we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1028479,
+    "max": 1225241
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Only open to: USA",
+    "About PHP 1,028,479 to 1,225,241 a month"
    ]
   },
   {
@@ -17380,6 +17880,82 @@
     "Matches your stack: llm",
     "On-site or hybrid: NYC - hybrid",
     "About PHP 961,350 to 1,201,688 a month"
+   ]
+  },
+  {
+   "id": "428337f12da2eae4",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Product Engineering (Full Stack)",
+   "company": "ClassDojo",
+   "url": "https://jobicy.com/jobs/172355-senior-software-engineer-product-engineering-full-stack",
+   "posted_at": "2026-12-28T02:47:15Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 146000,
+    "max": 250000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "ClassDojo 's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 779762,
+    "max": 1335208
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe",
+    "Only open to: USA",
+    "About PHP 779,762 to 1,335,208 a month"
+   ]
+  },
+  {
+   "id": "57a2e6f9d6155841",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Developer Experience & AI Platform team",
+   "company": "ClassDojo",
+   "url": "https://jobicy.com/jobs/172347-senior-software-engineer-developer-experience-ai-platform-team-2",
+   "posted_at": "2026-12-28T02:46:42Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 146000,
+    "max": 250000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "ClassDojo 's goal is to give every child on Earth an education they love. We started by building a powerful network for communication. ClassDojo’s flagship app is the #1 communication app connecting K-12 teachers, children, and families globally. Teachers use it to share what’s…",
+   "score": -10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "stripe"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 779762,
+    "max": 1335208
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: stripe",
+    "Only open to: USA",
+    "About PHP 779,762 to 1,335,208 a month"
    ]
   },
   {
@@ -20759,6 +21335,36 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "fe004a3a0a3e60a0",
+   "source": "jobicy",
+   "title": "Senior Frontend Software Engineer | Fraud Services",
+   "company": "Wellhub",
+   "url": "https://jobicy.com/jobs/172853-senior-frontend-software-engineer-fraud-services",
+   "posted_at": "2026-12-28T21:51:23Z",
+   "expires_at": "2027-01-27T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we're revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners for fitness, mindfulness, therapy, nutrition, and sleep—all in one simple…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Part-time",
+    "Only open to: Brazil",
+    "Salary not stated"
    ]
   },
   {
