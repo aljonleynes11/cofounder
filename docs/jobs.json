@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-29T04:04:08Z",
+ "generated_at": "2026-12-30T02:20:02Z",
  "sources": [
   {
    "name": "himalayas",
    "label": "Himalayas",
    "homepage": "https://himalayas.app",
    "ok": true,
-   "fetched": 142,
-   "kept": 161,
+   "fetched": 141,
+   "kept": 162,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 289,
+   "kept": 310,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 22,
+   "kept": 23,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 21,
+   "fetched": 14,
    "kept": 39,
    "error": null
   },
@@ -199,8 +199,8 @@
    "title": "Industry CTO - Financial Services",
    "company": "Salesforce",
    "url": "https://himalayas.app/companies/salesforce/jobs/industry-cto-financial-services",
-   "posted_at": "2026-11-19T17:00:39Z",
-   "expires_at": "2026-12-29T21:13:30Z",
+   "posted_at": "2026-12-29T21:43:15Z",
+   "expires_at": "2027-02-27T21:43:15Z",
    "location": "Philippines",
    "tags": [
     "Chief Technology Officer",
@@ -5128,6 +5128,41 @@
    ]
   },
   {
+   "id": "ff43af688852f9c8",
+   "source": "jobicy",
+   "title": "AI Engineer (Remote - Contractor)",
+   "company": "Masabi",
+   "url": "https://jobicy.com/jobs/172997-ai-engineer-remote-contractor-2",
+   "posted_at": "2026-12-29T05:17:58Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Romania",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Us_ // At Masabi , we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket…",
+   "score": 45,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, ai agents",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "e2a0a69cb4168280",
    "source": "govasti",
    "title": "Mobile Developer (Project Technical Specialist I)",
@@ -5390,6 +5425,42 @@
     "Matches your stack: claude",
     "Part-time",
     "Open to UTC+8",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "cdc24af7fc2e560e",
+   "source": "jobicy",
+   "title": "Fullstack Python Developer - freelance",
+   "company": "Lingaro",
+   "url": "https://jobicy.com/jobs/173201-fullstack-python-developer-freelance",
+   "posted_at": "2026-12-29T18:12:30Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Growth through diversity, equity, and inclusion. As an ethical business, we do what is right — including ensuring equal opportunities and fostering a safe, respectful workplace for each of us. We believe diversity fuels both personal and business growth. We're committed to…",
+   "score": 43,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract",
+    "freelance"
+   ],
+   "stack": [
+    "llms",
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms, rag, ai agents",
+    "Contract, freelance",
+    "Work hours not stated",
     "Salary not stated"
    ]
   },
@@ -7288,6 +7359,44 @@
     "Contract",
     "Work hours not stated",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "fcec4e9a9240e4a0",
+   "source": "jobicy",
+   "title": "Senior/Staff Software Engineer, Data Pipeline",
+   "company": "Bloomreach",
+   "url": "https://jobicy.com/jobs/173109-senior-staff-software-engineer-data-pipeline-2",
+   "posted_at": "2026-12-29T12:07:38Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Europe",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 39700,
+    "max": 49500,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Bloomreach is building the world’s premier agentic platform for personalization .We’re revolutionizing how businesses connect with their customers, building and deploying AI agents to personalize the entire customer journey. We're taking autonomous search mainstream, making…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 228871,
+    "max": 285368
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Location: Europe",
+    "About PHP 228,871 to 285,368 a month"
    ]
   },
   {
@@ -9589,6 +9698,81 @@
    ]
   },
   {
+   "id": "976269ca1202b181",
+   "source": "jobicy",
+   "title": "Senior Software Engineer - Search Infrastructure",
+   "company": "Algolia",
+   "url": "https://jobicy.com/jobs/173040-senior-software-engineer-search-infrastructure-2",
+   "posted_at": "2026-12-29T07:41:35Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "France",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 67500,
+    "max": 94000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Algolia is the retrieval intelligence layer that turns intent into trusted, decision-grade outcomes. Powering more than 1.7 trillion queries a year for over 18,000 customers with millisecond latency and 99.999% reliability, we are the recognized leader for Search and Product…",
+   "score": 25,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "mobile apps"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 389138,
+    "max": 541910
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, mobile apps",
+    "Work hours not stated",
+    "About PHP 389,138 to 541,910 a month"
+   ]
+  },
+  {
+   "id": "cbb19a19226389d5",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+   "company": "Affirm",
+   "url": "https://jobicy.com/jobs/172942-senior-software-engineer-fullstack-international-accelerator",
+   "posted_at": "2026-12-29T01:21:08Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 308000,
+    "max": 428000,
+    "currency": "PLN",
+    "period": "yearly"
+   },
+   "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The International Accelerator Engineering team is growing, and we're looking for a Senior Software…",
+   "score": 25,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "mysql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, mysql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "eebd5b5102cefd8b",
    "source": "jobicy",
    "title": "Senior Forward Deployed Engineer — Full Stack & AI",
@@ -9910,6 +10094,83 @@
     "Matches your stack: n8n, php, workflow automation, llm, ai agent, ai agents",
     "Says \"overlap with US\"",
     "About PHP 100,000 to 120,000 a month"
+   ]
+  },
+  {
+   "id": "eede978386dda5a7",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Back-end, (Fraud)",
+   "company": "Affirm",
+   "url": "https://jobicy.com/jobs/172936-senior-software-engineer-back-end-fraud",
+   "posted_at": "2026-12-29T01:20:25Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Spain",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 86000,
+    "max": 122000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Fraud Engineering organization builds the foundational and tactical software that enables…",
+   "score": 23,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "mysql",
+    "postgresql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 495790,
+    "max": 703330
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, mysql, postgresql",
+    "Work hours not stated",
+    "About PHP 495,790 to 703,330 a month"
+   ]
+  },
+  {
+   "id": "c6567644a5a5d735",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Back-end (Fraud)",
+   "company": "Affirm",
+   "url": "https://jobicy.com/jobs/172934-senior-software-engineer-back-end-fraud-2",
+   "posted_at": "2026-12-29T01:20:23Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Poland",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 308000,
+    "max": 428000,
+    "currency": "PLN",
+    "period": "yearly"
+   },
+   "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. The Fraud Engineering organization builds the foundational and tactical software that enables…",
+   "score": 23,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "claude",
+    "mysql",
+    "postgresql"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: claude, mysql, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
    ]
   },
   {
@@ -10646,6 +10907,41 @@
    ]
   },
   {
+   "id": "8d9f5dbe027fdc34",
+   "source": "jobicy",
+   "title": "AI Engineer (FTC)",
+   "company": "Masabi",
+   "url": "https://jobicy.com/jobs/172992-ai-engineer-ftc-2",
+   "posted_at": "2026-12-29T05:17:29Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Us_ // At Masabi , we’re driving the fare payment revolution, powering the journeys of millions all over the world. We build fare collection platforms that allow riders to seamlessly buy and present tickets for public transport either on their mobile phones, from a ticket…",
+   "score": 15,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "llm",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, llm, ai agents",
+    "Contract",
+    "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "fddefa7ca319c208",
    "source": "jobicy",
    "title": "Senior Software Engineer, Backend (AI Agent Runtime)",
@@ -11024,6 +11320,47 @@
     "Matches your stack: laravel, php, claude, mysql",
     "Only open to: Canada",
     "About PHP 278,750 to 297,333 a month"
+   ]
+  },
+  {
+   "id": "ab97b67e879446c4",
+   "source": "jobicy",
+   "title": "Full Stack Software Engineer",
+   "company": "BetterHelp",
+   "url": "https://jobicy.com/jobs/173216-full-stack-software-engineer",
+   "posted_at": "2026-12-29T19:05:49Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 110000,
+    "max": 160000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who are we and why should you join us? BetterHelp is on a mission to champion the well-being in all of us and make mental healthcare more accessible to everyone. Founded in 2013, we are now the world’s largest online therapy service, providing affordable and convenient therapy…",
+   "score": 10,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "mysql",
+    "web development"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 587492,
+    "max": 854533
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, web development, mysql",
+    "Says \"authorized to work in the United States\"",
+    "About PHP 587,492 to 854,533 a month"
    ]
   },
   {
@@ -11555,6 +11892,39 @@
     "Matches your stack: php, llm, rag, postgresql",
     "Only open to: LATAM, Canada, USA",
     "About PHP 747,717 to 961,350 a month"
+   ]
+  },
+  {
+   "id": "95dde87a89ce4db0",
+   "source": "remoteok",
+   "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+   "company": "PDI Technologies",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+   "posted_at": "2026-12-28T12:40:21Z",
+   "expires_at": null,
+   "location": "US Only",
+   "tags": [
+    "programming"
+   ],
+   "salary": null,
+   "excerpt": "At PDI Technologies, we empower some of the world's leading convenience retail and petroleum brands with cutting-edge technology solutions that drive growth and operational efficiency. By “Connecting Convenience” across the globe, we empower businesses to increase productivity,…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "rag",
+    "ai agents",
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: rag, ai agents, openai, claude",
+    "Says \"US Only\"",
+    "Salary not stated"
    ]
   },
   {
@@ -13435,6 +13805,38 @@
    ]
   },
   {
+   "id": "19710ea51e3aba64",
+   "source": "jobicy",
+   "title": "Sr. Product Engineer, Internal Tools - LATAM",
+   "company": "Luxury Presence",
+   "url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
+   "posted_at": "2026-12-29T22:26:37Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "LATAM",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including over 30% of the WSJ…",
+   "score": -3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "claude",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, claude, postgresql",
+    "Only open to: LATAM",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "42cb991a8e1ef207",
    "source": "jobicy",
    "title": "Architect, Software Engineering",
@@ -15107,6 +15509,44 @@
    ]
   },
   {
+   "id": "a388c6aa42928058",
+   "source": "jobicy",
+   "title": "Software Engineer II, Full stack (Open Banking)",
+   "company": "Affirm",
+   "url": "https://jobicy.com/jobs/173141-software-engineer-ii-full-stack-open-banking",
+   "posted_at": "2026-12-29T14:18:16Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 98000,
+    "max": 138000,
+    "currency": "GBP",
+    "period": "yearly"
+   },
+   "excerpt": "At Affirm , we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power Affirm’s mission. We take…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 676445,
+    "max": 952545
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue",
+    "Only open to: UK",
+    "About PHP 676,445 to 952,545 a month"
+   ]
+  },
+  {
    "id": "90ab83badcff5379",
    "source": "jobicy",
    "title": "Principal Agentic Engineer, AI Ecosystem",
@@ -15880,6 +16320,45 @@
    ]
   },
   {
+   "id": "0ebb11c493b53c86",
+   "source": "jobicy",
+   "title": "Staff Software Developer",
+   "company": "Neo Financial",
+   "url": "https://jobicy.com/jobs/173213-staff-software-developer",
+   "posted_at": "2026-12-29T19:05:45Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": null,
+    "max": 250000,
+    "currency": "CAD",
+    "period": "yearly"
+   },
+   "excerpt": "At Neo, we stand for the 99% of Canadians—more than 30 million people who deserve reliable access to fair credit and real financial progress. Life at a high-velocity, AI-enabled fintech isn’t for everyone. We move with urgency, sweat the small edges, and build as owners rather…",
+   "score": -8,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "mobile apps",
+    "react native"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": null,
+    "max": 929167
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: mobile apps, react native",
+    "Only open to: Canada",
+    "About PHP 929,167 a month"
+   ]
+  },
+  {
    "id": "fa0112e748fb7b63",
    "source": "jobicy",
    "title": "Software Engineering Manager, Mobile Products",
@@ -15992,6 +16471,44 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "c203d43ab02ea22d",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, AI-Native Systems",
+   "company": "Wheel",
+   "url": "https://jobicy.com/jobs/173274-staff-software-engineer-ai-native-systems",
+   "posted_at": "2026-12-29T23:06:02Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 185725,
+    "max": 264500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Staff Software Engineer, AI-Native Systems Location: Remote (US) We are Virtual care only works if the infrastructure behind it does. Wheel builds that infrastructure: the systems that let telehealth run at scale for the patients, clinicians, and companies that depend on it.…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llms"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 991926,
+    "max": 1412650
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llms",
+    "Only open to: USA",
+    "About PHP 991,926 to 1,412,650 a month"
    ]
   },
   {
@@ -19466,6 +19983,39 @@
    ]
   },
   {
+   "id": "5840d383c583e7a5",
+   "source": "jobicy",
+   "title": "AI Champion",
+   "company": "Teramind",
+   "url": "https://jobicy.com/jobs/173172-ai-champion",
+   "posted_at": "2026-12-29T16:50:27Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Bulgaria",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Teramind gives organizations real time visibility into digital activity so they can stop insider threats, protect data, and govern AI use. We’re looking for an AI Engineer to help shape how AI powers our platform. You’ll turn emerging AI capabilities into reliable features our…",
+   "score": 37,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "rag",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: rag, ai agents",
+    "Contract",
+    "Says \"remote, global\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f7110c4dc4a74e76",
    "source": "wwr",
    "title": "Part Time: Growth & Marketing Manager",
@@ -20596,6 +21146,36 @@
    ]
   },
   {
+   "id": "214e77c6a90fde96",
+   "source": "jobicy",
+   "title": "C++ Developer",
+   "company": "Teramind",
+   "url": "https://jobicy.com/jobs/173174-c-developer",
+   "posted_at": "2026-12-29T16:50:49Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Romania",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Responsibilities • Implement high-quality software security and data protection solutions • Research and suggest the best way to implement business requirements • Identify improvements in existing architecture and legacy code to continuously refine and evolve the product •…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "82d419c5609ac062",
    "source": "arbeitnow",
    "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
@@ -21028,6 +21608,46 @@
    ]
   },
   {
+   "id": "5e07fed176988923",
+   "source": "himalayas",
+   "title": "Security Engineer",
+   "company": "WRS Health",
+   "url": "https://himalayas.app/companies/wrs-health/jobs/security-engineer-8197240775",
+   "posted_at": "2026-12-29T14:57:07Z",
+   "expires_at": "2027-02-27T14:57:06Z",
+   "location": "Philippines",
+   "tags": [
+    "Security Engineer",
+    "Application Security Engineer",
+    "Cloud Security Engineer",
+    "Product Security Engineer"
+   ],
+   "salary": null,
+   "excerpt": "About WRS Health WRS Health builds an Electronic Health Records (EHR) system that medical practices rely on every day to care for patients. Our platform runs on Linux servers in AWS with a PHP application stack, and it holds some of the most sensitive data there is: protected…",
+   "score": 18,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "php",
+    "llm",
+    "llms",
+    "rag",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: php, llm, llms, rag, ai agent, ai agents",
+    "Contract",
+    "Says \"US business hours\"",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "3095795701b4007c",
    "source": "jobicy",
    "title": "Member of Technical Staff",
@@ -21335,6 +21955,218 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "957828471d8d8d54",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer, Compliance Engineering",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/173285-senior-backend-engineer-compliance-engineering",
+   "posted_at": "2026-12-29T23:06:43Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190800,
+    "max": 267100,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1019031,
+    "max": 1426537
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 1,019,031 to 1,426,537 a month"
+   ]
+  },
+  {
+   "id": "69de8a4a6b3c4e60",
+   "source": "jobicy",
+   "title": "Senior Android Software Engineer, Consumer Engineering",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/173284-senior-android-software-engineer-consumer-engineering",
+   "posted_at": "2026-12-29T23:06:41Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190800,
+    "max": 267100,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1019031,
+    "max": 1426537
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 1,019,031 to 1,426,537 a month"
+   ]
+  },
+  {
+   "id": "6ca81b40dceba118",
+   "source": "jobicy",
+   "title": "Senior Android Engineer, Android Platform",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/173283-senior-android-engineer-android-platform",
+   "posted_at": "2026-12-29T23:06:40Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 190800,
+    "max": 267100,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1019031,
+    "max": 1426537
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 1,019,031 to 1,426,537 a month"
+   ]
+  },
+  {
+   "id": "fa26df79a0da185f",
+   "source": "jobicy",
+   "title": "Frontend Engineer, Ads",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/173277-frontend-engineer-ads-2",
+   "posted_at": "2026-12-29T23:06:05Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 164200,
+    "max": 229900,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 876965,
+    "max": 1227858
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: USA",
+    "About PHP 876,965 to 1,227,858 a month"
+   ]
+  },
+  {
+   "id": "34e4f0ab683508dd",
+   "source": "jobicy",
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)",
+   "company": "Truelogic",
+   "url": "https://jobicy.com/jobs/173068-senior-back-end-engineer-net-azure-creative-media-social-mexico-2",
+   "posted_at": "2026-12-29T09:37:23Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Mexico",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: Mexico",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "5fc04954eb5412a4",
+   "source": "jobicy",
+   "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)",
+   "company": "Truelogic",
+   "url": "https://jobicy.com/jobs/173066-senior-back-end-engineer-net-azure-creative-media-social-brazil-2",
+   "posted_at": "2026-12-29T09:37:19Z",
+   "expires_at": "2027-01-28T23:59:59Z",
+   "location": "Brazil",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: Brazil",
+    "Salary not stated"
    ]
   },
   {
