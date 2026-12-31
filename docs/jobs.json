@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:20:02Z",
+ "generated_at": "2026-12-31T02:01:27Z",
  "sources": [
   {
    "name": "himalayas",
@@ -7,7 +7,7 @@
    "homepage": "https://himalayas.app",
    "ok": true,
    "fetched": 141,
-   "kept": 162,
+   "kept": 163,
    "error": null
   },
   {
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 310,
+   "kept": 335,
    "error": null
   },
   {
@@ -43,7 +43,7 @@
    "homepage": "https://remoteok.com",
    "ok": true,
    "fetched": 100,
-   "kept": 23,
+   "kept": 24,
    "error": null
   },
   {
@@ -60,8 +60,8 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 14,
-   "kept": 39,
+   "fetched": 31,
+   "kept": 42,
    "error": null
   },
   {
@@ -78,12 +78,59 @@
    "label": "DOST-ASTI careers",
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
-   "fetched": 113,
+   "fetched": 114,
    "kept": 1,
    "error": null
   }
  ],
  "jobs": [
+  {
+   "id": "3a2d7a73d6ef49f9",
+   "source": "remoteok",
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "posted_at": "2026-12-29T16:01:06Z",
+   "expires_at": null,
+   "location": "",
+   "tags": [
+    "dev",
+    "design",
+    "saas",
+    "react",
+    "redis",
+    "hr",
+    "sys admin",
+    "infosec"
+   ],
+   "salary": {
+    "min": 150000,
+    "max": 200000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews, meetings and a…",
+   "score": 81,
+   "tier": 1,
+   "role_type": "founding",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 801125,
+    "max": 1068167
+   },
+   "reasons": [
+    "Founding or cofounder role",
+    "Matches your stack: llm, ai agents, claude",
+    "Says \"flexible hours\"",
+    "About PHP 801,125 to 1,068,167 a month"
+   ]
+  },
   {
    "id": "4a1d8f8fd7c20efe",
    "source": "himalayas",
@@ -1179,6 +1226,96 @@
    ]
   },
   {
+   "id": "0e9e3a5364905306",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Italy)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173315-llm-engineer-post-training-remote-italy-2",
+   "posted_at": "2026-12-30T02:17:39Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Italy, Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 75,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Contract",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "5b176b15a9915a3e",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Spain)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173311-llm-engineer-post-training-remote-spain-2",
+   "posted_at": "2026-12-30T02:16:57Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Spain",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 75,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Contract",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
    "id": "1a3bc913b235ab14",
    "source": "jobicy",
    "title": "LLM Engineer — Post-Training (Remote - Czech Republic)",
@@ -2074,6 +2211,258 @@
     "Matches your stack: n8n, workflow automation, llm, lead capture, claude, web development",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "2a92982dc6666708",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - UK)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173345-llm-engineer-post-training-remote-uk-2",
+   "posted_at": "2026-12-30T04:20:52Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Portugal, UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "a95b9047a86a7320",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Netherlands)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173319-llm-engineer-post-training-remote-netherlands-2",
+   "posted_at": "2026-12-30T02:20:24Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Netherlands, Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "0bd508a8cc9de381",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Poland)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173318-llm-engineer-post-training-remote-poland-2",
+   "posted_at": "2026-12-30T02:18:02Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Poland, Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "79d82d44148a71c0",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Germany)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173317-llm-engineer-post-training-remote-germany-2",
+   "posted_at": "2026-12-30T02:18:00Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Germany, Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "f2bdf43d5bfc4e6f",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - France)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173316-llm-engineer-post-training-remote-france-2",
+   "posted_at": "2026-12-30T02:17:41Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "France, Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
+   ]
+  },
+  {
+   "id": "d04644b1879169f7",
+   "source": "jobicy",
+   "title": "LLM Engineer — Post-Training (Remote - Portugal)",
+   "company": "EverAI",
+   "url": "https://jobicy.com/jobs/173314-llm-engineer-post-training-remote-portugal-2",
+   "posted_at": "2026-12-30T02:17:21Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Portugal",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 75000,
+    "max": 125000,
+    "currency": "EUR",
+    "period": "yearly"
+   },
+   "excerpt": "Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60…",
+   "score": 65,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "claude",
+    "ai chatbot",
+    "chatbot"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 432375,
+    "max": 720625
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai chatbot, llm, llms, chatbot, claude",
+    "Says \"Work From Anywhere\"",
+    "About PHP 432,375 to 720,625 a month"
    ]
   },
   {
@@ -5577,6 +5966,36 @@
    ]
   },
   {
+   "id": "ddd325486b567b50",
+   "source": "jobicy",
+   "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+   "company": "Nebius",
+   "url": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization",
+   "posted_at": "2026-12-30T12:36:03Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Europe, Israel",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of…",
+   "score": 42,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Location: Europe, Israel",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "97da94a60a39b06f",
    "source": "jobicy",
    "title": "Senior Software Engineer (AI Tooling Platform)",
@@ -7358,6 +7777,36 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "89ec7ddaade2e17d",
+   "source": "jobicy",
+   "title": "Senior Software Engineer (Agentic Search) – Web Rendering (Chromium)",
+   "company": "Nebius",
+   "url": "https://jobicy.com/jobs/173522-senior-software-engineer-agentic-search-web-rendering-chromium",
+   "posted_at": "2026-12-30T17:11:38Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Europe, Israel",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Nebius : Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Location: Europe, Israel",
     "Salary not stated"
    ]
   },
@@ -9156,6 +9605,70 @@
    "reasons": [
     "Tech role",
     "Matches your stack: ai agents, stripe, postgresql",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "7151b7c5cbec6110",
+   "source": "arbeitnow",
+   "title": "Forward Deployed AI Engineer (m/w/d)",
+   "company": "ANGEHEUERT GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-forward-deployed-ai-engineer-koln-288044",
+   "posted_at": "2026-12-31T00:31:33Z",
+   "expires_at": null,
+   "location": "Homeoffice",
+   "tags": [
+    "IT",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer Expertise und Freude an…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "68848ca9a2d8ccec",
+   "source": "arbeitnow",
+   "title": "Forward Deployed AI Engineer (m/w/d)",
+   "company": "ANGEHEUERT GmbH Personalberatung",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+   "posted_at": "2026-12-30T10:30:56Z",
+   "expires_at": null,
+   "location": "Berlin",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ],
+   "salary": null,
+   "excerpt": "Du möchtest als Forward Deployed AI Engineer künstliche Intelligenz nicht nur technisch implementieren, sondern ihren konkreten Mehrwert im Unternehmensalltag sichtbar machen? Du verbindest deine Begeisterung für moderne KI-Technologien mit technischer Expertise und Freude an…",
+   "score": 27,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -11123,6 +11636,40 @@
    ]
   },
   {
+   "id": "43ce6f05cd70b558",
+   "source": "jobicy",
+   "title": "Software Engineer, Automation and Integrations (Legal Technology)",
+   "company": "BetterUp",
+   "url": "https://jobicy.com/jobs/173455-software-engineer-automation-and-integrations-legal-technology",
+   "posted_at": "2026-12-30T11:16:14Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About BetterUp Let’s face it, a company whose mission is human transformation better have some fresh thinking about the employer/employee relationship. We do. We can’t cram it all in here, but you’ll start noticing it from the first interview. Even our candidate experience is…",
+   "score": 13,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "firebase",
+    "llm",
+    "rag",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: firebase, llm, rag, ai agents, claude",
+    "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "240e257294171a9a",
    "source": "jobicy",
    "title": "AI Engineer",
@@ -11244,6 +11791,40 @@
     "Tech role",
     "Matches your stack: llm, llms, ai agents, openai, claude, postgresql",
     "Says \"U.S. citizenship\"",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "1a6e0f3e5f32b4b0",
+   "source": "jobicy",
+   "title": "Senior Software Engineer",
+   "company": "Cyware",
+   "url": "https://jobicy.com/jobs/173568-senior-software-engineer-2",
+   "posted_at": "2026-12-30T19:51:00Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Job Title: Senior Software Engineer Location: USA (Remote or Regional Office) Reports To: Senior VP of Engineering About Cyware : Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management…",
+   "score": 11,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agents",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai agents, postgresql",
+    "Says \"U.S. Citizenship\"",
     "Salary not stated"
    ]
   },
@@ -11895,6 +12476,52 @@
    ]
   },
   {
+   "id": "4e2f6e55ed855f36",
+   "source": "himalayas",
+   "title": "Full-Stack Software Engineer (TypeScript, React & Automation)",
+   "company": "Luudo LLC",
+   "url": "https://himalayas.app/companies/luudo-llc/jobs/full-stack-software-engineer-typescript-react-automation",
+   "posted_at": "2026-12-30T23:06:37Z",
+   "expires_at": "2027-01-29T06:07:59Z",
+   "location": "Worldwide",
+   "tags": [
+    "Full Stack Engineer (Node.Js TypeScript)",
+    "Full Stack Developer (Node.Js TypeScript)",
+    "Full Stack Engineer React Node.Js",
+    "Software Engineer",
+    "Full Stack Engineer",
+    "Full Stack Developer"
+   ],
+   "salary": {
+    "min": 15,
+    "max": 20,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Remote • 20 hours per week • USD $15–$20 per hour • One-month paid trial Luudo builds software and manages websites for small businesses. Work directly with our founder, a software engineer. For example, if a contractor is missing quote requests, you might trace the issue, fix…",
+   "score": 5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [
+    "n8n"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 153816,
+    "max": 205088
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: n8n",
+    "Part-time",
+    "Says \"Eastern business hours\"",
+    "About PHP 153,816 to 205,088 a month"
+   ]
+  },
+  {
    "id": "95dde87a89ce4db0",
    "source": "remoteok",
    "title": "Senior Director of Engineering, Security Solutions (AI-First)",
@@ -12271,6 +12898,126 @@
     "Contract",
     "Says \"EST Work Hours\"",
     "About PHP 854,533 to 939,987 a month"
+   ]
+  },
+  {
+   "id": "ab7e4607440fa1e9",
+   "source": "jobicy",
+   "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/173482-sr-software-engineer-ii-ai-experience-remote-eligible",
+   "posted_at": "2026-12-30T13:21:40Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 175000,
+    "max": 245000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 934646,
+    "max": 1308504
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agent, ai agents",
+    "Only open to: USA",
+    "About PHP 934,646 to 1,308,504 a month"
+   ]
+  },
+  {
+   "id": "dc64ab4d365394da",
+   "source": "jobicy",
+   "title": "Sr. Software Engineer I, Agent Engineering (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/173476-sr-software-engineer-i-agent-engineering-remote-eligible",
+   "posted_at": "2026-12-30T13:21:32Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 145000,
+    "max": 210000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 774421,
+    "max": 1121575
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agent, ai agents",
+    "Only open to: USA",
+    "About PHP 774,421 to 1,121,575 a month"
+   ]
+  },
+  {
+   "id": "5c877275f71b2115",
+   "source": "jobicy",
+   "title": "Software Engineer II, AI Experience (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/173386-software-engineer-ii-ai-experience-remote-eligible",
+   "posted_at": "2026-12-30T07:16:37Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 125000,
+    "max": 175000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": 3,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 667604,
+    "max": 934646
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, ai agent, ai agents",
+    "Only open to: USA",
+    "About PHP 667,604 to 934,646 a month"
    ]
   },
   {
@@ -14837,6 +15584,45 @@
    ]
   },
   {
+   "id": "eea156145ba8fc56",
+   "source": "jobicy",
+   "title": "Senior Software Engineer, Back-End Focus",
+   "company": "Kin Insurance",
+   "url": "https://jobicy.com/jobs/173604-senior-software-engineer-back-end-focus",
+   "posted_at": "2026-12-30T21:51:53Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 122000,
+    "max": 153000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Quick Summary Build scalable Ruby and Typescript applications that power Kin’s insurance platform. Solve complex problems, mentor engineers, and ship high-impact features in a fast-moving environment. At this time, we are unable to sponsor employment visas for this role. Who we…",
+   "score": -5,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "vue",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 651582,
+    "max": 817148
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, postgresql",
+    "Only open to: USA",
+    "About PHP 651,582 to 817,148 a month"
+   ]
+  },
+  {
    "id": "68bdbf6377cc5bdb",
    "source": "jobicy",
    "title": "Email Developer & QA Specialist",
@@ -15506,6 +16292,45 @@
     "Matches your stack: stripe, claude",
     "Only open to: USA",
     "About PHP 1,014,758 to 1,228,392 a month"
+   ]
+  },
+  {
+   "id": "da6a4e96582ba395",
+   "source": "jobicy",
+   "title": "Staff Developer, Authentication Enablement",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/173308-staff-developer-authentication-enablement",
+   "posted_at": "2026-12-30T01:16:08Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 192000,
+    "max": 278000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents",
+    "mysql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 1025440,
+    "max": 1484752
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents, mysql",
+    "Only open to: Canada, USA",
+    "About PHP 1,025,440 to 1,484,752 a month"
    ]
   },
   {
@@ -16471,6 +17296,82 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "714412aa90c3e0fc",
+   "source": "jobicy",
+   "title": "Full Stack Engineer",
+   "company": "Roboflow",
+   "url": "https://jobicy.com/jobs/173536-full-stack-engineer-4",
+   "posted_at": "2026-12-30T17:22:02Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 165000,
+    "max": 195000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Who We Are Our mission is to make the world programmable. Sight is one of the key ways we understand the world, and soon this will be true for the software we use, too. We’re building the tools, community, and resources needed to make the world programmable with artificial…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "firebase"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 881238,
+    "max": 1041462
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: firebase",
+    "Only open to: USA",
+    "About PHP 881,238 to 1,041,462 a month"
+   ]
+  },
+  {
+   "id": "e5a1ffb226af9c6b",
+   "source": "jobicy",
+   "title": "Software Engineer I (Remote Eligible)",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/173391-software-engineer-i-remote-eligible-2",
+   "posted_at": "2026-12-30T07:16:42Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 107500,
+    "max": 147500,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 574140,
+    "max": 787773
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: USA",
+    "About PHP 574,140 to 787,773 a month"
    ]
   },
   {
@@ -18908,57 +19809,6 @@
    ]
   },
   {
-   "id": "2ff13a9d10984709",
-   "source": "himalayas",
-   "title": "AI Orchestrator (AI Product Builder)",
-   "company": "circuscompany",
-   "url": "https://himalayas.app/companies/circuscompany/jobs/ai-orchestrator-ai-product-builder",
-   "posted_at": "2026-11-30T22:13:38Z",
-   "expires_at": "2026-12-30T07:56:05Z",
-   "location": "Worldwide",
-   "tags": [
-    "AI Product Builder",
-    "AI Orchestration",
-    "AI Orchestration Engineer",
-    "AI Agent Orchestration",
-    "AI Builder",
-    "AI Process Orchestration",
-    "AI Solution Builder",
-    "AI Product Architect"
-   ],
-   "salary": {
-    "min": 37450,
-    "max": 112350,
-    "currency": "USD",
-    "period": "yearly"
-   },
-   "excerpt": "We accept applications by email only Applications submitted through the job board's own apply form are not reviewed. Please send the three documents listed under “What to submit” below, together in a single email, to . We hire year-round. Your résumé (Any format) Proof of skills…",
-   "score": 52,
-   "tier": 3,
-   "role_type": "other",
-   "employment": [
-    "contract"
-   ],
-   "stack": [
-    "ai agent",
-    "ai agents",
-    "ai automation",
-    "mobile apps",
-    "ai assistant"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 200014,
-    "max": 600043
-   },
-   "reasons": [
-    "Matches your stack: ai agent, ai agents, ai automation, ai assistant, mobile apps",
-    "Contract",
-    "Open to UTC+8",
-    "About PHP 200,014 to 600,043 a month"
-   ]
-  },
-  {
    "id": "53477b46bb60f481",
    "source": "himalayas",
    "title": "iOS Engineer - AI Model Evaluator",
@@ -19549,6 +20399,46 @@
     "Matches your stack: n8n, workflow automation, openai, claude",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "bac4d9c873b42668",
+   "source": "himalayas",
+   "title": "Full Stack Engineer - Fully Remote | Upto $130/hr",
+   "company": "Mercor",
+   "url": "https://himalayas.app/companies/mercor/jobs/full-stack-engineer-fully-remote-upto-130-hr",
+   "posted_at": "2026-12-30T02:33:12Z",
+   "expires_at": "2027-02-28T02:33:11Z",
+   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+   "tags": [
+    "Software Engineer",
+    "Full Stack Developer",
+    "Full Stack Engineer"
+   ],
+   "salary": {
+    "min": 80,
+    "max": 130,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Senior Software…",
+   "score": 40,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 820352,
+    "max": 1333072
+   },
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Open to UTC+8",
+    "About PHP 820,352 to 1,333,072 a month"
    ]
   },
   {
@@ -20468,6 +21358,105 @@
     "Matches your stack: n8n, ai automation, claude",
     "Open to UTC+8",
     "Salary not stated"
+   ]
+  },
+  {
+   "id": "fae0bb8ec82170c2",
+   "source": "arbeitnow",
+   "title": "App Testers wanted in Switzerland!",
+   "company": "Tester Work",
+   "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-59906",
+   "posted_at": "2026-12-30T09:51:53Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "QA Testing",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Tester Work provides access to exciting and rewarding project-based opportunities for freelancers. Learn new skills and earn money by testing world-class apps and websites. 🌎 For this specific project, we are looking for QA testers and tech enthusiasts in Switzerland! Having…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "playtest",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Play testing or game QA",
+    "Part-time",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "85eefd2c1eb33ea6",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Catalan (Spain)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173409-ads-quality-rater-catalan-spain-2",
+   "posted_at": "2026-12-30T08:21:13Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Spain",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "5b0ba21ec5339c25",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173407-ads-quality-rater-bulgarian-bulgaria",
+   "posted_at": "2026-12-30T08:21:09Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "Bulgaria",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 7,
+    "max": 7,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 71781,
+    "max": 71781
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 71,781 a month"
    ]
   },
   {
@@ -21801,6 +22790,47 @@
    ]
   },
   {
+   "id": "1ae561c5faa3f975",
+   "source": "jobicy",
+   "title": "Solutions Architect",
+   "company": "Smartsheet",
+   "url": "https://jobicy.com/jobs/173396-solutions-architect",
+   "posted_at": "2026-12-30T07:17:10Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 127500,
+    "max": 165000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights…",
+   "score": -2,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "ai agent",
+    "ai agents",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 680956,
+    "max": 881238
+   },
+   "reasons": [
+    "Matches your stack: llm, llms, ai agent, ai agents, claude",
+    "Only open to: USA",
+    "About PHP 680,956 to 881,238 a month"
+   ]
+  },
+  {
    "id": "fd453162488c1415",
    "source": "wwr",
    "title": "Senior Manager, Data Engineering",
@@ -21955,6 +22985,74 @@
     "Matches your stack: llm, rag, ai agents, openai, claude",
     "Only open to: USA",
     "About PHP 769,080 to 966,691 a month"
+   ]
+  },
+  {
+   "id": "dbc80776d4888fcb",
+   "source": "jobicy",
+   "title": "Contract Staff Software Engineer, Firefox",
+   "company": "Mozilla",
+   "url": "https://jobicy.com/jobs/173375-contract-staff-software-engineer-firefox-2",
+   "posted_at": "2026-12-30T06:42:40Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "The role You will help the Firefox DOM LWS team to implement tasks for Storage Encryption everywhere, helping to drive the in-progress project through to completion . Responsibilities Contributing to delivering Storage Encryption Everywhere in Gecko, which may include tasks such…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Contract",
+    "Only open to: UK",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "5e7e97114eebfd92",
+   "source": "jobicy",
+   "title": "Senior Backend Engineer",
+   "company": "Monzo",
+   "url": "https://jobicy.com/jobs/173348-senior-backend-engineer",
+   "posted_at": "2026-12-30T04:23:12Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "UK",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 105000,
+    "max": 135000,
+    "currency": "GBP",
+    "period": "yearly"
+   },
+   "excerpt": "🚀 We’re on a mission to make money work for everyone. We’re waving goodbye to the complicated and confusing ways of traditional banking. After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as personal and business bank…",
+   "score": -5,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "part-time"
+   ],
+   "stack": [],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 724762,
+    "max": 931838
+   },
+   "reasons": [
+    "Tech role",
+    "Part-time",
+    "Only open to: UK",
+    "About PHP 724,762 to 931,838 a month"
    ]
   },
   {
@@ -22656,6 +23754,45 @@
     "Matches your stack: n8n, llm, claude, mobile app",
     "Says \"CST Working Hours\"",
     "About PHP 70,499 a month"
+   ]
+  },
+  {
+   "id": "5ffdf51c1e1d1841",
+   "source": "jobicy",
+   "title": "Senior GTM Engineer",
+   "company": "Salesloft",
+   "url": "https://jobicy.com/jobs/173425-senior-gtm-engineer-2",
+   "posted_at": "2026-12-30T09:16:53Z",
+   "expires_at": "2027-01-29T23:59:59Z",
+   "location": "USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 87000,
+    "max": 149000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "Job Title: Senior GTM Engineer Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is complex, and clarity is rare. Our mission at Salesloft is to transform revenue complexity…",
+   "score": -8,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [],
+   "stack": [
+    "llms",
+    "n8n",
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 464652,
+    "max": 795784
+   },
+   "reasons": [
+    "Matches your stack: n8n, llms, ai agents",
+    "Only open to: USA",
+    "About PHP 464,652 to 795,784 a month"
    ]
   },
   {
