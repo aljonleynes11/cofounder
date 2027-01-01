@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:01:27Z",
+ "generated_at": "2027-01-01T02:18:44Z",
  "sources": [
   {
    "name": "himalayas",
@@ -25,7 +25,7 @@
    "homepage": "https://jobicy.com",
    "ok": true,
    "fetched": 100,
-   "kept": 335,
+   "kept": 342,
    "error": null
   },
   {
@@ -51,7 +51,7 @@
    "label": "Remotive",
    "homepage": "https://remotive.com",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "kept": 4,
    "error": null
   },
@@ -60,7 +60,7 @@
    "label": "Arbeitnow",
    "homepage": "https://www.arbeitnow.com",
    "ok": true,
-   "fetched": 31,
+   "fetched": 11,
    "kept": 42,
    "error": null
   },
@@ -79,7 +79,7 @@
    "homepage": "https://asti.dost.gov.ph/transparency/careers/",
    "ok": true,
    "fetched": 114,
-   "kept": 1,
+   "kept": 0,
    "error": null
   }
  ],
@@ -1533,6 +1533,50 @@
    ]
   },
   {
+   "id": "806d2d03b2a0f839",
+   "source": "himalayas",
+   "title": "Senior Full Stack Developer - PHP and Laravel || REMOTE",
+   "company": "Outforce",
+   "url": "https://himalayas.app/companies/outforce-com/jobs/senior-full-stack-developer-php-and-laravel-remote",
+   "posted_at": "2026-12-31T22:39:02Z",
+   "expires_at": "2027-03-01T22:39:02Z",
+   "location": "Philippines",
+   "tags": [
+    "Full Stack Developer",
+    "PHP Developer",
+    "Laravel Developer"
+   ],
+   "salary": {
+    "min": 120000,
+    "max": 120000,
+    "currency": "PHP",
+    "period": "monthly"
+   },
+   "excerpt": "OutForce is a people-first outsourcing company focused on building high-performing teams and long-term careers. We partner with companies around the world, providing dedicated offshore professionals who work as an extension of our clients’ teams. Unlike traditional outsourcing…",
+   "score": 70,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "laravel",
+    "php",
+    "vue",
+    "claude",
+    "mysql"
+   ],
+   "hours_fit": "good",
+   "salary_php": {
+    "min": 120000,
+    "max": 120000
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: laravel, php, vue, claude, mysql",
+    "Open to UTC+8",
+    "About PHP 120,000 a month"
+   ]
+  },
+  {
    "id": "f30b8e1b70f5c465",
    "source": "himalayas",
    "title": "Senior Backend Engineer (Laravel) - Bilingual English/Spanish",
@@ -1886,52 +1930,6 @@
     "Matches your stack: flutter, n8n, workflow automation, llm, rag, ai agents",
     "Open to UTC+8",
     "About PHP 100,272 a month"
-   ]
-  },
-  {
-   "id": "806d2d03b2a0f839",
-   "source": "himalayas",
-   "title": "Senior Full Stack Developer - PHP and Laravel || REMOTE",
-   "company": "Outforce",
-   "url": "https://himalayas.app/companies/outforce-com/jobs/senior-full-stack-developer-php-and-laravel-remote",
-   "posted_at": "2026-11-27T23:45:10Z",
-   "expires_at": "2026-12-31T12:46:28Z",
-   "location": "Philippines",
-   "tags": [
-    "Developer",
-    "Full Stack Developer",
-    "PHP Developer",
-    "Laravel Developer",
-    "PHP Full Stack Developer"
-   ],
-   "salary": {
-    "min": 120000,
-    "max": 120000,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "OutForce is a people-first outsourcing company focused on building high-performing teams and long-term careers. We partner with companies around the world, providing dedicated offshore professionals who work as an extension of our clients’ teams. Unlike traditional outsourcing…",
-   "score": 70,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "laravel",
-    "php",
-    "vue",
-    "claude",
-    "mysql"
-   ],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 120000,
-    "max": 120000
-   },
-   "reasons": [
-    "Tech role",
-    "Matches your stack: laravel, php, vue, claude, mysql",
-    "Open to UTC+8",
-    "About PHP 120,000 a month"
    ]
   },
   {
@@ -3039,6 +3037,40 @@
     "Tech role",
     "Matches your stack: php, vue, llm, ai automation, react native",
     "Location: Anywhere in the World",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e2f499cdb0766199",
+   "source": "jobicy",
+   "title": "Software Engineer- Agentic AI & Integrations",
+   "company": "WIN Home Inspection",
+   "url": "https://jobicy.com/jobs/173681-software-engineer-agentic-ai-integrations-2",
+   "posted_at": "2026-12-31T01:52:22Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "APAC",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "ABOUT THE ROLE WIN is seeking highly skilled, hands-on Software Engineers to help build innovative digital applications, AI-powered solutions, and scalable technology platforms. WIN is investing heavily in agentic AI, intelligent automation, and advanced digital platforms to…",
+   "score": 60,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm",
+    "llms",
+    "rag",
+    "ai agent",
+    "ai agents"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm, llms, rag, ai agent, ai agents",
+    "Location: APAC",
     "Salary not stated"
    ]
   },
@@ -5552,42 +5584,6 @@
    ]
   },
   {
-   "id": "e2a0a69cb4168280",
-   "source": "govasti",
-   "title": "Mobile Developer (Project Technical Specialist I)",
-   "company": "DOST-ASTI",
-   "url": "https://asti.dost.gov.ph/wp-content/uploads/sERVis-STEER_PTS-I-Mobile-Developer-V2.pdf",
-   "posted_at": "2026-12-13T04:45:18Z",
-   "expires_at": "2026-12-31T15:59:59Z",
-   "location": "Quezon City",
-   "tags": [],
-   "salary": {
-    "min": 45694,
-    "max": 45694,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "Research and Development Division. Apply by December 2026. Salary Grade 16. Full posting is a PDF.",
-   "score": 45,
-   "tier": 2,
-   "role_type": "gov",
-   "employment": [
-    "contract"
-   ],
-   "stack": [],
-   "hours_fit": "good",
-   "salary_php": {
-    "min": 45694,
-    "max": 45694
-   },
-   "reasons": [
-    "Government job",
-    "Contract",
-    "Philippine office hours",
-    "About PHP 45,694 a month"
-   ]
-  },
-  {
    "id": "bbc13f6dfe5d21e1",
    "source": "hackernews",
    "title": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
@@ -7777,6 +7773,36 @@
     "Matches your stack: llm, ai agents",
     "Contract",
     "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "0dd33c103745d589",
+   "source": "jobicy",
+   "title": "Staff Software Engineer, AI – Post-Training, Inference & Full-Stack (Model Efficiency, XTM One)",
+   "company": "Filigran",
+   "url": "https://jobicy.com/jobs/173807-staff-software-engineer-ai-post-training-inference-full-stack-model-efficiency-xtm-one",
+   "posted_at": "2026-12-31T11:06:37Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "France",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "🌀 The Company Founded in 2022, Filigran is a global cybersecurity company on a mission to empower defense teams to be proactive through open-source solutions that uncover threats and drive action. Filigran stands out in the cybersecurity ecosystem through its open-source,…",
+   "score": 36,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "good",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Says \"async\"",
     "Salary not stated"
    ]
   },
@@ -10828,6 +10854,36 @@
    ]
   },
   {
+   "id": "b50731e297ce96eb",
+   "source": "jobicy",
+   "title": "AI Application Engineer, APJ",
+   "company": "Arize AI",
+   "url": "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2",
+   "posted_at": "2026-12-31T02:56:29Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "Singapore",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "About Arize AI is rapidly transforming the world. As generative AI reshapes industries, teams need powerful ways to monitor, troubleshoot, and optimize their AI systems. That’s where we come in. Arize AI is the leading AI & Agent Engineering observability and evaluation…",
+   "score": 21,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "llm"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: llm",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "f6b88031f6590b58",
    "source": "arbeitnow",
    "title": "Full-Stack Engineer - Ads Engine",
@@ -12243,6 +12299,43 @@
     "Matches your stack: llm, llms, rag, ai assistant",
     "Says \"U.S. Citizenship\"",
     "About PHP 811,807 to 1,506,115 a month"
+   ]
+  },
+  {
+   "id": "b530ee40435c746f",
+   "source": "himalayas",
+   "title": "Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)",
+   "company": "Verve Group",
+   "url": "https://himalayas.app/companies/verve-group/jobs/senior-full-stack-engineer-verve-for-advertisers-vfa-contract",
+   "posted_at": "2026-12-31T05:57:34Z",
+   "expires_at": "2027-03-01T05:57:34Z",
+   "location": "Worldwide",
+   "tags": [
+    "Full Stack Engineer",
+    "Backend Engineer",
+    "Software Engineer"
+   ],
+   "salary": null,
+   "excerpt": "Who We Are Verve has created a more efficient and privacy-focused way to buy and monetize advertising. Verve is an ecosystem of demand and supply technologies fusing data, media, and technology together to deliver results and growth to both advertisers and publishers–no matter…",
+   "score": 7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [
+    "contract"
+   ],
+   "stack": [
+    "vue",
+    "mysql",
+    "postgresql"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: vue, mysql, postgresql",
+    "Contract",
+    "Says \"overlap with US\"",
+    "Salary not stated"
    ]
   },
   {
@@ -14359,52 +14452,6 @@
    ]
   },
   {
-   "id": "df8e24859d32ffcc",
-   "source": "himalayas",
-   "title": "Full-Stack AI Architect",
-   "company": "NeoWork",
-   "url": "https://himalayas.app/companies/neowork/jobs/full-stack-ai-architect",
-   "posted_at": "2026-11-27T23:45:10Z",
-   "expires_at": "2026-12-31T12:45:42Z",
-   "location": "Colombia, Philippines",
-   "tags": [
-    "AI Architect",
-    "Full Stack Developer",
-    "Software Architect",
-    "AI Engineer",
-    "Technical Architect",
-    "Full Stack AI Engineer",
-    "AI Full Stack Engineer",
-    "Full Stack AI Developer"
-   ],
-   "salary": {
-    "min": 125000,
-    "max": 125000,
-    "currency": "PHP",
-    "period": "monthly"
-   },
-   "excerpt": "NeoWork is an AI-first business process outsourcing company with 300+ teammates across the Philippines and Colombia. We build embedded teams for fast-growing companies in tech, healthcare, gaming, and ecommerce. We are hiring a Full-Stack AI Architect to own our partner's…",
-   "score": -1,
-   "tier": 2,
-   "role_type": "tech",
-   "employment": [],
-   "stack": [
-    "php",
-    "llm"
-   ],
-   "hours_fit": "bad",
-   "salary_php": {
-    "min": 125000,
-    "max": 125000
-   },
-   "reasons": [
-    "Tech role",
-    "Matches your stack: php, llm",
-    "Says \"U.S. business hours\"",
-    "About PHP 125,000 a month"
-   ]
-  },
-  {
    "id": "50a25372bcb57eec",
    "source": "jobicy",
    "title": "Senior Software Engineer II",
@@ -16295,6 +16342,37 @@
    ]
   },
   {
+   "id": "ec307328683ab7ae",
+   "source": "jobicy",
+   "title": "Software Engineer / Senior Software Engineer",
+   "company": "Leadership Connect",
+   "url": "https://jobicy.com/jobs/173668-software-engineer-senior-software-engineer",
+   "posted_at": "2026-12-31T01:51:10Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "Canada",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": null,
+   "excerpt": "Who are we? At Leadership Connect , we believe that relationships are everything in business and in life. Founded by two former CEOs of S&P 500 companies and a former presidential press secretary, our premier information service is built for developing relationships that impact…",
+   "score": -7,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "openai",
+    "claude"
+   ],
+   "hours_fit": "bad",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Matches your stack: openai, claude",
+    "Only open to: Canada",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "da6a4e96582ba395",
    "source": "jobicy",
    "title": "Staff Developer, Authentication Enablement",
@@ -17296,6 +17374,44 @@
     "Matches your stack: mobile apps, react native",
     "On-site or hybrid: Hybrid",
     "About PHP 988,054 to 1,148,279 a month"
+   ]
+  },
+  {
+   "id": "ea3a10682468fb3b",
+   "source": "jobicy",
+   "title": "Senior Developer, Enterprise Tenants and Policies",
+   "company": "1Password",
+   "url": "https://jobicy.com/jobs/173831-senior-developer-enterprise-tenants-and-policies",
+   "posted_at": "2026-12-31T11:56:07Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "Canada, USA",
+   "tags": [
+    "Software Engineering"
+   ],
+   "salary": {
+    "min": 153000,
+    "max": 214000,
+    "currency": "USD",
+    "period": "yearly"
+   },
+   "excerpt": "1Password is growing. We’ve surpassed $500M in ARR and we’re continuing to accelerate, earning a spot on the Forbes Cloud 100 for four years in a row and teaming up with iconic partners like Oracle Red Bull Racing. About 1Password At 1Password, we’re building the foundation for…",
+   "score": -9,
+   "tier": 2,
+   "role_type": "tech",
+   "employment": [],
+   "stack": [
+    "ai agents"
+   ],
+   "hours_fit": "bad",
+   "salary_php": {
+    "min": 817148,
+    "max": 1142938
+   },
+   "reasons": [
+    "Tech role",
+    "Matches your stack: ai agents",
+    "Only open to: Canada, USA",
+    "About PHP 817,148 to 1,142,938 a month"
    ]
   },
   {
@@ -21361,12 +21477,12 @@
    ]
   },
   {
-   "id": "fae0bb8ec82170c2",
+   "id": "750d21908c1ff07e",
    "source": "arbeitnow",
    "title": "App Testers wanted in Switzerland!",
    "company": "Tester Work",
-   "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-59906",
-   "posted_at": "2026-12-30T09:51:53Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-384635",
+   "posted_at": "2026-12-31T09:51:47Z",
    "expires_at": null,
    "location": "Remote job",
    "tags": [
@@ -21387,6 +21503,74 @@
    "reasons": [
     "Play testing or game QA",
     "Part-time",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
+   "id": "e1968e65ebbef3b6",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Thai (Thailand)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173753-ads-quality-rater-thai-thailand-2",
+   "posted_at": "2026-12-31T07:00:37Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "Thailand",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": {
+    "min": 6,
+    "max": 6,
+    "currency": "USD",
+    "period": "hourly"
+   },
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": {
+    "min": 61526,
+    "max": 61526
+   },
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
+    "Work hours not stated",
+    "About PHP 61,526 a month"
+   ]
+  },
+  {
+   "id": "423c9252aa2aa540",
+   "source": "jobicy",
+   "title": "Ads Quality Rater - Malay (Malaysia)",
+   "company": "Welo Global",
+   "url": "https://jobicy.com/jobs/173752-ads-quality-rater-malay-malaysia-2",
+   "posted_at": "2026-12-31T07:00:35Z",
+   "expires_at": "2027-01-30T23:59:59Z",
+   "location": "Malaysia",
+   "tags": [
+    "QA & Testing"
+   ],
+   "salary": null,
+   "excerpt": "Welo Data is an award-winning localization and data transformation company. We run one of the world’s largest Ads Rating Programs and we want you to join! As an Ads Quality Rater , you will review and grade internet advertisements to help shape how ads are delivered to the end…",
+   "score": 30,
+   "tier": 3,
+   "role_type": "annotation",
+   "employment": [
+    "contract"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Data annotation or AI training",
+    "Contract",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -22135,6 +22319,37 @@
    ]
   },
   {
+   "id": "34f9cbbdf2f20d09",
+   "source": "arbeitnow",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
+   "posted_at": "2027-01-01T00:31:54Z",
+   "expires_at": null,
+   "location": "Homeoffice",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für…",
+   "score": 25,
+   "tier": 3,
+   "role_type": "tech",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Tech role",
+    "Freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "214e77c6a90fde96",
    "source": "jobicy",
    "title": "C++ Developer",
@@ -22160,37 +22375,6 @@
    "reasons": [
     "Tech role",
     "Contract",
-    "Work hours not stated",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "82d419c5609ac062",
-   "source": "arbeitnow",
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
-   "posted_at": "2026-12-27T18:51:59Z",
-   "expires_at": null,
-   "location": "Homeoffice",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ],
-   "salary": null,
-   "excerpt": "Bei virtual7 verbinden wir unsere technologische Expertise mit einem tiefen Verständnis für die Bedürfnisse unserer Kunden. Durch maßgeschneiderte Lösungen schaffen wir einen echten Mehrwert für unsere Rahmenvertragspartner in der öffentlichen Verwaltung. Aktuell suchen wir für…",
-   "score": 25,
-   "tier": 3,
-   "role_type": "tech",
-   "employment": [
-    "freelance"
-   ],
-   "stack": [],
-   "hours_fit": "unknown",
-   "salary_php": null,
-   "reasons": [
-    "Tech role",
-    "Freelance",
     "Work hours not stated",
     "Salary not stated"
    ]
@@ -22501,6 +22685,40 @@
    ]
   },
   {
+   "id": "5dc6afc89a4cf879",
+   "source": "arbeitnow",
+   "title": "SEO Specialist",
+   "company": "TransPerfect",
+   "url": "https://www.arbeitnow.fr/jobs/companies/transperfect/remote-seo-specialist-paris-230870",
+   "posted_at": "2026-12-31T09:51:51Z",
+   "expires_at": null,
+   "location": "Remote job",
+   "tags": [
+    "Project Management",
+    "Remote"
+   ],
+   "salary": null,
+   "excerpt": "Ready to turn SEO into measurable business growth? TransPerfect are looking for a strategic, data-driven SEO Specialist to support their digital department to help global brands expand into the French (France) market. We're looking for a freelance expert to support businesses…",
+   "score": 22,
+   "tier": 3,
+   "role_type": "other",
+   "employment": [
+    "freelance"
+   ],
+   "stack": [
+    "llm",
+    "llms"
+   ],
+   "hours_fit": "unknown",
+   "salary_php": null,
+   "reasons": [
+    "Matches your stack: llm, llms",
+    "Freelance",
+    "Work hours not stated",
+    "Salary not stated"
+   ]
+  },
+  {
    "id": "dd0a35cf6ea1343d",
    "source": "arbeitnow",
    "title": "Senior DevOps Engineer (remote, full-time)",
@@ -22528,40 +22746,6 @@
    "salary_php": null,
    "reasons": [
     "Matches your stack: laravel, php, mysql",
-    "Work hours not stated",
-    "Salary not stated"
-   ]
-  },
-  {
-   "id": "3ce2e0611cbeab21",
-   "source": "arbeitnow",
-   "title": "SEO Specialist",
-   "company": "TransPerfect",
-   "url": "https://www.arbeitnow.com/jobs/companies/transperfect/remote-seo-specialist-berlin-145852",
-   "posted_at": "2026-12-16T06:31:51Z",
-   "expires_at": null,
-   "location": "Remote job",
-   "tags": [
-    "Project Management",
-    "Remote"
-   ],
-   "salary": null,
-   "excerpt": "Ready to turn SEO into measurable business growth? TransPerfect are looking for a strategic, data-driven SEO Specialist to support their digital department to help global brands expand into the German market. We're looking for a freelance expert to support businesses expanding…",
-   "score": 22,
-   "tier": 3,
-   "role_type": "other",
-   "employment": [
-    "freelance"
-   ],
-   "stack": [
-    "llm",
-    "llms"
-   ],
-   "hours_fit": "unknown",
-   "salary_php": null,
-   "reasons": [
-    "Matches your stack: llm, llms",
-    "Freelance",
     "Work hours not stated",
     "Salary not stated"
    ]
